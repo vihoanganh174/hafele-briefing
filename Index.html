@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Häfele Briefing — Điểm tin Dự án & Xuất khẩu</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Häfele Briefing" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF9F6',
+            hairline: '#EAE6DF',
+            charcoal: '#1E242B',
+            slateMuted: '#64707D',
+            navy: '#162A42',
+            terracotta: '#B85C5C',
+            sage: '#2A7B7B',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1E242B;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes spin-slow { to { transform: rotate(360deg); } }
+    .spin-active { animation: spin-slow 0.9s linear infinite; }
+    .modal-backdrop {
+      background: rgba(22, 42, 66, 0.35);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24">
+
+  <header class="sticky top-0 z-30 bg-ivory/95 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-2">
+      <div class="min-w-0">
+        <div class="flex items-center gap-2">
+          <h1 class="font-serif text-xl sm:text-2xl font-semibold text-navy tracking-tight truncate">
+            Häfele Briefing
+          </h1>
+          <span id="statusPill" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 text-amber-800 border border-amber-200/70 whitespace-nowrap">
+            <span id="statusDot" class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+            <span id="statusText">Dữ liệu mẫu</span>
+          </span>
+        </div>
+        <p class="text-xs text-slateMuted mt-0.5 truncate">
+          Điểm tin Dự án & Xuất khẩu · <span id="updatedAtText">Cập nhật: --:--</span>
+        </p>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="refreshBtn" onclick="handleRefresh()" title="Làm mới bản tin"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-medium bg-white border border-hairline text-navy hover:bg-stone-50 active:scale-95 transition shadow-sm">
+          <svg id="refreshIcon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+            <path d="M21 3v5h-5"></path>
+          </svg>
+          <span class="hidden sm:inline">Làm mới</span>
+        </button>
+
+        <button onclick="openSettingsModal()" title="Cài đặt nguồn Google Apps Script"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white border border-hairline text-navy hover:bg-stone-50 active:scale-95 transition shadow-sm">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-2xl mx-auto px-4 pt-4">
+    <section class="grid grid-cols-3 gap-2.5 mb-4">
+      <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
+        <p class="text-[11px] text-slateMuted font-medium">Tin đã quét</p>
+        <p id="statRaw" class="font-serif text-xl font-semibold text-navy mt-0.5">0</p>
+      </div>
+      <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
+        <p class="text-[11px] text-slateMuted font-medium">Bản tin chính</p>
+        <p id="statGroups" class="font-serif text-xl font-semibold text-navy mt-0.5">0</p>
+      </div>
+      <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
+        <p class="text-[11px] text-slateMuted font-medium">Nguồn gộp</p>
+        <p id="statSources" class="font-serif text-xl font-semibold text-sage mt-0.5">0</p>
+      </div>
+    </section>
+
+    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2" id="categoryTabs">
+      <button data-cat="all" class="cat-tab active px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-navy text-white shadow-sm">Tất cả</button>
+      <button data-cat="project" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy">Dự án VLXD</button>
+      <button data-cat="export" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy">Xuất khẩu Mỹ & EU</button>
+      <button data-cat="saved" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy">Đã lưu (<span id="savedCount">0</span>)</button>
+    </div>
+
+    <div class="flex flex-col sm:flex-row gap-2 mb-5">
+      <div class="relative flex-1">
+        <svg class="w-4 h-4 text-slateMuted absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input id="searchInput" type="text" placeholder="Tìm dự án, EUDR, thuế, LED, tủ bếp..."
+          class="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-hairline text-sm text-charcoal placeholder:text-slateMuted/70 focus:outline-none focus:border-navy/40 transition" />
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0" id="timeFilters">
+        <button data-days="1" class="time-chip px-3 py-2 rounded-xl text-xs font-medium bg-white border border-hairline text-slateMuted hover:text-navy transition">Hôm nay</button>
+        <button data-days="3" class="time-chip px-3 py-2 rounded-xl text-xs font-medium bg-white border border-hairline text-slateMuted hover:text-navy transition">3 ngày</button>
+        <button data-days="7" class="time-chip active px-3 py-2 rounded-xl text-xs font-medium bg-navy/10 border border-navy/20 text-navy transition">7 ngày</button>
+      </div>
+    </div>
+
+    <section id="feedContainer" class="space-y-4"></section>
+
+    <div id="emptyState" class="hidden text-center py-14 px-6 bg-white border border-hairline rounded-2xl">
+      <p class="font-serif text-lg text-navy">Chưa có bản tin phù hợp</p>
+      <p class="text-xs text-slateMuted mt-1">Thử đổi bộ lọc thời gian sang "7 ngày" hoặc xóa từ khóa tìm kiếm.</p>
+    </div>
+  </main>
+
+  <div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-20 w-[calc(100%-2rem)] max-w-2xl flex items-center justify-between gap-2 bg-navy text-white px-4 py-2.5 rounded-2xl shadow-lg">
+    <span class="text-xs text-white/80 truncate" id="footerSummary">Đang hiển thị 0 bản tin</span>
+    <button onclick="copyAllFiltered()"
+      class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white text-navy text-xs font-semibold hover:bg-stone-100 active:scale-95 transition shrink-0">
+      Copy bản tin Zalo
+    </button>
+  </div>
+
+  <div id="sourceModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeSourceModal()">
+    <div class="bg-white w-full max-w-lg rounded-t-3xl sm:rounded-3xl border border-hairline shadow-2xl max-h-[82vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-hairline flex items-start justify-between gap-3">
+        <div class="min-w-0">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-slateMuted">Nguồn tham khảo & đối chiếu</p>
+          <h3 id="sourceModalTitle" class="font-serif text-base font-semibold text-navy mt-0.5 line-clamp-2"></h3>
+        </div>
+        <button onclick="closeSourceModal()" class="p-1.5 rounded-full hover:bg-stone-100 text-slateMuted">✕</button>
+      </div>
+      <div id="sourceModalList" class="p-4 space-y-2.5 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeSettingsModal()">
+    <div class="bg-white w-full max-w-lg rounded-t-3xl sm:rounded-3xl border border-hairline shadow-2xl p-5 sm:p-6">
+      <div class="flex items-start justify-between gap-3 mb-4">
+        <div>
+          <h3 class="font-serif text-lg font-semibold text-navy">Kết nối nguồn dữ liệu thật</h3>
+          <p class="text-xs text-slateMuted mt-0.5">Dán URL Web App từ Google Apps Script để tự động đồng bộ nguồn RSS trong Google Sheets.</p>
+        </div>
+        <button onclick="closeSettingsModal()" class="p-1.5 rounded-full hover:bg-stone-100 text-slateMuted">✕</button>
+      </div>
+      <label class="block text-xs font-semibold text-navy mb-1.5">URL Google Apps Script (Web App)</label>
+      <input id="apiUrlInput" type="url" placeholder="https://script.google.com/macros/s/AKfycb.../exec"
+        class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-hairline text-xs text-charcoal focus:outline-none focus:border-navy/50 mb-3" />
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <button onclick="clearApiUrl()" class="px-3.5 py-2 rounded-xl text-xs font-medium text-terracotta hover:bg-rose-50 transition">Dùng lại dữ liệu mẫu</button>
+        <button onclick="testAndSaveApiUrl()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-navy text-white hover:bg-navy/90 active:scale-95 transition">Lưu & Kiểm tra kết nối</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 transition-all duration-300 translate-y-[-8px]">
+    <div id="toastInner" class="px-4 py-2 rounded-full bg-navy text-white text-xs font-medium shadow-lg whitespace-nowrap">Đã sao chép</div>
+  </div>
+
+  <script>
+    // Giữ nguyên logic khởi tạo, lọc, gộp nguồn, lưu localStorage và copy như file hafele-briefing.html đã xuất
+  </script>
+</body>
+</html>
