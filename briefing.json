@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-27T18:03:52.141915Z",
-  "scanned": 325,
+  "updatedAt": "2026-12-27T22:15:09.217198Z",
+  "scanned": 323,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -26,26 +26,26 @@
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 38,
+      "scanned": 37,
       "matched": 34
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 35,
+      "scanned": 34,
       "matched": 12
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 6,
+      "scanned": 5,
       "matched": 3
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 23,
-      "matched": 12
+      "scanned": 24,
+      "matched": 13
     },
     {
       "name": "European Commission – Trade",
@@ -807,7 +807,7 @@
     {
       "title": "Phát hiện láng giềng Việt Nam xẻ núi, dùng hơn 46 triệu m³ vật liệu xây dựng cùng 27 tấm gương khổng lồ trên cao, siêu công trình cao 315m chuẩn bị lộ diện",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSGJ0ZW5PaGhQRTAyTHBYMzBGeW9qalRtTFEwOGpoNmhRY3NoaGJIdzgyeDRKWGFGbmJQNHc2Y2dCWFFPYnd4dzktTkhSYnpnUnRfX2I5ZXNmM0k4ckV6T2M3elZrZUVZZVRtSlZrTC1MZXEtLU5TRkJmY1ZhVzhkMEt2djRGamJOUGx1Ul8zNmNFSVpoZ2JHQ2xsRVVhTDlpcjRmYnc1TlR3ZkotdUo3dGdja3Vhbi1UU1BBRElDc0tpd2h5VEZuOGdieGVWRTc4ZG5BZm44RWNZS00wR3NmVXFNalFwTTNPdjM1SWdpYjVVb3pSR084dFBDWHpXa3RpRVhZRnU1TUl2a2ZtVFBSVEdWd0FsbkF5ZHUwZQ?oc=5",
-      "publishedAt": "2026-12-17T05:41:00Z",
+      "publishedAt": "2026-12-17T08:00:00Z",
       "category": "project",
       "sourceName": "CafeF",
       "tags": [
@@ -927,6 +927,20 @@
       "sourceUrl": "https://vnexpress.net",
       "official": false,
       "feed": "material_news"
+    },
+    {
+      "title": "Hà Nội: Đề xuất khống chế chiều cao, mật độ xây dựng trong phân khu đô thị Hồ Tây",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlB5OXR5LUxLbXpZVlo2UHU4ZmNxUWNNcGQ2UEQ2SmdfRFFlalJja0tQQi1PYm5PaGhzNk1pX1hGRnpNTlR5RUJ6ajZ1WHZ2S1l5VjlTNWFpRFVTWjN2NG9GNWRZWGpuLW9qMDBwalpUaXROcTNTbTBtb0IwSDd1b1R1c3JKRWdiZHBFTXAyVVB3OXY5M0JIZVFGWklqOFR1U3RjUUhGcWxiNWhhbnJEdk01YTNRSVFQRVFpUjBLWQ?oc=5",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "category": "project",
+      "sourceName": "Vietnam+ (VietnamPlus)",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://www.vietnamplus.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Cây thân gỗ chu kỳ khai thác 6-7 năm giúp Việt Nam đứng đầu xuất khẩu thế giới, vừa thu kỷ lục gần 304 triệu USD sau 11 tháng",
@@ -1420,6 +1434,20 @@
       "sourceUrl": "https://dantri.com.vn",
       "official": false,
       "feed": "export_vn"
+    },
+    {
+      "title": "Xây dựng đề án thành lập bệnh viện chuyên điều trị ung thư trẻ em",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkdZSHF0d0xsbjloSmJVbkN2TWt5eDRvQXBMMGs5NHppLTRMX2k5NVNyZ0xyd1ZTbnEzREpDWkNHT2I4akNWQ1VqNkFvT1BrVEY1N1Y4X1ZoZzcxVUxzTUJ3Ykp1V1RuNkxia3gyX3NzbVZYSl81eVFBVU1CRzQ2T0NYTk9CZXpxVzk4Rk5nWHdvYTljUkNmclJiWUZmVHVSSG01LU5kb25xaWdacFFIRA?oc=5",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "category": "project",
+      "sourceName": "baochinhphu.vn",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baochinhphu.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải",
