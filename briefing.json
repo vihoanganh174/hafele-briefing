@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-27T01:29:41.899911Z",
-  "scanned": 328,
+  "updatedAt": "2026-12-27T01:31:46.625331Z",
+  "scanned": 327,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -21,18 +21,18 @@
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
       "scanned": 71,
-      "matched": 47
+      "matched": 46
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 39,
-      "matched": 35
+      "scanned": 38,
+      "matched": 34
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 37,
+      "scanned": 36,
       "matched": 11
     },
     {
@@ -44,8 +44,8 @@
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 25,
-      "matched": 13
+      "scanned": 26,
+      "matched": 14
     },
     {
       "name": "European Commission – Trade",
@@ -74,6 +74,19 @@
       "sourceUrl": "http://hatinh.gov.vn",
       "official": true,
       "feed": "material_news"
+    },
+    {
+      "title": "Thành phố giàu nhất Việt Nam muốn tìm nhà đầu tư xây tổ hợp trung tâm thương mại ngầm dưới công viên rộng 5,7 ha",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEYyRUQ4NDlMVmcxbVRGOTFDN1NNanJrLUtKWGQ2M01BcXZ6V1NtVjJmWHdoRmZMRmJVeGt4dEVBdzI1OEdMZW5Bc3dZNXRCalFobEFtQVI5U0trTm5CZl9GYXdFWXpOdjNaSXpjWXpOcnhrdVZ5NW5SSkJzRkVsa3ZaM084cGg1b1g2RGJZZGc3R3dJQmYwUEFUV1psOWdiSjhQM2QybUxsSDlZMDRXUmpKdkFYc2Y2ZzNhdm9CMWgtY3Atdkd0c1N5VWtYb1RJNlRsMFo1by1yYi01em5TaVJoTi1lQQ?oc=5",
+      "publishedAt": "2026-12-26T13:13:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Small Timber Firms Get No Grace Period When the EUDR Takes Effect",
@@ -1528,6 +1541,19 @@
       "sourceUrl": "https://vtv.vn",
       "official": false,
       "feed": "material_news"
+    },
+    {
+      "title": "EUDR drives Vietnamese goods’ traceability, competitiveness",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcmE5R20wcC0tcVk4YkpHZ3QxV05Eb1Q4dUlITnpmUENwQzZRNDI1ZmVIMEhJbnBwMmN5NVRzVGNyZFhDbEs2RnJCM3N1YmR1ZEtYM2trSmJ3Mkl2b0FCeUY3Rzk5OExmbkg2a0V1LWM3Y25tcl9HQmNPUmVmNU1UT25mMzFvWk91VkcxdHNWb2pzUGwtd2VrMjB4TGRCWEk?oc=5",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "category": "export",
+      "sourceName": "Vietnam+ (VietnamPlus)",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://en.vietnamplus.vn",
+      "official": false,
+      "feed": "export_eu"
     },
     {
       "title": "Khởi tố 6 bị can trong vụ làm giả kết quả thí nghiệm vật liệu xây dựng",
