@@ -8,9 +8,6 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Häfele Briefing" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
@@ -25,8 +22,8 @@
             sage: '#2A7B7B',
           },
           fontFamily: {
-            serif: ['"Playfair Display"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['"Times New Roman"', 'Times', 'serif'],
+            sans: ['"Times New Roman"', 'Times', 'serif'],
           }
         }
       }
@@ -36,7 +33,7 @@
     body {
       background-color: #FAF9F6;
       color: #1E242B;
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      font-family: 'Times New Roman', Times, serif;
       -webkit-tap-highlight-color: transparent;
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
@@ -60,14 +57,86 @@
       background: rgba(22, 42, 66, 0.35);
       backdrop-filter: blur(4px);
     }
+    /* Editorial system: a crimson masthead, quiet paper surfaces, readable serif text. */
+    :root{--paper:#f5f7f8;--white:#fff;--navy:#142942;--ink:#16283c;--muted:#536477;--rule:#dce3e8;--red:#bd2639;--red-tint:#fff1f1;--teal:#087e82;--teal-tint:#e8f7f5}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Times New Roman",Times,serif!important;font-size:16px;-webkit-font-smoothing:antialiased}
+    *,*::before,*::after{box-sizing:border-box}
+    input,button,a,select,textarea,.font-serif,.font-sans{font-family:"Times New Roman",Times,serif!important}
+    button,a{touch-action:manipulation}button:disabled{opacity:.65}
+    .site-header{background:var(--navy)!important;color:white;border-bottom:4px solid var(--red)!important;box-shadow:0 2px 10px #14294213}
+    .site-header .masthead{max-width:1320px;margin:auto;padding:16px 24px;min-height:78px}
+    .site-header h1{font-size:clamp(25px,3vw,39px)!important;line-height:1.05;color:white!important;letter-spacing:-.025em;font-weight:700!important}
+    .site-header .mast-sub{color:#d7e4ef!important;font-size:15px!important;margin-top:5px;white-space:normal!important}
+    .brand-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#f6c3c8;display:block;margin-bottom:6px;font-weight:700}
+    #statusPill{background:#fff2d8!important;color:#6b4600!important;border:0!important;font-size:12px!important;box-shadow:none;padding:4px 8px}
+    #statusPill.bg-emerald-50{background:#d8f4e8!important;color:#076341!important}
+    .site-header button{border-color:#8594a4!important;background:#ffffff10!important;color:#fff!important;min-height:42px;min-width:42px;box-shadow:none}
+    .site-header button:hover{background:#ffffff22!important}
+    #refreshBtn{font-size:15px!important}
+    .page-shell{max-width:1320px!important;margin:auto;padding:20px 24px 100px!important}
+    .brief-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 16px}
+    .brief-intro h2{font-size:32px;line-height:1.07;font-weight:700;color:var(--navy);margin:0}
+    .brief-intro p{margin:6px 0 0;color:var(--muted);font-size:16px}
+    .period-label{font-size:15px;color:var(--muted);font-weight:700;white-space:nowrap}
+    #feedStatus{background:#eaf2f4!important;border:1px solid #d5e4e9!important;border-left:4px solid var(--teal)!important;color:#294e59!important;border-radius:7px!important;font-size:14px!important;padding:9px 12px!important;margin-bottom:14px!important}
+    .stats-grid{gap:12px!important;margin-bottom:16px!important}
+    .stats-grid>div{border:1px solid var(--rule)!important;border-radius:9px!important;box-shadow:none!important;border-top:3px solid #b8c9d7!important;padding:12px 16px!important}
+    .stats-grid>div:nth-child(2){border-top-color:var(--red)!important}.stats-grid>div:nth-child(3){border-top-color:var(--teal)!important}
+    .stats-grid>div>p:first-child{font-size:15px!important;color:var(--muted)!important;font-weight:600}
+    .stats-grid>div>p:last-child{font-size:31px!important;font-weight:700!important;font-variant-numeric:tabular-nums}
+    #categoryTabs{gap:4px!important;padding:6px!important;background:#e8eef2;border:1px solid var(--rule);border-radius:9px;margin-bottom:10px!important}
+    #categoryTabs button{font-size:15px!important;padding:8px 15px!important;border-radius:6px!important;border:1px solid transparent!important;box-shadow:none!important;color:var(--ink)!important;background:transparent!important}
+    #categoryTabs button.active{background:var(--navy)!important;color:white!important}
+    #categoryTabs button:hover:not(.active){background:#fff!important}
+    .filter-row{display:flex;gap:12px!important;margin-bottom:22px!important}
+    #searchInput{background:white!important;border-color:var(--rule)!important;border-radius:7px!important;font-size:16px!important;padding-top:11px!important;padding-bottom:11px!important}
+    #timeFilters button{font-size:15px!important;border-radius:7px!important;border-color:var(--rule)!important;min-height:44px}
+    #timeFilters button.active{background:#e7edf4!important;border:1px solid #b5c6d5!important;color:var(--navy)!important;font-weight:700}
+    #feedContainer{margin:0!important;display:grid;gap:14px;min-width:0}
+    #feedContainer>*,#feedContainer article{margin:0!important;min-width:0}
+    #feedContainer.feed-dual{grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+    #feedContainer.feed-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+    .news-stream{display:grid;gap:12px;min-width:0}
+    .stream-head{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid var(--red);padding:2px 2px 9px;margin:0 0 2px;color:var(--navy)}
+    .stream-head.export{border-color:var(--teal)}
+    .stream-head h3{font-size:24px;line-height:1.15;font-weight:700;margin:0}.stream-head span{font-size:15px;color:var(--muted);white-space:nowrap}
+    .news-card{display:flex;flex-direction:column;gap:8px;background:white!important;border:1px solid var(--rule)!important;border-left:4px solid var(--red)!important;border-radius:8px!important;box-shadow:0 2px 6px #15293c08!important;padding:16px 18px!important;transition:box-shadow .16s,border-color .16s}
+    .news-card.export{border-left-color:var(--teal)!important}.news-card.other{border-left-color:#92a0ad!important}
+    .news-card:hover{box-shadow:0 4px 12px #15293c12!important}
+    .news-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;color:var(--muted)!important;font-size:14px!important;margin:0!important}
+    .news-badge{background:var(--red-tint);color:#982333;font-weight:700;border-radius:4px;padding:3px 7px;white-space:nowrap}
+    .news-card.export .news-badge{background:var(--teal-tint);color:#07676b}
+    .news-card.other .news-badge{background:#edf1f4;color:var(--muted)}
+    .news-publisher{font-weight:600;color:#486078;font-size:14px;line-height:1.25}
+    .news-title{font-size:23px!important;line-height:1.17!important;margin:0!important;font-weight:700!important;color:var(--navy)!important;overflow-wrap:anywhere}
+    .news-tags{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:0!important}
+    .news-tags span{font-size:13px!important;padding:3px 7px!important;border-radius:4px!important}
+    .news-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:auto!important;padding-top:5px}
+    .news-actions button,.news-actions a{font-size:14px!important;padding:6px 10px!important;min-height:34px;border-radius:5px!important;line-height:1.25;display:inline-flex;align-items:center;justify-content:center}
+    .news-actions a{background:var(--navy)!important;color:white!important;text-decoration:none}
+    .news-actions a:hover{background:#294765!important}.news-actions button{border-color:var(--rule)!important}.news-actions button:hover{background:#f1f5f8!important}
+    .footer-bar{max-width:1320px!important;border-radius:8px!important;background:var(--navy)!important;color:#fff!important}
+    .footer-bar span,.footer-bar button{font-size:15px!important}
+    button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #008e91;outline-offset:2px}
+    @media(max-width:959px){.page-shell{padding:14px 16px 96px!important}.brief-intro h2{font-size:25px}.brief-intro p{font-size:15px}.brief-intro{margin-bottom:12px}.site-header .masthead{padding:12px 16px;min-height:70px}.brand-kicker{font-size:10px;margin-bottom:4px}.site-header h1{font-size:28px!important}.site-header .mast-sub{font-size:13px!important}.period-label{display:none}.filter-row{flex-direction:column;gap:8px!important;margin-bottom:14px!important}#feedContainer.feed-grid,#feedContainer.feed-dual{grid-template-columns:1fr;gap:12px}.news-title{font-size:22px!important}.news-card{padding:13px 14px!important}.news-actions button,.news-actions a{min-height:40px;padding:8px 11px!important}.stats-grid{gap:8px!important}.stats-grid>div{padding:9px 8px!important}.stats-grid>div>p:first-child{font-size:13px!important}.stats-grid>div>p:last-child{font-size:26px!important}#categoryTabs button{font-size:14px!important;padding:8px 11px!important}#feedStatus{font-size:13px!important;line-height:1.3}#timeFilters button{min-height:40px;padding:6px 12px!important}.footer-bar span,.footer-bar button{font-size:13px!important}}
+    @media(max-width:380px){.site-header h1{font-size:24px!important}.site-header .masthead{padding-left:12px;padding-right:12px}.site-header button{min-height:38px;min-width:36px}.site-header .mast-sub{display:none}.brand-kicker{letter-spacing:.07em}.page-shell{padding-left:12px!important;padding-right:12px!important}.news-title{font-size:21px!important}.news-actions{gap:4px}.news-actions button,.news-actions a{padding:7px 8px!important}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+    .tab-short{display:none}
+    @media(min-width:960px){.site-header .masthead{padding-top:10px;padding-bottom:10px}.site-header h1{font-size:34px!important}.site-header .mast-sub{font-size:13px!important;margin-top:3px}.brand-kicker{font-size:10px;margin-bottom:4px}.brief-intro{margin-bottom:12px}.brief-intro h2{font-size:27px}.brief-intro p{display:none}.page-shell{padding-top:16px!important}.stats-grid>div{padding:9px 14px!important}.stats-grid>div>p:last-child{font-size:28px!important}.stats-grid{margin-bottom:12px!important}.filter-row{margin-bottom:0!important}}
+    @media(min-width:1150px){.brief-toolbar{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px;margin-bottom:18px}#categoryTabs{margin-bottom:0!important;min-width:0}.filter-row{margin-bottom:0!important;min-width:0}#searchInput{padding-top:8px!important;padding-bottom:8px!important}#timeFilters button{min-height:40px;padding:7px 10px!important}}
+    @media(min-width:960px) and (max-width:1149px){.brief-toolbar{margin-bottom:18px}}
+    @media(max-width:959px){.brief-intro{display:none}.site-header .mast-sub{display:none}.site-header .masthead{padding-top:11px;padding-bottom:11px}.tab-full{display:none}.tab-short{display:inline}#categoryTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;overflow:visible;padding:4px!important}#categoryTabs button{padding:8px 3px!important;text-align:center;white-space:nowrap;font-size:14px!important;min-width:0}#timeFilters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}#timeFilters button{padding:7px 3px!important;white-space:nowrap;font-size:14px!important}.stats-grid{margin-bottom:12px!important}.filter-row{margin-bottom:12px!important}}
+    @media(min-width:361px) and (max-width:600px){.news-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.news-actions button,.news-actions a{font-size:13px!important;padding:5px 4px!important;white-space:nowrap;min-height:40px}}
+    @media(max-width:360px){.news-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}}
   </style>
 </head>
 <body class="min-h-screen pb-24">
 
-  <header class="sticky top-0 z-30 bg-ivory/95 backdrop-blur-md border-b border-hairline">
-    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-2">
+  <header class="site-header sticky top-0 z-30">
+    <div class="masthead flex items-center justify-between gap-2">
       <div class="min-w-0">
-        <div class="flex items-center gap-2">
+        <span class="brand-kicker">Bản tin thị trường</span>
+        <div class="flex items-center gap-2 flex-wrap">
           <h1 class="font-serif text-xl sm:text-2xl font-semibold text-navy tracking-tight truncate">
             Häfele Briefing
           </h1>
@@ -76,8 +145,8 @@
             <span id="statusText">Đang cập nhật</span>
           </span>
         </div>
-        <p class="text-xs text-slateMuted mt-0.5 truncate">
-          Điểm tin Dự án & Xuất khẩu · <span id="updatedAtText">Cập nhật: --:--</span>
+        <p class="mast-sub">
+          Dự án · Vật liệu xây dựng · Xuất khẩu Mỹ &amp; EU <span id="updatedAtText" hidden>Cập nhật: --:--</span>
         </p>
       </div>
 
@@ -102,31 +171,32 @@
     </div>
   </header>
 
-  <main class="max-w-2xl mx-auto px-4 pt-4">
+  <main class="page-shell">
+    <div class="brief-intro"><div><h2>Thông tin thị trường</h2><p>Điểm tin mới nhất theo lĩnh vực kinh doanh.</p></div><span id="periodLabel" class="period-label">7 ngày gần nhất</span></div>
     <div id="feedStatus" class="mb-3 px-3 py-2 rounded-xl bg-white border border-hairline text-xs text-slateMuted" role="status">Đang tải bản tin tự động…</div>
-    <section class="grid grid-cols-3 gap-2.5 mb-4">
+    <section class="stats-grid grid grid-cols-3 gap-2.5 mb-4">
       <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
         <p class="text-[11px] text-slateMuted font-medium">Tin đã quét</p>
         <p id="statRaw" class="font-serif text-xl font-semibold text-navy mt-0.5">0</p>
       </div>
       <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
-        <p class="text-[11px] text-slateMuted font-medium">Bản tin chính</p>
+        <p class="text-[11px] text-slateMuted font-medium">Tin trong kỳ</p>
         <p id="statGroups" class="font-serif text-xl font-semibold text-navy mt-0.5">0</p>
       </div>
       <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
-        <p class="text-[11px] text-slateMuted font-medium">Tin có nguồn</p>
+        <p class="text-[11px] text-slateMuted font-medium">Nguồn tin</p>
         <p id="statSources" class="font-serif text-xl font-semibold text-sage mt-0.5">0</p>
       </div>
     </section>
 
-    <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2" id="categoryTabs">
+    <div class="brief-toolbar"><div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2" id="categoryTabs">
       <button data-cat="all" class="cat-tab active px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-navy text-white shadow-sm">Tất cả</button>
-      <button data-cat="project" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy">Dự án VLXD</button>
-      <button data-cat="export" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy">Xuất khẩu Mỹ & EU</button>
+      <button data-cat="project" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy"><span class="tab-full">Dự án VLXD</span><span class="tab-short">Dự án</span></button>
+      <button data-cat="export" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy"><span class="tab-full">Xuất khẩu Mỹ & EU</span><span class="tab-short">Xuất khẩu</span></button>
       <button data-cat="saved" class="cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition bg-white text-slateMuted border border-hairline hover:text-navy">Đã lưu (<span id="savedCount">0</span>)</button>
     </div>
 
-    <div class="flex flex-col sm:flex-row gap-2 mb-5">
+    <div class="filter-row flex flex-col sm:flex-row gap-2 mb-5">
       <div class="relative flex-1">
         <svg class="w-4 h-4 text-slateMuted absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="11" cy="11" r="8"></circle>
@@ -143,7 +213,8 @@
       </div>
     </div>
 
-    <section id="feedContainer" class="space-y-4"></section>
+    </div>
+    <section id="feedContainer" aria-label="Danh sách bản tin"></section>
 
     <div id="emptyState" class="hidden text-center py-14 px-6 bg-white border border-hairline rounded-2xl">
       <p class="font-serif text-lg text-navy">Chưa có bản tin phù hợp</p>
@@ -151,7 +222,7 @@
     </div>
   </main>
 
-  <div class="fixed bottom-4 left-1/2 -translate-x-1/2 z-20 w-[calc(100%-2rem)] max-w-2xl flex items-center justify-between gap-2 bg-navy text-white px-4 py-2.5 rounded-2xl shadow-lg">
+  <div class="footer-bar fixed bottom-4 left-1/2 -translate-x-1/2 z-20 w-[calc(100%-2rem)] max-w-2xl flex items-center justify-between gap-2 bg-navy text-white px-4 py-2.5 rounded-2xl shadow-lg">
     <span class="text-xs text-white/80 truncate" id="footerSummary">Đang hiển thị 0 bản tin</span>
     <button onclick="copyAllFiltered()"
       class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white text-navy text-xs font-semibold hover:bg-stone-100 active:scale-95 transition shrink-0">
@@ -256,14 +327,25 @@
   function showSources(r){$('sourceModalTitle').textContent=r.title;const list=$('sourceModalList');list.replaceChildren();for(const src of r.sources){let node=el(src.url?'a':'div','block p-3 border rounded-xl border-hairline text-sm text-navy',src.name);if(src.url){node.href=src.url;node.target='_blank';node.rel='noopener noreferrer';}list.append(node);}if(!r.sources.length)list.append(el('p','text-sm text-slateMuted','Nguồn chưa gửi liên kết bài viết.'));$('sourceModal').classList.remove('hidden');}
   function render(){
     const list=visible();$('feedContainer').replaceChildren();
-    $('statRaw').textContent=(state.coverage&&Number.isFinite(state.coverage.scanned)?state.coverage.scanned:state.items.reduce((n,x)=>n+x.count,0)).toLocaleString('vi-VN');$('statGroups').textContent=state.items.length.toLocaleString('vi-VN');$('statSources').textContent=state.items.filter(x=>x.sources.some(s=>s.url)).length.toLocaleString('vi-VN');$('savedCount').textContent=state.saved.length;
+    $('statRaw').textContent=(state.coverage&&Number.isFinite(state.coverage.scanned)?state.coverage.scanned:state.items.reduce((n,x)=>n+x.count,0)).toLocaleString('vi-VN');$('statGroups').textContent=list.length.toLocaleString('vi-VN');$('statSources').textContent=new Set(list.flatMap(x=>x.sources.filter(s=>s.url).map(s=>clean(s.name)))).size.toLocaleString('vi-VN');$('savedCount').textContent=state.saved.length;
     $('updatedAtText').textContent='Cập nhật: '+(state.updated?fmt.format(new Date(state.updated)):'--:--');
-    for(const r of list){const card=el('article','bg-white border border-hairline rounded-2xl p-4 shadow-sm');const meta=el('div','flex flex-wrap items-center gap-2 mb-2 text-xs text-slateMuted');meta.append(el('span','bg-navy/10 rounded-full px-2 py-1 font-semibold text-navy',categoryLabel(r.cat)),el('span','',r.published?fmt.format(new Date(r.published)):'Chưa có ngày đăng'));card.append(meta,el('h2','font-serif text-xl font-semibold leading-snug text-navy',r.title));if(r.summary)card.append(el('p','text-sm text-charcoal leading-relaxed mt-2 whitespace-pre-line',r.summary));if(r.tags?.length||r.official){const tags=el('div','flex flex-wrap gap-1 mt-2');for(const tag of r.tags||[])tags.append(el('span','px-2 py-1 text-[11px] rounded-md bg-stone-100 text-charcoal',tag));if(r.official)tags.append(el('span','px-2 py-1 text-[11px] rounded-md bg-teal-50 text-teal-800','Nguồn chính thức'));card.append(tags);}const row=el('div','flex flex-wrap gap-2 mt-4');if(r.sources[0]?.url){const link=el('a','px-3 py-2 rounded-xl text-xs font-semibold bg-navy text-white','Đọc tin');link.href=r.sources[0].url;link.target='_blank';link.rel='noopener noreferrer';row.append(link);}row.append(clickButton('Nguồn ('+r.sources.length+')',()=>showSources(r)),clickButton(saved(r.id)?'★ Đã lưu':'☆ Lưu tin',()=>toggleSave(r)),clickButton('Sao chép',()=>copyText(formatNews([r]))));card.append(row);$('feedContainer').append(card);}
+    const makeCard=r=>{const card=el('article','news-card '+r.cat);const meta=el('div','news-meta');meta.append(el('span','news-badge',categoryLabel(r.cat)),el('span','',r.published?fmt.format(new Date(r.published)):'Chưa có ngày đăng'));card.append(meta);if(r.sources.length)card.append(el('div','news-publisher',r.sources[0].name+(r.sources.length>1?' · +'+(r.sources.length-1)+' nguồn':' ')));card.append(el('h2','news-title',r.title));if(r.summary)card.append(el('p','text-sm text-charcoal leading-relaxed mt-2 whitespace-pre-line',r.summary));if(r.tags?.length||r.official){const tags=el('div','news-tags');for(const tag of r.tags||[])tags.append(el('span','px-2 py-1 text-[11px] rounded-md bg-stone-100 text-charcoal',tag));if(r.official)tags.append(el('span','px-2 py-1 text-[11px] rounded-md bg-teal-50 text-teal-800','Nguồn chính thức'));card.append(tags);}const row=el('div','news-actions');if(r.sources[0]?.url){const link=el('a','px-3 py-2 rounded-xl text-xs font-semibold bg-navy text-white','Đọc tin');link.href=r.sources[0].url;link.target='_blank';link.rel='noopener noreferrer';row.append(link);}row.append(clickButton('Nguồn ('+r.sources.length+')',()=>showSources(r)),clickButton(saved(r.id)?'★ Đã lưu':'☆ Lưu tin',()=>toggleSave(r)),clickButton('Sao chép',()=>copyText(formatNews([r]))));card.append(row);return card;};
+    const feed=$('feedContainer'),desktop=matchMedia('(min-width: 960px)').matches;
+    feed.className=desktop&&state.cat==='all'?'feed-dual':desktop?'feed-grid':'feed-mobile';
+    if(desktop&&state.cat==='all'){
+      for(const [cat,title] of [['project','Dự án & VLXD'],['export','Xuất khẩu Mỹ & EU'],['other','Tin khác']]){
+        const rows=list.filter(r=>r.cat===cat);if(!rows.length)continue;
+        const section=el('section','news-stream');const head=el('div','stream-head '+cat);
+        head.append(el('h3','',title),el('span','',rows.length+' tin'));section.append(head);
+        for(const r of rows)section.append(makeCard(r));feed.append(section);
+      }
+    }else for(const r of list)feed.append(makeCard(r));
+    $('periodLabel').textContent=state.cat==='saved'?'Tin đã lưu':state.days===1?'24 giờ gần nhất':state.days+' ngày gần nhất';
     $('emptyState').classList.toggle('hidden',list.length>0);
     $('emptyState').querySelector('p').textContent=!state.loaded&&state.cat!=='saved'?'Đang chờ tải bản tin':'Chưa có bản tin phù hợp';
     $('emptyState').querySelector('p:nth-child(2)').textContent=!state.loaded&&state.cat!=='saved'?'Chọn Làm mới nếu bản tin chưa hiển thị.':'Thử đổi bộ lọc hoặc từ khóa. Tin không có ngày đăng không được tính vào kỳ.';
     $('feedStatus').textContent=(state.api?'Nguồn riêng':'Nguồn công khai · tự làm mới mỗi 3 giờ')+(state.updated?' · Cập nhật '+fmt.format(new Date(state.updated)):'')+(state.coverage?' · '+state.coverage.ok+'/'+state.coverage.total+' nguồn hoạt động':'');
-    $('footerSummary').textContent='Đang hiển thị '+list.length+' bản tin'+(state.skipped?' · '+state.skipped+' dòng lỗi':'');
+    $('footerSummary').textContent=list.length+' bản tin'+(state.skipped?' · '+state.skipped+' dòng lỗi':'');
   }
   function formatNews(items){return ['HÄFELE BRIEFING',...items.map((r,i)=>[String(i+1)+'. '+r.title,r.summary,r.published?fmt.format(new Date(r.published)):'',...r.sources.filter(x=>x.url).map(x=>x.name+': '+x.url)].filter(Boolean).join('\n'))].join('\n\n');}
   async function copyText(value){try {if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(value);else {const a=el('textarea','');a.value=value;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)throw Error();}toast('Đã sao chép');}catch{toast('Không sao chép được trên trình duyệt này');}}
@@ -284,7 +366,7 @@
   $('categoryTabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;state.cat=b.dataset.cat;for(const v of $('categoryTabs').querySelectorAll('[data-cat]')){const active=v===b;v.className='cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition '+(active?'active bg-navy text-white shadow-sm':'bg-white text-slateMuted border border-hairline hover:text-navy');v.setAttribute('aria-pressed',String(active));}render();});
   $('timeFilters').addEventListener('click',e=>{const b=e.target.closest('[data-days]');if(!b)return;state.days=Number(b.dataset.days);for(const v of $('timeFilters').querySelectorAll('[data-days]')){const active=v===b;v.className='time-chip px-3 py-2 rounded-xl text-xs font-medium transition '+(active?'active bg-navy/10 border border-navy/20 text-navy':'bg-white border border-hairline text-slateMuted hover:text-navy');v.setAttribute('aria-pressed',String(active));}render();});
   const cache=store.get(keys.cache,null);state.api=apiUrl(state.api)||'';if(cache&&cache.api===(state.api||DEFAULT)&&Array.isArray(cache.items)){state.items=cache.items;state.updated=cache.updated;state.skipped=cache.skipped||0;state.coverage=cache.coverage||null;state.loaded=true;status('Tin lưu trước','warn');}
-  render();void refresh(state.api||DEFAULT);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!state.busy)void refresh(state.api||DEFAULT);});setInterval(()=>{if(!document.hidden&&!state.busy)void refresh(state.api||DEFAULT);},15*60*1000);
+  matchMedia('(min-width: 960px)').addEventListener('change',render);render();void refresh(state.api||DEFAULT);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!state.busy)void refresh(state.api||DEFAULT);});setInterval(()=>{if(!document.hidden&&!state.busy)void refresh(state.api||DEFAULT);},15*60*1000);
 })();
   </script>
 </body>
