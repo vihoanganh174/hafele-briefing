@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-27T10:14:54.588636Z",
-  "scanned": 326,
+  "updatedAt": "2026-12-27T18:03:52.141915Z",
+  "scanned": 325,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -21,7 +21,7 @@
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
       "scanned": 71,
-      "matched": 46
+      "matched": 44
     },
     {
       "name": "VLXD & nội thất",
@@ -39,13 +39,13 @@
       "name": "Thương mại Mỹ",
       "ok": true,
       "scanned": 6,
-      "matched": 4
+      "matched": 3
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 24,
-      "matched": 13
+      "scanned": 23,
+      "matched": 12
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
+      "publishedAt": "2026-12-27T13:35:43Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "http://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
+    {
+      "title": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnNZdy1uMDdvczMtcFpPNEJIU0dyckpmVjdlWFRsb2NFS3NiZTY0NXdxUkxuTjk1eVRWdVJRVHJFNE5XR0hZemk4TEJYbGVMczhKZUVJMmFoNWlrREYyTnBMVnAzZ0g3QUVZVXVxTWRsOG9jVjJnTnlPS3BJeWRRS2pEMUtPQWhGUU9yNlc5eFc?oc=5",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net",
+      "official": false,
+      "feed": "material_news"
+    },
     {
       "title": "Bộ Xây dựng: Giá chung cư, nhà riêng lẻ giảm đến 20%",
       "url": "https://vnexpress.net/bo-xay-dung-gia-chung-cu-nha-rieng-le-giam-den-20-5160709.html",
@@ -101,20 +129,6 @@
       "sourceUrl": "https://cafef.vn",
       "official": false,
       "feed": "project_news"
-    },
-    {
-      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
-      "publishedAt": "2026-12-26T20:36:37Z",
-      "category": "project",
-      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "http://hatinh.gov.vn",
-      "official": true,
-      "feed": "material_news"
     },
     {
       "title": "Thành phố giàu nhất Việt Nam muốn tìm nhà đầu tư xây tổ hợp trung tâm thương mại ngầm dưới công viên rộng 5,7 ha",
@@ -1201,6 +1215,33 @@
       "sourceUrl": "https://laodong.vn",
       "official": false,
       "feed": "material_news"
+    },
+    {
+      "title": "Dự án nghỉ dưỡng Hồ Ba Bể Ecolodge bị khai tử, hé lộ kế hoạch xây khách sạn mới",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObVRPSGZkOWQ4cDNvaXNRM1h4Tjc0TUo3X0JSaDIxUEtkUEJxeTNLZEx0QTlUNVhlUGhGWVNpTzctNzVnUU1zclhsb2NSOHBsdnJrdlJuU3dBaTRxSmM2VGo2WWN0VkpCNXZYdDA4LWlnUm0yQlZYdmQzRG9QWjROSm5MMW45dUItc1dJaHJzUjZvdm42UERkTnpxajJvcHVnUi1IMjZWY19ncHBzVUJNWmx0a19KbU1lMGc?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Khách sạn & nghỉ dưỡng",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Quảng Ngãi dự kiến đầu tư bệnh viện 450 giường, vốn 650 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTkRLeFlyWTJmOVZhbzB3VDNVTFd4akNsOGVXUmRxUjBQZF9sSzVRa1Yyb0VEUGx3aUdzLXg2Yms1SmQ2SW9pLVJocXVCcXVqc1VaSGczT0ZrM2J2d2pKUDBveVd0cmdVbVJyaWM2NEQtX1lXVzRsVWQxVHlUbWVZM1h3X0ctTUVpQTFpcHlsUDNMMkk?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Đại Đoàn Kết",
+      "tags": [
+        "Y tế"
+      ],
+      "sourceUrl": "https://daidoanket.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Các bộ, ngành họp về chủ trương xây dựng bệnh viện chuyên sâu chữa ung thư cho trẻ em",
