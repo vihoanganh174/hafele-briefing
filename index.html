@@ -73,7 +73,7 @@
           </h1>
           <span id="statusPill" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 text-amber-800 border border-amber-200/70 whitespace-nowrap">
             <span id="statusDot" class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-            <span id="statusText">Chưa kết nối</span>
+            <span id="statusText">Đang cập nhật</span>
           </span>
         </div>
         <p class="text-xs text-slateMuted mt-0.5 truncate">
@@ -91,7 +91,7 @@
           <span class="hidden sm:inline">Làm mới</span>
         </button>
 
-        <button onclick="openSettingsModal()" title="Cài đặt nguồn Google Apps Script"
+        <button onclick="openSettingsModal()" title="Cài đặt nguồn tin"
           class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white border border-hairline text-navy hover:bg-stone-50 active:scale-95 transition shadow-sm">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="3"></circle>
@@ -103,6 +103,7 @@
   </header>
 
   <main class="max-w-2xl mx-auto px-4 pt-4">
+    <div id="feedStatus" class="mb-3 px-3 py-2 rounded-xl bg-white border border-hairline text-xs text-slateMuted" role="status">Đang tải bản tin tự động…</div>
     <section class="grid grid-cols-3 gap-2.5 mb-4">
       <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
         <p class="text-[11px] text-slateMuted font-medium">Tin đã quét</p>
@@ -113,7 +114,7 @@
         <p id="statGroups" class="font-serif text-xl font-semibold text-navy mt-0.5">0</p>
       </div>
       <div class="bg-white border border-hairline rounded-2xl px-3.5 py-3 shadow-[0_1px_2px_rgba(22,42,66,0.03)]">
-        <p class="text-[11px] text-slateMuted font-medium">Nguồn gộp</p>
+        <p class="text-[11px] text-slateMuted font-medium">Tin có nguồn</p>
         <p id="statSources" class="font-serif text-xl font-semibold text-sage mt-0.5">0</p>
       </div>
     </section>
@@ -134,10 +135,11 @@
         <input id="searchInput" type="text" placeholder="Tìm dự án, EUDR, thuế, LED, tủ bếp..."
           class="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-white border border-hairline text-sm text-charcoal placeholder:text-slateMuted/70 focus:outline-none focus:border-navy/40 transition" />
       </div>
-      <div class="flex items-center gap-1.5 shrink-0" id="timeFilters">
+      <div class="flex flex-wrap items-center gap-1.5 shrink-0" id="timeFilters">
         <button data-days="1" class="time-chip px-3 py-2 rounded-xl text-xs font-medium bg-white border border-hairline text-slateMuted hover:text-navy transition">Hôm nay</button>
         <button data-days="3" class="time-chip px-3 py-2 rounded-xl text-xs font-medium bg-white border border-hairline text-slateMuted hover:text-navy transition">3 ngày</button>
         <button data-days="7" class="time-chip active px-3 py-2 rounded-xl text-xs font-medium bg-navy/10 border border-navy/20 text-navy transition">7 ngày</button>
+        <button data-days="30" class="time-chip px-3 py-2 rounded-xl text-xs font-medium bg-white border border-hairline text-slateMuted hover:text-navy transition">30 ngày</button>
       </div>
     </div>
 
@@ -174,8 +176,8 @@
     <div class="bg-white w-full max-w-lg rounded-t-3xl sm:rounded-3xl border border-hairline shadow-2xl p-5 sm:p-6">
       <div class="flex items-start justify-between gap-3 mb-4">
         <div>
-          <h3 class="font-serif text-lg font-semibold text-navy">Kết nối nguồn dữ liệu thật</h3>
-          <p class="text-xs text-slateMuted mt-0.5">Dán URL Web App từ Google Apps Script để tự động đồng bộ nguồn RSS trong Google Sheets.</p>
+          <h3 class="font-serif text-lg font-semibold text-navy">Nguồn bản tin</h3>
+          <p class="text-xs text-slateMuted mt-0.5">Mặc định tin tự động từ các nguồn báo chí và cơ quan công khai. Chỉ nhập URL dưới đây nếu muốn đổi sang nguồn Google Sheets riêng.</p>
         </div>
         <button onclick="closeSettingsModal()" class="p-1.5 rounded-full hover:bg-stone-100 text-slateMuted">✕</button>
       </div>
@@ -183,7 +185,7 @@
       <input id="apiUrlInput" type="url" placeholder="https://script.google.com/macros/s/AKfycb.../exec"
         class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-hairline text-xs text-charcoal focus:outline-none focus:border-navy/50 mb-3" />
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <button onclick="clearApiUrl()" class="px-3.5 py-2 rounded-xl text-xs font-medium text-terracotta hover:bg-rose-50 transition">Ngắt kết nối</button>
+        <button onclick="clearApiUrl()" class="px-3.5 py-2 rounded-xl text-xs font-medium text-terracotta hover:bg-rose-50 transition">Dùng nguồn tự động</button>
         <button onclick="testAndSaveApiUrl()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-navy text-white hover:bg-navy/90 active:scale-95 transition">Lưu & Kiểm tra kết nối</button>
       </div>
     </div>
@@ -201,7 +203,8 @@
     set(k,v) { try {localStorage.setItem(k, JSON.stringify(v)); return true;} catch {return false;} },
     remove(k) { try {localStorage.removeItem(k);} catch {} } };
   const keys = {api:'hafele.briefing.api.v1', cache:'hafele.briefing.cache.v1', saved:'hafele.briefing.saved.v1'};
-  const state = {api:store.get(keys.api,''), items:[], saved:store.get(keys.saved,[]), cat:'all', days:7, query:'', updated:null, busy:false, skipped:0};
+  const DEFAULT='https://raw.githubusercontent.com/vihoanganh174/hafele-briefing/main/briefing.json';
+  const state = {api:store.get(keys.api,''), items:[], saved:store.get(keys.saved,[]), cat:'all', days:7, query:'', updated:null, busy:false, skipped:0, coverage:null, loaded:false};
   if(!Array.isArray(state.saved))state.saved=[];
   const text = v => typeof v === 'string' || typeof v === 'number' ? String(v).trim() : '';
   const clean = v => text(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase().replace(/\s+/g,' ').trim();
@@ -227,14 +230,15 @@
       const summary=text(pick(r,'summary','description','snippet','content','Summary','Tóm tắt'));
       const cat=category(pick(r,'category','type','topic','Category','Nhóm'));
       const sourceName=text(pick(r,'sourceName','publisher','source','Source','Nguồn'));
+      const tags=Array.isArray(r.tags)?r.tags.map(text).filter(Boolean).slice(0,4):[];const official=r.official===true;
       const id=clean(title);
       const sources=[];if(url||sourceName)sources.push({name:sourceName||'Nguồn gốc',url});
       for(const x of Array.isArray(r.sources)?r.sources:[]){const l=safeUrl(typeof x==='string'?x:pick(x||{},'url','link','href'));const n=typeof x==='string'?(l?'Nguồn tham khảo':text(x)):text(pick(x||{},'name','title','source','publisher'));if(l||n)sources.push({name:n||'Nguồn tham khảo',url:l});}
-      const previous=grouped.get(id);if(previous){previous.count++;previous.sources.push(...sources);if(published&&(!previous.published||published>previous.published))previous.published=published;if(!previous.summary&&summary)previous.summary=summary;if(previous.cat==='other')previous.cat=cat;}
-      else grouped.set(id,{id,title,summary,published,cat,sources,count:1});
+      const previous=grouped.get(id);if(previous){previous.count++;previous.sources.push(...sources);if(published&&(!previous.published||published>previous.published))previous.published=published;if(!previous.summary&&summary)previous.summary=summary;if(previous.cat==='other')previous.cat=cat;previous.tags=[...new Set([...previous.tags,...tags])];previous.official=previous.official||official;}
+      else grouped.set(id,{id,title,summary,published,cat,sources,count:1,tags,official});
     }
     const items=[...grouped.values()].map(r=>({...r,sources:[...new Map(r.sources.map(x=>[x.url||clean(x.name),x])).values()]})).sort((a,b)=>(b.published||'').localeCompare(a.published||''));
-    return {items,skipped};
+    return {items,skipped,updatedAt:dateOf(json?.updatedAt),coverage:json?.schema==='hafele-briefing.v1'?{scanned:Number(json.scanned),ok:Number(json.sourcesOK),total:Number(json.sourcesTotal)}:null};
   }
   const fmt=new Intl.DateTimeFormat('vi-VN',{dateStyle:'short',timeStyle:'short',timeZone:'Asia/Ho_Chi_Minh'});
   function status(value,kind){$('statusText').textContent=value;$('statusPill').className='inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium whitespace-nowrap '+(kind==='live'?'bg-emerald-50 text-emerald-800 border border-emerald-200':'bg-amber-50 text-amber-800 border border-amber-200');$('statusDot').className='w-1.5 h-1.5 rounded-full '+(kind==='live'?'bg-emerald-500':'bg-amber-500');}
@@ -252,27 +256,35 @@
   function showSources(r){$('sourceModalTitle').textContent=r.title;const list=$('sourceModalList');list.replaceChildren();for(const src of r.sources){let node=el(src.url?'a':'div','block p-3 border rounded-xl border-hairline text-sm text-navy',src.name);if(src.url){node.href=src.url;node.target='_blank';node.rel='noopener noreferrer';}list.append(node);}if(!r.sources.length)list.append(el('p','text-sm text-slateMuted','Nguồn chưa gửi liên kết bài viết.'));$('sourceModal').classList.remove('hidden');}
   function render(){
     const list=visible();$('feedContainer').replaceChildren();
-    $('statRaw').textContent=state.items.reduce((n,x)=>n+x.count,0).toLocaleString('vi-VN');$('statGroups').textContent=state.items.length.toLocaleString('vi-VN');$('statSources').textContent=state.items.reduce((n,x)=>n+x.sources.length,0).toLocaleString('vi-VN');$('savedCount').textContent=state.saved.length;
+    $('statRaw').textContent=(state.coverage&&Number.isFinite(state.coverage.scanned)?state.coverage.scanned:state.items.reduce((n,x)=>n+x.count,0)).toLocaleString('vi-VN');$('statGroups').textContent=state.items.length.toLocaleString('vi-VN');$('statSources').textContent=state.items.filter(x=>x.sources.some(s=>s.url)).length.toLocaleString('vi-VN');$('savedCount').textContent=state.saved.length;
     $('updatedAtText').textContent='Cập nhật: '+(state.updated?fmt.format(new Date(state.updated)):'--:--');
-    for(const r of list){const card=el('article','bg-white border border-hairline rounded-2xl p-4 shadow-sm');const meta=el('div','flex flex-wrap items-center gap-2 mb-2 text-xs text-slateMuted');meta.append(el('span','bg-navy/10 rounded-full px-2 py-1 font-semibold text-navy',categoryLabel(r.cat)),el('span','',r.published?fmt.format(new Date(r.published)):'Chưa có ngày đăng'));card.append(meta,el('h2','font-serif text-xl font-semibold leading-snug text-navy',r.title));if(r.summary)card.append(el('p','text-sm text-charcoal leading-relaxed mt-2 whitespace-pre-line',r.summary));const row=el('div','flex flex-wrap gap-2 mt-4');row.append(clickButton('Nguồn ('+r.sources.length+')',()=>showSources(r)),clickButton(saved(r.id)?'★ Đã lưu':'☆ Lưu tin',()=>toggleSave(r)),clickButton('Sao chép',()=>copyText(formatNews([r]))));card.append(row);$('feedContainer').append(card);}
+    for(const r of list){const card=el('article','bg-white border border-hairline rounded-2xl p-4 shadow-sm');const meta=el('div','flex flex-wrap items-center gap-2 mb-2 text-xs text-slateMuted');meta.append(el('span','bg-navy/10 rounded-full px-2 py-1 font-semibold text-navy',categoryLabel(r.cat)),el('span','',r.published?fmt.format(new Date(r.published)):'Chưa có ngày đăng'));card.append(meta,el('h2','font-serif text-xl font-semibold leading-snug text-navy',r.title));if(r.summary)card.append(el('p','text-sm text-charcoal leading-relaxed mt-2 whitespace-pre-line',r.summary));if(r.tags?.length||r.official){const tags=el('div','flex flex-wrap gap-1 mt-2');for(const tag of r.tags||[])tags.append(el('span','px-2 py-1 text-[11px] rounded-md bg-stone-100 text-charcoal',tag));if(r.official)tags.append(el('span','px-2 py-1 text-[11px] rounded-md bg-teal-50 text-teal-800','Nguồn chính thức'));card.append(tags);}const row=el('div','flex flex-wrap gap-2 mt-4');if(r.sources[0]?.url){const link=el('a','px-3 py-2 rounded-xl text-xs font-semibold bg-navy text-white','Đọc tin');link.href=r.sources[0].url;link.target='_blank';link.rel='noopener noreferrer';row.append(link);}row.append(clickButton('Nguồn ('+r.sources.length+')',()=>showSources(r)),clickButton(saved(r.id)?'★ Đã lưu':'☆ Lưu tin',()=>toggleSave(r)),clickButton('Sao chép',()=>copyText(formatNews([r]))));card.append(row);$('feedContainer').append(card);}
     $('emptyState').classList.toggle('hidden',list.length>0);
-    $('emptyState').querySelector('p').textContent=!state.api&&state.cat!=='saved'?'Chưa kết nối nguồn tin':'Chưa có bản tin phù hợp';
-    $('emptyState').querySelector('p:nth-child(2)').textContent=!state.api&&state.cat!=='saved'?'Mở Cài đặt và nhập URL Google Apps Script để lấy bản tin thật.':'Thử đổi bộ lọc hoặc từ khóa. Tin không có ngày đăng không được tính vào kỳ.';
+    $('emptyState').querySelector('p').textContent=!state.loaded&&state.cat!=='saved'?'Đang chờ tải bản tin':'Chưa có bản tin phù hợp';
+    $('emptyState').querySelector('p:nth-child(2)').textContent=!state.loaded&&state.cat!=='saved'?'Chọn Làm mới nếu bản tin chưa hiển thị.':'Thử đổi bộ lọc hoặc từ khóa. Tin không có ngày đăng không được tính vào kỳ.';
+    $('feedStatus').textContent=(state.api?'Nguồn riêng':'Nguồn công khai · tự làm mới mỗi 3 giờ')+(state.updated?' · Cập nhật '+fmt.format(new Date(state.updated)):'')+(state.coverage?' · '+state.coverage.ok+'/'+state.coverage.total+' nguồn hoạt động':'');
     $('footerSummary').textContent='Đang hiển thị '+list.length+' bản tin'+(state.skipped?' · '+state.skipped+' dòng lỗi':'');
   }
   function formatNews(items){return ['HÄFELE BRIEFING',...items.map((r,i)=>[String(i+1)+'. '+r.title,r.summary,r.published?fmt.format(new Date(r.published)):'',...r.sources.filter(x=>x.url).map(x=>x.name+': '+x.url)].filter(Boolean).join('\n'))].join('\n\n');}
   async function copyText(value){try {if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(value);else {const a=el('textarea','');a.value=value;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)throw Error();}toast('Đã sao chép');}catch{toast('Không sao chép được trên trình duyệt này');}}
   async function load(url){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch(url,{method:'GET',credentials:'omit',cache:'no-store',signal:controller.signal});if(!response.ok)throw Error('HTTP '+response.status);return normalize(await response.json());}finally{clearTimeout(timeout);}}
-  async function refresh(url,save=false){if(state.busy)return false;state.busy=true;$('refreshBtn').disabled=true;$('refreshIcon').classList.add('spin-active');try{const payload=await load(url);state.items=payload.items;state.skipped=payload.skipped;state.updated=new Date().toISOString();if(save){state.api=url;store.set(keys.api,url);}store.set(keys.cache,{api:state.api,items:state.items,updated:state.updated,skipped:state.skipped});status('Đã kết nối','live');render();toast('Đã cập nhật bản tin');return true;}catch{status(state.items.length?'Dữ liệu lưu trước':'Kết nối lỗi','warn');toast('Không tải được nguồn JSON. Kiểm tra URL và quyền truy cập.');return false;}finally{state.busy=false;$('refreshBtn').disabled=false;$('refreshIcon').classList.remove('spin-active');}}
-  window.handleRefresh=()=>state.api?refresh(state.api):window.openSettingsModal();window.openSettingsModal=()=>{$('apiUrlInput').value=state.api;$('settingsModal').classList.remove('hidden');};window.closeSettingsModal=()=>$('settingsModal').classList.add('hidden');window.closeSourceModal=()=>$('sourceModal').classList.add('hidden');
+  async function refresh(url,save=false){if(state.busy)return false;state.busy=true;$('refreshBtn').disabled=true;$('refreshIcon').classList.add('spin-active');try{
+    let payload;
+    if(url===DEFAULT){try{payload=await load(DEFAULT+'?v='+Math.floor(Date.now()/300000));}catch{payload=await load(new URL('briefing.json',location.href).href+'?v='+Math.floor(Date.now()/300000));}if(!payload.updatedAt||!payload.coverage)throw Error('Invalid public snapshot');}
+    else payload=await load(url);
+    state.items=payload.items;state.skipped=payload.skipped;state.updated=payload.updatedAt||new Date().toISOString();state.coverage=payload.coverage;state.loaded=true;if(save){state.api=url;store.set(keys.api,url);}
+    store.set(keys.cache,{api:state.api||DEFAULT,items:state.items,updated:state.updated,skipped:state.skipped,coverage:state.coverage});
+    const old=Date.now()-new Date(state.updated).getTime()>8*3600000;status(old?'Tin lưu trước':url===DEFAULT?'Tự động cập nhật':'Đã kết nối',old?'warn':'live');render();if(save)toast('Đã kết nối nguồn riêng');return true;
+    }catch{state.loaded=true;status(state.items.length?'Tin lưu trước':'Chưa tải được tin','warn');render();if(!state.items.length||save)toast('Chưa tải được nguồn tin. Thử làm mới lại.');return false;}finally{state.busy=false;$('refreshBtn').disabled=false;$('refreshIcon').classList.remove('spin-active');}}
+  window.handleRefresh=()=>refresh(state.api||DEFAULT);window.openSettingsModal=()=>{$('apiUrlInput').value=state.api;$('settingsModal').classList.remove('hidden');};window.closeSettingsModal=()=>$('settingsModal').classList.add('hidden');window.closeSourceModal=()=>$('sourceModal').classList.add('hidden');
   window.testAndSaveApiUrl=async()=>{const url=apiUrl($('apiUrlInput').value.trim());if(!url){toast('Nhập URL Web App Google Apps Script dạng /exec');return;}if(await refresh(url,true))window.closeSettingsModal();};
-  window.clearApiUrl=()=>{if(state.busy)return;state.api='';state.items=[];state.updated=null;state.skipped=0;store.remove(keys.api);store.remove(keys.cache);status('Chưa kết nối','warn');render();window.closeSettingsModal();toast('Đã ngắt kết nối');};
+  window.clearApiUrl=()=>{if(state.busy)return;state.api='';state.items=[];state.updated=null;state.skipped=0;state.coverage=null;state.loaded=false;store.remove(keys.api);store.remove(keys.cache);status('Đang cập nhật','warn');render();window.closeSettingsModal();void refresh(DEFAULT);};
   window.copyAllFiltered=()=>{const list=visible();if(!list.length){toast('Chưa có bản tin để sao chép');return;}copyText(formatNews(list));};
   $('searchInput').addEventListener('input',e=>{state.query=e.target.value;render();});
   $('categoryTabs').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;state.cat=b.dataset.cat;for(const v of $('categoryTabs').querySelectorAll('[data-cat]')){const active=v===b;v.className='cat-tab px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition '+(active?'active bg-navy text-white shadow-sm':'bg-white text-slateMuted border border-hairline hover:text-navy');v.setAttribute('aria-pressed',String(active));}render();});
   $('timeFilters').addEventListener('click',e=>{const b=e.target.closest('[data-days]');if(!b)return;state.days=Number(b.dataset.days);for(const v of $('timeFilters').querySelectorAll('[data-days]')){const active=v===b;v.className='time-chip px-3 py-2 rounded-xl text-xs font-medium transition '+(active?'active bg-navy/10 border border-navy/20 text-navy':'bg-white border border-hairline text-slateMuted hover:text-navy');v.setAttribute('aria-pressed',String(active));}render();});
-  const cache=store.get(keys.cache,null);state.api=apiUrl(state.api)||'';if(cache&&cache.api===state.api&&state.api&&Array.isArray(cache.items)){state.items=cache.items;state.updated=cache.updated;state.skipped=cache.skipped||0;status('Dữ liệu lưu trước','warn');}
-  render();if(state.api)void refresh(state.api);
+  const cache=store.get(keys.cache,null);state.api=apiUrl(state.api)||'';if(cache&&cache.api===(state.api||DEFAULT)&&Array.isArray(cache.items)){state.items=cache.items;state.updated=cache.updated;state.skipped=cache.skipped||0;state.coverage=cache.coverage||null;state.loaded=true;status('Tin lưu trước','warn');}
+  render();void refresh(state.api||DEFAULT);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!state.busy)void refresh(state.api||DEFAULT);});setInterval(()=>{if(!document.hidden&&!state.busy)void refresh(state.api||DEFAULT);},15*60*1000);
 })();
   </script>
 </body>

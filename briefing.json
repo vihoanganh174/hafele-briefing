@@ -1,0 +1,1574 @@
+{
+  "schema": "hafele-briefing.v1",
+  "updatedAt": "2026-12-27T01:29:41.899911Z",
+  "scanned": 328,
+  "sourcesOK": 9,
+  "sourcesTotal": 9,
+  "sources": [
+    {
+      "name": "VnExpress Bất động sản",
+      "ok": true,
+      "scanned": 60,
+      "matched": 0
+    },
+    {
+      "name": "VnExpress Kinh doanh",
+      "ok": true,
+      "scanned": 60,
+      "matched": 0
+    },
+    {
+      "name": "Dự án xây dựng Việt Nam",
+      "ok": true,
+      "scanned": 71,
+      "matched": 47
+    },
+    {
+      "name": "VLXD & nội thất",
+      "ok": true,
+      "scanned": 39,
+      "matched": 35
+    },
+    {
+      "name": "Xuất khẩu Việt Nam",
+      "ok": true,
+      "scanned": 37,
+      "matched": 11
+    },
+    {
+      "name": "Thương mại Mỹ",
+      "ok": true,
+      "scanned": 4,
+      "matched": 2
+    },
+    {
+      "name": "Thương mại EU",
+      "ok": true,
+      "scanned": 25,
+      "matched": 13
+    },
+    {
+      "name": "European Commission – Trade",
+      "ok": true,
+      "scanned": 30,
+      "matched": 1
+    },
+    {
+      "name": "US Federal Register",
+      "ok": true,
+      "scanned": 2,
+      "matched": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
+      "publishedAt": "2026-12-26T20:36:37Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "http://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
+    {
+      "title": "Small Timber Firms Get No Grace Period When the EUDR Takes Effect",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uZXJESVVVTjREMWk0T0pGQzVJN3oyUVZoNmYxbktncjdIS2E4eXd6Rl9TUlc3Zk9vVC1RRVpTbkpFQkxkSVZWWlJpaEQ5d0Z2OXpxZEhocVVFNFE0SkQ2Y3h5Ykp3NEk?oc=5",
+      "publishedAt": "2026-12-26T06:31:20Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Phú Thọ quy hoạch khu đô thị gần 42 ha, vốn đầu tư hơn 5.600 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkcxTFhVMk5XUC1ZbTNHVHB3TEMySFI3YkZzSHVTeTNUeUNyVVRmcFUyb0oyM1VlS2VqM1pVQUd0V3FxdTJ5dU9zNUlsQ1h0ZWZUTVpHRmhWeVM1QTMxb1pSNXJxQU10bFBSV0FiQ0FNUjNXc1pfYXNXU25BQk92TmZ5SlotVnI2THJiUHdFZGpZaHUxNTREN1Q1a004TVdjZDFWVUZkajUtdw?oc=5",
+      "publishedAt": "2026-12-26T06:05:01Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Thanh Hóa chấp thuận đầu tư khu đô thị gần 10.000 tỷ đồng tại Quảng Phú",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRW9WeHRKem1kSnJ2QkFIX215SnBEenlqcGtMMW0tUmh0SVZvem9PV3ZKM3VpeUdfZUx0cGpXRFpKWm04cVljRUxiX2ZSZjU1ZkpnRHhWUEM1eFZKa2VfMFZPZkdwajRIZGtHSEQzakFpQW4tdDFydFBsZnp2SExBcUUyc1lxejduaEI2Ti1ZVEF3bkRmazNuRUhvMVM4WTJvb2h1UG9uUHcyZHNWaW1tUkFMYnNYNUFsRFZQRjYtaDNMRXdC?oc=5",
+      "publishedAt": "2026-12-26T04:16:00Z",
+      "category": "project",
+      "sourceName": "batdongsan.baoxaydung.vn",
+      "tags": [
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://batdongsan.baoxaydung.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Khi công nghệ Việt biến gánh nặng môi trường thành vật liệu xây dựng tiêu chuẩn quốc tế",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDJwOEFlWmNGQVZUZFJ2S2FIN3JhTXF1TzVfV1JkUUFFanhNQVdSUnVmZ2c2VkZnVWM2bzhSNmRsaWRUVHo3VzFsMmpPU1czcG9XY05PNkJmNEttUjNRanNBOHNxeEk5UjBKRGFFYjNfaWFBTVV0bGtDbGdZMG1yZEt6c3RoaERXa3ljRFllalpLYzlzU2JQQWhRYjdWX0t1eklYWTBVLS1UWVdpUDdqenYzWXJ1ay1vdW8zTS1MSk4?oc=5",
+      "publishedAt": "2026-12-26T03:19:23Z",
+      "category": "project",
+      "sourceName": "Báo Nhân Dân điện tử",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Phú Thọ tìm nhà đầu tư cho khu đô thị phức hợp 4,3 tỷ USD, quy mô hơn 38.000 căn nhà",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHN0c3MxX2JUVHJINFcxbW9pVGxHUFo0amxKTkwxSG1ZOV9PZFA5Q3M5ajczcHVBVngyR1VfaUh3czgzLUFVc3lIVkd0aG5kRURJY2RsNVlpU1VDM2tQcTRMeVpobHVOc05xYTA2cmIzSUo5ZDJzZkFuaDIxZ0tPblhOTXQxaXhvcXZzT2NlZGFCVElTNGtIRmFCNWlndmdEX0VSM1prQkRxQzJubGFFYnladEZvNjhkcHpz?oc=5",
+      "publishedAt": "2026-12-25T06:30:01Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Theo chân nhà đầu tư tham quan hai khu đô thị của Nam Long",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1dUMl9SOEttVXJzZnNYSGN2Y01VZFdaaEdLVFZHV1JqeUczbjNLR1AxZEdta1hEbWdOOFExVy0zZERGT1B2eGkyUnlzM21Da29KaElWbkpxb3BLVlU0WVJKNTFVMG5BZkVLdUhPeURzNTlxRVpjYW10X2x0M1d0LWtDVUp0TmU3dkc0OHlHczhudU5XcUlaUVg4d0VRU1k?oc=5",
+      "publishedAt": "2026-12-25T04:30:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Hé lộ dự án nhà ở xã hội gần 5.000 căn hộ, quy mô gần 30ha của Hateco tại Quảng Ninh",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGpzZ2I0bjh4MzBkdm9tTElhN0RGMm1zb2djdnBpbVVKQlBzMC1sLTYydUpycUgwRG0tcnhfOHVuNDlyQzJSdl9RTS1RZmRkRkswQldqLWFwcUxmOFRQX2dseTFRbjFOVmFSY0hVWDFIR1VGQi1QYnhkdkFFRlpsTWdPRDVRMThIRGF4Mk5DaUV6TmJxWG1sWmFzVFdPVHlyWHNMdVZLR3c2cWFXMExiRnRMcU1OeEtnMWtHYTBlbw?oc=5",
+      "publishedAt": "2026-12-25T04:00:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Phú Thọ mời thầu dự án khu đô thị sinh thái hơn 112.000 tỉ đồng",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpGUHZnUjh2c3JjUGYxYkJjX0lhei1yUGNMX21OS3JOWGRtbWZvaC1oS0dHVGRubXFndXozWTB5WHJoSE8yaUNGdXNsRnMyOENkaXZEZjdCbEhSQ0ZhQnBOSklLNjl6WC1jY1Z1T250VWlzZ0xwWkpORjdtZ2hLVXpsNWlrN1lSRG56R05URWZsZTR1d21sa0pjMFdXdUpsMzNnOGR0cWdFUQ?oc=5",
+      "publishedAt": "2026-12-24T13:51:01Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Xây dựng Bệnh viện Hữu nghị Đa khoa Nghệ An trở thành bệnh viện hạng đặc biệt",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHJMY1hCZzZGdTFfczNhdFAzRDVsVmZFR2ZGZ0wtbWJ4Y280cXV4WjJUSlJCaE8yd2llYUhaaWh2N19XYkgtN0kyMU5aX3NlbHJpZUpxV21jV1A1Tnc1MHJHMllNMXlfUUZJN0VrYnVyNjZIMEtIME0tLUZmblZyaWNPZmw5bXY0VFJJdTBJMmc4RjFJbzQ4SkdRU1AxRHVaNHQxeEF6QzByQ3Raemp3QTd3?oc=5",
+      "publishedAt": "2026-12-24T13:24:01Z",
+      "category": "project",
+      "sourceName": "Báo Nghệ An",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baonghean.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Khởi công khu đô thị nghỉ dưỡng hơn 5.300 tỷ đồng tại Hà Nội",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0Izd0Y4aU5VZEtaSTlDT3VwSl9WMW1POVZYUUNYWTVwUW43VENtZUFDOWFPc0hyRll2LVVjWmFTeHVhMk5veGV5UVhzb2w2VUNYUjVlQVpScVYwN1lBWFFYSHdDSjhRWHExTnhiRmVfQlJ0X0xwUmdsWElaVzJJakVfYXNBenp2cnpBaHVsRU11aFk0RnIzd3hmREYzVndi?oc=5",
+      "publishedAt": "2026-12-24T13:10:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Khách sạn & nghỉ dưỡng",
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Gian hàng Việt Nam tại triển lãm đồ gỗ và nội thất WOFX 2026: Tăng cường hiện diện, kết nối đối tác ...",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdTlwQUc4bkRvUjAwOGV0bUhzVE9rMHpIRGswV2dlLVdUWUxCOTFxZGlWWl9WVzJhTjdTRmFWZ1oyTG4yM1p4U1kzMzNzRDhUVl9HTWVpM253TDdMRW1SRUx4ektjVEpyUmxQcW5WMVhicnBKTEJLT0FWR2I3Zm5pd0FTSWN3X1N3X0h0d01Nc2RCN1hub2hQSUdjbk04ZlNmaXpIcjN3N0JJMERQN0xpeEtEOUpXX0hWbEtUbVBfWWV0ajlBaUxnOTc4bGhBaHNLNi1wTmFxVWx4ZUZETWhqdmZ6cVFzRlAtZVY1Z1FSZDNyNWV5dUZmZXl1cUVWVmlkZ3RoT3kwR0I?oc=5",
+      "publishedAt": "2026-12-24T10:36:43Z",
+      "category": "project",
+      "sourceName": "dangcongsan.vn",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://dangcongsan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Sơn La tìm nhà đầu tư khu đô thị 686 ha, vốn gần 42.860 tỷ đồng tại Mộc Châu",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamJjX29odDlRcnBBNmN1cEE2Z2lSd1Y1MmxHZFlseWdtRi13TG9zSWF6bWE2SE04dTNMQ2VPTXNHNDFVTHFySThxRWxTVTlUSEJORTNGbWF5RUlXaFBlVURrTjhWZEhkQ3llOWZJX0dxeHV4dGR1ajZNR05CSkhJeVRDT1NiYnZYWFlaQnhUd1NXSFZHZEFYMHBsMS02Znhyb0lZUk96YUVTcUJweXM1MXJCSzM?oc=5",
+      "publishedAt": "2026-12-24T09:30:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Ninh Bình: Động thổ xây dựng 416 căn hộ chung cư cho thuê tại phường Nam Định",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHRPRUZid2pxcE15OWNCT3MzUTVyNWtIWWI4a3NYWVBtbDF3VlVSbjdVbXhFQnlVdmVFZjRiYlZILXFDVXF5V0ZMTENhRWx0UDdSUDlwM2s2NmE2V3Z3N1ktMXBCaVM4MEpvOGd4THhuc0N1VU5NX2ZwOVlLTVVLRFVqci1HVjhPX1hFekhpVjRhbTlsTkJWWTFRb1NnM0NNcnh4TjF3?oc=5",
+      "publishedAt": "2026-12-24T08:40:27Z",
+      "category": "project",
+      "sourceName": "Báo Đại Đoàn Kết",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://daidoanket.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Quảng Ninh: Khởi công dự án nhà ở xã hội hơn 5.100 căn hộ tại Liên Hòa",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZmozV09qcVFNbTZOZDluN2JlWk9vNUdiaXNRZy1KeEUzVnZKdDBRaHhGWXNBRlpvLXMyU1ZoclFWdlVXdnkxM25RS2R1aENiQ1JkdW84WWR0b3JIdnRCR25QeU9HZjMzdzRYRkVVVUVxVTdrOXRxcEt0YzRYSEM3cVRaMEFtMGtaUkZXaEFYZzB5NVNiQ2lqdWp2Y1B0ZjE2VHMtQWZEUnlfRy13SDFQN1JtSW02VW5wRjZpdUtTazI3QQ?oc=5",
+      "publishedAt": "2026-12-24T08:30:00Z",
+      "category": "project",
+      "sourceName": "batdongsan.baoxaydung.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://batdongsan.baoxaydung.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Phú Thọ tìm nhà đầu tư khu dân cư gần 790 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXVLSG9vSDdqYVpSTWxHWXdPWTlMNmtteDBSN3Fya3RNUnJ3R3dhRk9kNXR5VlhTRmxDeTVuSTZZUzdWcUhsVy1kT196MFlKeFRRX3RuVHJkMHNVeW00Q2lPSGFMU2ljY01WT3hEcFdkWVNyam9IUklGM2JhdUdpQmN5UERxTVBZQzhFVDNrODlCekE?oc=5",
+      "publishedAt": "2026-12-24T08:24:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Liên danh Flamingo khởi công khu đô thị hơn 5.300 tỷ đồng ở Đông Anh",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVleGpTdlVTeDBEaV9LS0dEeWhERWRjLW9HMmR0N2l6MHMxY2FqRFQzSzZFdktHelpRM3c1M0xQZmpUa19uVWF5cmkzblJ0dWMtU0V4empoN2VVNG1QOEdNYzFINXpWd0dwSTU1QVFseUwwdW9pV0JBSkxiM3Qyd20zeHZaX1hFcFc1RTN4UUhxdUQzMDE3em8yVTJJNy02MVBGNF8zZkFjZw?oc=5",
+      "publishedAt": "2026-12-24T08:09:49Z",
+      "category": "project",
+      "sourceName": "VietnamFinance",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://vietnamfinance.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Thêm 5.115 căn hộ nhà ở xã hội được xây dựng tại Quảng Ninh",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmg0R3JPZnVGSWJpTEIwNWJmb1NRSXJtc05Uc1JPOWMyaFdrYWtZTXZJQW5fSENBS3NQaDdCcGM3WFFmY1VvTFBleDNYenR0MFNBOEM0cUZmYTV4ME1DU3lhUWxzdjJTdHlIM0hsckFtRzlER0x4TTQxTnZRTDZVeG5DbHF1bmlJNWpNaVk5aUFrUmJXSVhZZWhJT0xGOHA3M19mZEFrMA?oc=5",
+      "publishedAt": "2026-12-24T07:55:00Z",
+      "category": "project",
+      "sourceName": "baochinhphu.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baochinhphu.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Xuất khẩu gỗ năm 2027 hướng tới mốc vượt 20 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaFZnXzRmbDc1TFZsbWVmTDU5b2VwUzkyc1p3cUNBSTh4bWRvcDZXWWwxRDcydDdwSU9KbXNNcml5eGY5RWl3cDZhUldrNFU0dWJ0NU1iWkxMSWV0c1NjdDBKYzgtV3RLWEo2RThwQVR1cENGSXp0NUtCUEZHWFhhODljOGpzOVdRcTNuUw?oc=5",
+      "publishedAt": "2026-12-23T05:49:00Z",
+      "category": "export",
+      "sourceName": "Báo Thanh Hóa",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://baothanhhoa.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Đắk Lắk đưa khu đô thị sân golf hồ Ea Kao 113 ha vào danh mục đấu thầu lựa chọn nhà đầu tư",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjZrZU16VVYxSUw0aG5MS0dGcV9zUnBkLUVqajZ4LWFoMzZfS0tzM0FiSkRUV21nTVRCN09uTWxKSHNsdEhLbE9jRFBVazFHX1VVTEZCdHo5OG5IbGs5MU1adXQ4NGF0Y25Ed1YtWnIwdkJmS3ppNnlJdU80cDdiX3pabHdRYjM3RFp6bGphMnN4VV83V3dabW5EM21qMTJiZ1FOVGVFQW9vZHNuZkk0SzVWNVlfN2pYMEtJcW41U3pxaEk0SkZoY25n?oc=5",
+      "publishedAt": "2026-12-23T04:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Ngành gỗ Việt Nam trước mục tiêu xuất khẩu 20 tỷ USD - https://thuonghieusanpham.vn/",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXJ2M21oajBmbTB0QzFWamdnbk04ZUF2dllQY19ZaThxVEtHUEpnWV80WnFZWW8ydDZMdmJFdkhzQjZkaDRYQURaOC1TYTduLVhwUzY2MC1kSzNuSC04eHg4ZnhDU1NWVWRIekx3TXp1VDRUQk42M25iTllPS2RhbThqa3RjN0JV?oc=5",
+      "publishedAt": "2026-12-23T02:13:00Z",
+      "category": "export",
+      "sourceName": "thuonghieusanpham.vn",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://thuonghieusanpham.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Diễn biến mới tại Khu đô thị Vân Hà do Phú Tài tham gia liên danh nhà đầu tư",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNazVpRVZKRTN0V0dGYmcyeWZoOFphbXZXTXROQXlhMDlFNXZNUk5pc1JMN05LU05oUmRKbm8yaEhuRU54UEg2bUlhUWFSM2RPQ2tfaGxTYmkzSm9fUTRJalFveFgxMWVmWm5sRDdMeDF4SUREVnhBZVdvQi1YRE1nWUI0MUcwZnNnd3VlVWo2VmJpblpOdHFwNzQtNU04dDBrUVNoekxpWHVqQl9GQmtjOEJBU3NEcTQ?oc=5",
+      "publishedAt": "2026-12-23T01:57:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Liên danh Tập đoàn Flamingo sắp khởi công khu đô thị 40ha tại Hà Nội, vốn đầu tư hơn 5.300 tỷ",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWg1Q0pDS2xIQTVLZ1ZIOHo3NXlydm1hRDJHa1hMcnB3ZEw4Zmo1cEtsVjhIQS1pUWJDZXk4Z0V1WWl1ZHlEb1Q1WFRrb28zTFhsTDUyaEtvNHFzQkhpTF9aa0dKR3NBX1VQLWVJcXpFYkFXOURMR2duSkh6ZWdhV2Nqd2F4MFdvZUVIT0dublNCYnplUWxHRU9Fdk02VlFTZUJoZGhnS0s3c2VVeFZkVlVOTlpkYmlmM3lEM0U5NWhEOWNEendF?oc=5",
+      "publishedAt": "2026-12-23T00:00:01Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Timber Importers Could Face DNA Checks Once EUDR Takes Full Effect",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nckQyVFp3bXBCaEdTVHQ4UmF0Y1U4OWYzOXU3dVEyNjREeHdqWWJUOWViakJEb1JmaDktcDhqLXFBNW5zeTBDY0pxQm1oZmI5YWxEc1FCcHo1LW91MVpIVg?oc=5",
+      "publishedAt": "2026-12-22T22:39:10Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Steel Trading: EU has double standards in correcting CBAM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "publishedAt": "2026-12-22T18:47:34Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Ngành gỗ hướng tới kim ngạch xuất khẩu trên 20 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnN0M29GZlg2LTUyUWRqd2JXWXZ0LXcxZmRYMG9WMThydGhLb21DVHZFNjZQS1FDS29SOFBjcms0RHZKM2t6a0g5ZDZzVFB4ZTNuZ21JQlQ2ZmJPOFhFREh3TUVFNnp3bHJySXpSQV9Fd21hZXNDMlhVWkNVbHE0dXRidElkUE10ZExfb3U2azhXbUlwWWhtQXBHUlljX0w1Z3c?oc=5",
+      "publishedAt": "2026-12-22T03:40:00Z",
+      "category": "export",
+      "sourceName": "Thuonghieucongluan.com.vn",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://thuonghieucongluan.com.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Hết thời lướt sóng, nhà đầu tư bất động sản rời đất nền, chuộng căn hộ",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjF6OVpJckVQaVJUVVFZNVkwMjJZem01TlZucDlhUXB2MnAxNEMxU0h0SHY0Qmo2ZUlTUzFqZGhZWkh0UHQxa2Z4N3hqb09OM0gxNGsyQmRzZl84Tkxha1lSV1VBZFlrTDJJakNEczlsdGtHamVtUGtmQVVvZWc1U0hYa2F3THZaMFpwUy1xcEdab1l4T3R4MG81NnFUb1FJOVU3cjVHR3hzNmluV2piUGNIeDI0eWVMTTJTZFJpNGkxS1k?oc=5",
+      "publishedAt": "2026-12-21T14:35:31Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Phú Thọ tìm nhà đầu tư 2 dự án nhà ở hơn 1.000 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWhTWngxaHpoUHo1Y0QzSXJfN2dUVlRyLWpZR0RneEgzRzdUN1JQX2x5RWlOYnVlS2Y0VzdqLVlWYlAxc1UzUmRpTTRSb3ZDMzM2SzFrRmpHeDlHaWFzWUhYYXJJdmUxaXdqQ3AxbnVYLVlkakFldFd1ZmJnS3dKTDFLX3JyXzF1alVsVjdjRHNFd3dPdmRodw?oc=5",
+      "publishedAt": "2026-12-21T13:25:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Hà Nội khởi công khu nhà ở gần 7ha dành cho gia đình quân nhân",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUIyLVVNenFIZTlXb0sxNEVRd0pWUDlBZU1ER0pnV3pHRXRoUlZPVGE1dTNGd3RkczNqSldybEhoMTBSMHhfUzVVeE11YlJBdTBBbTl6bjJKUHd5c0poUGsyMDdZbEdVYXhpUzdyVVJxd1l2bWZadzBYdmNWNEtDUllVdnROQW9SYWp2ZnQ5aF9qT2VBYmRlSEZ2SWtWRkJrNHJKZA?oc=5",
+      "publishedAt": "2026-12-21T12:32:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Ngành gỗ gửi 3 kiến nghị tới Thủ tướng, quyết giữ thị trường Mỹ và hướng tới mốc xuất khẩu 20 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd2JQckJrbDVWcjhGcGw1MmxoSVhHZVRxLW9yd3VJQjRZWWZMMFE1Z3E0UGQzYnBaV0JNbzh0dVVQVDJxTmVqcnJaX1dxREZjSnZBOXU2Mng4UGZoQlltU2ljaWtuZ3BJU2hpQ0pnUk9rQnFVTWxVQXJUUTc4dEQwVW9vTmN1dURaM2ktQ0dBNTdfQ3Fjd3VKWWlpUWU2UFU1LXlYa2Jzb2xDRmVjbHk3SVltNEZ3cWNwckpwMFpndDU5a0pqUnR0NWVoLUtVclh3?oc=5",
+      "publishedAt": "2026-12-21T12:04:01Z",
+      "category": "export",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Bệnh viện Quân y 211 chung sức xây dựng nền quốc phòng toàn dân vững mạnh, hiện đại",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hER2l1eTNYemhyYTZScG1pYlptNDdjSDk5aHFwMUczQVBCUlVDYTZsODg5MHVtRGFoYlowZkRGQUp4ZlU0X2xtVzJreFphZVdZRHVwMVI1ZWt0Sld3VWJCNGRMWWRKUTlTZXFET2RDd0NDZ1ZUbDhwaTZLS0MyWU95eGE2LXNnMDljUnBVa2lTQnpLQm9GSXFkOHJ3SDRhbWplWWVYdE54LWdaaEc0dWxDZ19YVFR6NHJPVnBha0pTUm8?oc=5",
+      "publishedAt": "2026-12-21T10:16:08Z",
+      "category": "project",
+      "sourceName": "Báo Quân đội nhân dân",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://www.qdnd.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Thi công mở rộng QL6 đoạn Ba La - Xuân Mai: Thiếu nhân công, vật liệu xây dựng khan hiếm",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMENiSFdOdTk1ZmRJTFg1LWdNUWNhNGMtWjhhLXU3eU9Nc0hGV2JJcFFzMHh5eEFraXg2V094Q0ZHZmdHRDBab1ZHeEh3ZXA5Rjc1SGtTMWs1dTlheW1lUlZ0cGdRNU5Fcy10b1NLUEFMcGxUd3lnSkw5cjc2WjMyZXctVi1iRy0wWjNITnZhYXMxWVBNY0hVY3VrZURXeWRqMzc0THhXQjM4S3Ytb2NGRmNoTWE5ZTBTUE1hSDJjLWNzdlZKYWdkbg?oc=5",
+      "publishedAt": "2026-12-21T07:23:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Xuất khẩu gỗ năm 2027 hướng tới mốc vượt 20 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclV2cXJmOGJmTk14VEpQdHp6eTV6YkR6N2JMdDQ1S1lfTWFUWTlMZDZlZWJ4NzIzQU42ckFBWV9DY3hwOGhTMS1zZmZEUjNkaUtJQTV6SkVwRnZIQjNMbE9oR3JSRGNNTlpET0VQX0lJYXQ2a3phZk5uWDVYZzJxZzJVcm5XMWRtbWlsWA?oc=5",
+      "publishedAt": "2026-12-21T04:54:34Z",
+      "category": "export",
+      "sourceName": "Báo Công Thương",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://congthuong.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Bộ Xây dựng ban hành quy chuẩn mới về chất lượng vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ08wZjhyUTl6c1lZV0tFbldiaGMtTktadjBUc3A5anIzOW9fZFIyS1JkMVBnM0xkSFdfZ3ZBVkZvSjVyd2RUWkpyd1JhWTl5N1JGVzVZcUIwZWFUcXJEbGI4aGFRblhhSUJkR0NKSnFsQ1VpWTZjMkdnUC04blJWb193bk5qdHJhWmlCVmd0WEhwdkRwU3htTVpEaEJ3N3g2blFhb1NmbU1yRVd0bGh4dA?oc=5",
+      "publishedAt": "2026-12-20T04:05:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Từng bước chuyển dịch sản xuất vật liệu xây dựng theo hướng thân thiện với môi trường",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmlsSmZhbkZ6ZWZPeDRJYWNRaUh3Qy1veDJFNGNSaWRYbHVpc1JvcWVaYUtYaHZ5S1JuLUFxN01QdkJRYW9XekFWQ3Z0NmVkOUxMU1FTRjN2by10VXh6X3RMQU9uY3hoOHBfbjh5WGY1MVI2RVFKOHkxUC1hWlJSS0w1LTBHSFdZR0RxN05xZWJBSlgzeHdlLTAtam1fVHBVdFBMNGx3WE1QeGZTVFNzQnlDRU9MMjNMOWN2Q2l5MnpEaVZTYUFRT0REaDJYT01GdjdFOQ?oc=5",
+      "publishedAt": "2026-12-20T00:18:29Z",
+      "category": "project",
+      "sourceName": "dangcongsan.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dangcongsan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Huy động hàng nghìn người ‘cõng’ 35.000 tấn vật liệu xây dựng, sau 800 ngày đêm, Việt Nam hoàn thành công trình lập 2 kỷ lục thế giới",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWE4RldkU1NOUEpCb3JyVWw2QU5tN3VhUFozYl9hb183UFBZcnRXb3A3T0FLeFFHOHdTa1JuZk1BeVRNZGpsdFBSTVZhZERNY0x5dk5wM2h5Sk4wZzF4MnRhX2N2NDd1akE2QXp6NU5rZ3BZNkN6SGhQZWt4SlJ2RWVZTmdIX3pzVzk2Mzcwb2wzNTM4UVpNWUVsRHhmR3V4TDdSM080RFBDdjV4OU55Y1l1S01iNE9Tb1dTaFZyTmdvTmpjWjNKSFU2OXllc3RCYUEwU3JvUzBPZUhHSEZaMk1oQ3JJdlQ3S3BZSWNjSl9BSnNva0NtTQ?oc=5",
+      "publishedAt": "2026-12-19T18:09:01Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Europe’s Forest Owners Face Three Different Routes to Be EUDR Ready",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SWpMcTlFRWtzT2M5dmtScjhIZkt4WUFrX1B2ZWc1MWoxXzZ2NXFQZHo1VHBBOXg3aWQ3MkRFSG9nUmNRejBEQ2Q4OWszeGpjSWRIVDhrLXlYWW1JelpIUzJxOFJ4dkJLamxz?oc=5",
+      "publishedAt": "2026-12-19T11:51:59Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Lập khống kết quả thí nghiệm vật liệu xây dựng, 6 người bị khởi tố",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlFsemduMXVZekV6UVhsMHpZeE1vcXQwYUxyV25iZncwRF9Qb2dNcE1rSGNXbXJQczVBWUJBbkZ6M3pTQ3p6Y2RRNEZOMHc1QTd5X0dmQV9tLUMwY1Uyclc0bDZHOWJ1cHgxNmdzQndrNWNNa2FISVViNGRxZGNiZXp2TlBMazZJY25uTFRGVU9WaF9TeTN5dkZMWXhoZURGNHB4cElyRi1oU1JyUVFrM1pJZTMyZ0x3VlE4?oc=5",
+      "publishedAt": "2026-12-19T03:44:59Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Mở bán gian hàng Triển lãm Nội thất & Xây dựng VIBE 2027",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejhfZDlxNDVKRWlUQTlQem03VjVfQmlNNzBWd0g3d0I2WjdFSDhvX3FCZWNJZmpialNuR2VtLUxLNnBra3l2N1RoanAycHV5SF9ncGhzU1l2Z3BSNjhSeUZYSEZOWkM5SU1hNlhWNk1oN2g0ZjgwUHRraEdrQ2dPQUlMNW83SlRaRGU2ZWZkeEhyeU0?oc=5",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "category": "project",
+      "sourceName": "Báo VietNamNet",
+      "tags": [
+        "Nội thất & phụ kiện",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vietnamnet.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Chuyển động mới tại dự án Khu đô thị Đại Dương Xanh, Đà Nẵng",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVluRm8yXzhZLVZyZlEtejlheC1IcmY5UWZpZFVZUFdyVndtV25HYjMzTXI2VWlXR1JwUUVPQlNtUWcxTVVSbDNMMzBYbHVTbTRQS1daVjdpbEFFOE1JVmQxZzhKc1NlX0ZFSFk1T0hvRDBZVUJVWWFjbFlKMXM2aXMwc1dybVlZYWpQQkRfeWhYRk9CM2JXU1hPUXJFUFRQ?oc=5",
+      "publishedAt": "2026-12-19T01:03:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Tổ hợp căn hộ biển cao cấp Hacom Tower chính thức cất nóc",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDRTa2ttNVVFU0JDeHh2czZXTk93OE95dEM2cVJGcjRvcnU3TDZyaHFpd0czMlJxVzQ5bjJSRkNHVDNaT0U2S2tINkhaam1rMHhVVkpMZXh1cUVadzZhOUtpQk1XMVdEazdsMDlES1lZVjJGRVg3U3kweDlhdjlCeGphT2tTUWNPZDVieDNlaGdEc1pJMmtwbTRGSVotUQ?oc=5",
+      "publishedAt": "2026-12-19T01:00:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Hacom Tower cất nóc tòa căn hộ 23 tầng tại Nam Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1RTNzk2U09KQjZDUzBiOERCRDdpMnZwRUNDZHhyR3BxOUxzRmRxYnBkcUhrUU1XR2RubktvU0dGbVpsYmI4Yy1OWmxoWUVsRFY4THUxbE9ydVRvaWRDS1FjcV9JOTRKSm9CdzA5Z0k5eWowUkNNSFd3d21YcE84OW54NnM2M25abHdRVFJwdFZFbDRDTnc?oc=5",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Khởi công xây dựng 1.331 căn hộ dành cho gia đình quân nhân tại Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbU5lYWxwWElJdWpGYkVIbC02VGlHdWFjSzJKQU9iVEZaOGtmdHNiRDZHYjhGWHVJeGxxeTdJay1DVVRucFdyTjNOSm9VMnM2NHBGNXJjWEg5bjU5dEdldGU0Y1VhYlRoZnY3TDgxbjF6TEMtV2hwQzE1aHpRaDg5R2JjVXhCUjhQa3JRSVVLOXNjeDdGYWNjZU9fUTVKSjVIa0p6dFNCbHlnNzdEMk1qUkVLNzR0aFU?oc=5",
+      "publishedAt": "2026-12-18T07:35:25Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Tổng Thư ký VIFORES: Ngành gỗ đặt mục tiêu xuất khẩu vượt 20 tỷ USD năm 2027",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjZNU0lPaHNhR1ZGRG4tTnJ2R0htQldLMTlKcVhFMElpbUhBWkJUM1NKRHItTENEU0ZTTGMtZW9QOEg1bzdud0F3ZkxaVlRHcko0THUyWHYtMnc3OVdPa3RNSUtxem9vd3hyR19OU0FIX1NEb2o5cUNmamxwT0xvdURuSnc0VzdlcmotN2RrUE9HN1E2YUxSNzRabmFBUU9mbEhEY0FFTGtucHYxV0pxb0ZkU3JGZlhfdFZzeW9DRURUZXd0cHlieUR3?oc=5",
+      "publishedAt": "2026-12-17T23:00:00Z",
+      "category": "export",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Commission updates EU steel tariff quota distribution",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "publishedAt": "2026-12-17T23:00:00Z",
+      "category": "export",
+      "sourceName": "European Commission – Trade",
+      "tags": [
+        "Thuế & phòng vệ thương mại",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://policy.trade.ec.europa.eu/node/2/rss_en",
+      "official": true,
+      "feed": "eu_official"
+    },
+    {
+      "title": "Khởi công nhà ở xã hội hơn 1.300 căn hộ ở Đồng Nai",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDlON1BsY2RMcjRPOGJ5YmtJaXhVcTEwUkJMUFJ4b2IzX2s0cEVlanNYN1dXbjY4NXh3YjFWYk5NSWRIMTNUSGZNSk9LT0RoSloxWDRPbWM3dTNGLUV5aE51Z2QyendBTktmcGJYaUdaNWUwZndGM3dxUlJSTmNtTE96cXYzY3Q3cGd4Sk9qRG5RVXBQMEsyQ2JKVVhPX2pVZVVDdGJFVU9KUQ?oc=5",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Phú Thọ khởi công hơn 1.000 căn nhà ở xã hội với giá bán dự kiến 18,5 triệu đồng/m2",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLTBMU19OYmxKdU8tSDBURzU0Y1JJSURvNjlNNWNDYlZOcExWWWlPNUlmdXhkWVR5YUtuYy1vSE5FUU1vR2JkdU5tZEYxd1lqc3E0TGVhLXc4N3NNQ2laMUhPbnB1VkYyVTBIenV0VDI2MFJVR05ObjhpMGt2M20zdWNQazk1bXo5c3gtUGx2U2lSQ2cwMzQ3UnVLWEk2NlMzQ2ZmOTNGQlVJeTdYcjB5dFNtSDFxaVJFT2JXSQ?oc=5",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Phát hiện láng giềng Việt Nam xẻ núi, dùng hơn 46 triệu m³ vật liệu xây dựng cùng 27 tấm gương khổng lồ trên cao, siêu công trình cao 315m chuẩn bị lộ diện",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSGJ0ZW5PaGhQRTAyTHBYMzBGeW9qalRtTFEwOGpoNmhRY3NoaGJIdzgyeDRKWGFGbmJQNHc2Y2dCWFFPYnd4dzktTkhSYnpnUnRfX2I5ZXNmM0k4ckV6T2M3elZrZUVZZVRtSlZrTC1MZXEtLU5TRkJmY1ZhVzhkMEt2djRGamJOUGx1Ul8zNmNFSVpoZ2JHQ2xsRVVhTDlpcjRmYnc1TlR3ZkotdUo3dGdja3Vhbi1UU1BBRElDc0tpd2h5VEZuOGdieGVWRTc4ZG5BZm44RWNZS00wR3NmVXFNalFwTTNPdjM1SWdpYjVVb3pSR084dFBDWHpXa3RpRVhZRnU1TUl2a2ZtVFBSVEdWd0FsbkF5ZHUwZQ?oc=5",
+      "publishedAt": "2026-12-17T05:41:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "category": "export",
+      "sourceName": "US Federal Register",
+      "tags": [
+        "Thuế & phòng vệ thương mại",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-27",
+      "official": true,
+      "feed": "us_official"
+    },
+    {
+      "title": "Quảng Ninh tăng đầu tư hạ tầng y tế, phát triển hệ thống bệnh viện chuyên sâu",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDk4ajFLdGgzZ2g2U1lVNHFQOElkem1TWmFVdEw3REZhdHBndDdFWGZ4NFNyZjE2M2J5QjZJYnlCVFo2cFNINktFT0M3Slo3ZlhpejFsZlZ1VFNsQkplTDQ5b2xMZ1ZBUEN1a0hMaXk5ZEpoWWdmTVJYVzNmejNWUHFiaDlSV0s1TkZnaXgzZjdrdHpRek5WczZRaERRZVBhN3NHVG41bWlvZGxJN0E?oc=5",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "category": "project",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Y tế"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Lãnh đạo TP Cần Thơ kiểm tra Dự án Bệnh viện Ung bướu quy mô 500 giường",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHpwQ0treldnS3BoZVhnRVFlQUdvYk9CRmNsalNQLWJSRXlWQ1EyT0YzTTU5V2doc3RhMGNpbHVxLTQ5aXNFTVZRRnhpd2tXdE1WRXdZeVFTcnliWlA4cUpkdkNSbFh4OEl1NDZVNEJldWpjU2RrdmpQTzExNUpUUWs0a2c0ZTVSUVhfbkxVYmRydlB2dVRSNHYxdXYzMnYyYnIxaVgzby1EV21jcDRHQUg2TFdOSXhqM29PVFE1bG0wNDg?oc=5",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "category": "project",
+      "sourceName": "dangcongsan.vn",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dangcongsan.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "TP.HCM khởi công tổ hợp căn hộ hơn 3.000 tỷ đồng trên đường Nguyễn Văn Cừ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1lRWk5pYUlmQXdidmRwRnlMdzc3eXVuMHVYMThLWWhkc3ZKQVlGM2stWEV6TkRjeWJfOEU5cFZkdXVxTVhBczE4S1hYTEw4OG45MFpnV0NTWmM2Qjk2eWxETFMzNGpqbTRIU1F0NHd3ZzdSYjB0a0ljUEN3Um1SUUMwcU16VFFQSUhxbklPZ203YU92M2JCQUdVb2lURW1vYThSZFNoY1JaUVVydUo0cw?oc=5",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Ban hành quy chuẩn mới, siết quản lý chất lượng vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUJBV1M3REJraExnanBtcS1RY0RwbF9IMXlCaFFGdzk1RExkR01rd1REWXFRTzhOV0tnaHhHZ1R4QS00ZklVZ19YWEpFMG9Udk1STFJ1UkRaYkpyWlJtb1U2eTFWYjFfR21fWnhPSzFyOVhYa3MwM3pacjlzTmtZM0liWHl5MlBpa2xORTcyamlNdlltXzlwbWlWcjM1Zmtubnc?oc=5",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Nhân Dân điện tử",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Ninh Bình: Giải tỏa các bến bãi vật liệu xây dựng không phép",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMm9oa2MtbnhkQkxwUUZKLUpUaW5jakJmRkZHS1VSbk95bFFsd2R6WnRSZ0JIVkJxNUdxRVJGcGVwcVAtWHcyNTBpVmV3VXRod2REOTRndXpnZmg1cW1TRnRqQjVqTzB5Y2M4OEZVMkQxNF9ySzNrRkQ0bEtLdDVDajl0VDhRbVVidkhEMFljMjQyN3N3eGtVdER2UWpBemU1WFlnVjlvZw?oc=5",
+      "publishedAt": "2026-12-16T05:22:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "25 năm Hưng Lộc Phát: Từ mảng vật liệu xây dựng đến doanh nghiệp đa ngành",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHROelpQVjV5WVVCcGVNY3RPcE1McmFOVmkyRU9xajFJSWZ4bTU4Z2tEUW54NnUySS1UcEJxNDA1eF95OUVxUERna0hUbUhSVEQ1UHV4bXBZXzMyck1GaWJYMThnaExQZGpER1VFNU42ZzhwUjZqcG1vZzM5Rzh1blhHRVpZRjMyVHVtNnZ2VzNOWmoyLW4weWJGM1FVRVZpM3VWZlRNa3hMSHdXSTJSeUk1QQ?oc=5",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "category": "project",
+      "sourceName": "Tuổi Trẻ",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://tuoitre.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "UOA Parc Tower nhận giải thiết kế nội thất văn phòng châu Á",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmhHYTdSMURubHBmZm5OS1I5QnRia2N5dmdBOG4wOTJYZGRjLU83cURic1RQN0ZzYmUwdXZ1TFU5cWpqX2dDYTNuUFcyMTlnQVdVcEEyRHhnbGFOQThrblljanJRc0NKMFZ3Rk9HaFZMQjdqMi1ZUk1XelJmc01IQUN4QndZakJCRFM1c2NRZnkzaVdXRnBESWNB?oc=5",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://vnexpress.net",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Cây thân gỗ chu kỳ khai thác 6-7 năm giúp Việt Nam đứng đầu xuất khẩu thế giới, vừa thu kỷ lục gần 304 triệu USD sau 11 tháng",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORTFNang2eVQ3bVJFRmszaThrc05lSFo0UkNwWUpja0stZU14dU9LUGNfTEx6Q2tOeU12RVVmSDRPVHN5cFowcEFGblR0ZTloU2c3QlQyeGZJRWN3dllVZTViZGxpRFllaXVKZHhfcmYzN3dDTlMweVkwX0hKWGMyY0NMaW1kREhtT21oSTdJWEVoM2JNZHBST3MtUHo1VGhrNHEzOUkwOTcxUE5EakMwei0telhWT1BjSnJOYmh1Wko0S2hYSEExWnBqSi1HOXo2NVl2eTNDVUMzQzJ2aGc5NGd3YU9xN0ozQVRtR1Qxd01SZw?oc=5",
+      "publishedAt": "2026-12-15T07:00:01Z",
+      "category": "export",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Quảng Ngãi tìm nhà đầu tư bệnh viện đa khoa 650 tỷ",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3lDMFhHM3FxY0ZXeHUwVFp3enJkS0d2QzlodUx5NXBvSlp3NTJGUXhLdlBWSTFTYlNTYndtVDBBQjZRNHdKWkQwQ1ZHY0ZIeEJYLWxMWktYYzBfV1FjUjZJa1JOR2NyNWJpY2N3TFVpSnM1c213Y2l6QlliSWk4VDZlYm9pMFoxMGVHUVBB?oc=5",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Nhà đầu tư căn hộ cho thuê trong 'vòng xoáy' cạnh tranh",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNemFlYzB6TXU3eHRlbGNJZGxZc3NMY1ExaDdPUk9YV05TTWdnRlRtYmIzZTFiXzIzaEVtQk03ZG1vSko4WlJER1NxTk9UeVV1U0xuTElNS0ZiSDVNaTE3dEhJcGFvSFV0dzBxT1YzT09WcEphS0JYQTVvb0N4ZTB1VFV2OFJ1bEE?oc=5",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnBusiness",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnbusiness.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Rita Võ sắp khởi công 205 căn hộ cao cấp tại TP HCM",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYW13VS1VMGZKY3J6Ml90dGM5Nm1ibzRmQnVpWndRVzJMV3VjaEhNdnQyUG1wUFRsMlpqMUdLUjJCZzBadEZkY3hqekxXc25ST2RMXzNLREx3eU56RlBqcGk5YklBcFViNTZMNnRTeUJlZjU1bXA3QVFNaGkzbzZYbF85VGtZZWlnaFRfYjlWOA?oc=5",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "category": "export",
+      "sourceName": "AP News",
+      "tags": [
+        "Thuế & phòng vệ thương mại"
+      ],
+      "sourceUrl": "https://apnews.com",
+      "official": false,
+      "feed": "export_us"
+    },
+    {
+      "title": "Bệnh viện Bạch Mai đồng hành cùng Bắc Ninh xây dựng mô hình điểm liên thông dữ liệu y tế",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeFN5alpvMUI5SFcwcHBoTDcyNXA1dkNNYmtaNlZzZThqejRmZkt4d2lYX3pNeHc1MWpZLUtHbTktV0dPakdvZzVvMHZydkp4QzBoOXNka01ZbkkyZUtpUWVmZGFVVkdELWNEQmd2NVlrZEU5T195NWQ0NE1EOURCZVlVMi1oWkZIQXFXaWdwSUJ5M0xTYUxKM1pXYmJBMzhORkFqZks2WE9UZzB0ZHNmN09PSmlkOTlvdmxGQXhKN3dqNVdLM1ZUX3IxM3RkQ1NfWlVuZVJvZGpTZlFlT0JGYUdGaXk1RS1iLVE3aFlfaFlOZw?oc=5",
+      "publishedAt": "2026-12-13T08:58:33Z",
+      "category": "project",
+      "sourceName": "Bệnh viện Bạch Mai",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://bachmai.gov.vn",
+      "official": true,
+      "feed": "project_news"
+    },
+    {
+      "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+      "publishedAt": "2026-12-13T08:00:00Z",
+      "category": "export",
+      "sourceName": "Reuters",
+      "tags": [
+        "Thuế & phòng vệ thương mại"
+      ],
+      "sourceUrl": "https://www.reuters.com",
+      "official": false,
+      "feed": "export_us"
+    },
+    {
+      "title": "No Single Test or Paper Trail Can Prove Timber Meets the EUDR",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcG9DYkZqTW1HdmE4Y1JhVWRlclhCeFZubDc0NktnT3R0OVdWV3BpQlY1SDVhUks2NzhCMUtsSWJpWjRmam1wYlJQWUUtWW1nQ0JZbXQtRVp2dDl6WDdURmNvVGR4QlJuUGo4?oc=5",
+      "publishedAt": "2026-12-12T13:01:30Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Hưng Yên thông qua chủ trương đầu tư Bệnh viện Đa khoa tỉnh 1.500 giường",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnVjUzIzNEpBZ0VkMm9EWWIydjJTNk9mamtFRDNLTWxwSm5JQUw0M3ZqajgySmgxMmxWa05JZkxvTmtENEFfSENjalNvVC0tbERzYnpBVjBoMkpia0lWV18zMFEtZ2wzem5ScU8wbnN5RENBWVVXNmVWS1VhZXN6RC1MUG5SRzhIX3BmQ25CUjdYdjhuMllkTDkzdzNpZTJrMmRHRU1SVmtrWTN4UlFfWQ?oc=5",
+      "publishedAt": "2026-12-12T08:00:00Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Y tế"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Huế sẽ xây dựng thêm hơn 5.000 phòng khách sạn cao cấp để hút khách du lịch",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkl4eVVXLURqS3hHbEJTYV9LZklQTkZuVUxDTE1yV1VUOWhvZ0IzbVRQcG9hUXJwSnJ0MHYtbmd0YUtHNjZQeGk5RUEzTFhxbmhTRG5NV0RmVVZ6aFg0b0x2UURsaUt1UmN0TldHZFM2cmhBZWprb0syV2VHdUJSa0g5TTdRYVVfNVhUTWZGbEh4Z0Y0OENCS01wRUtVTTlRdHJWejZqN1E1d3owdmdQalYzUXNjY0RPT1RIWHh5S3IzU1gtcVpVa3FB?oc=5",
+      "publishedAt": "2026-12-11T09:50:31Z",
+      "category": "project",
+      "sourceName": "dangcongsan.vn",
+      "tags": [
+        "Khách sạn & nghỉ dưỡng",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dangcongsan.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Điều phối vật liệu xây dựng giữa các địa phương, phục vụ dự án trọng điểm",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzBxakNKNGtMSGFNZWpNdTdfLU5KQjVUbFVBa3pLNFZGVzZaWmJvNGhIQ2dQSjhnd2JucGROcHRVQnB5a1FLSk9YS2NBSXdtQTB1OUdRcWNsY1FyTVZRSU1leEJ1Sk04NE1RaXd3WGJtSkI0bFhNbmtNVkNPaEt1bzRFZmM2UlVWWERiMnhhWTlOYl80RlZBMzl4aGxHcVM1U3JObDZoQVVXY2pNOWhsTEkyeUJmblp6TEs3Zm9UM0Z3VGZOYWNFag?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Điều chỉnh phương án điều phối vật liệu xây dựng cho các dự án trọng điểm",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDV1eVpWbUlDYklENzl0U3c3ai1RSmQzTVNycmI1bVlNbXdHWUJnU25SUGhZWENNNV8tTDdleUxtQ05oc3dSOTUwNkp5al8yQi1KTnNzQURteFlxbDdybXhsZ0RVUEkydEZoY3kxYXNmVm1vc3FDS0wxWEVfeENVRC14VVQ5b2tnekFvcmIwZmlTYmJ2QUM0RTVvRnVpeEk?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Đàm phán thương mại với Mỹ hoàn tất, ông lớn ngành gỗ tiết lộ lý do không lo ngại thuế quan 35%",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0tKa002M283QnVOa2daY3FCYlVveVVxQzFDRDY4U01Fa2RqWWU2OENzLWxNd09zbDhLaGt4X0JnM1BfbE5GTGhtNF9YM1otTmJTSkFDeDZLTkdLT0JDS2xjUHNrMHVRcGdaVF9zVzEwaWo5d05Ec3FrTFNPbk14OGFBWGdNem44aXI5SU92ckI4R0NZWFR6UUpTb1hFOXN0aFAxM2ZRNUMtSEdYRjE4Si1zYnI2MEVkdk9ycDZUUDhnMExta1lTeA?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "category": "export",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Thuế & phòng vệ thương mại"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Quảng Ngãi tìm nhà đầu tư dự án bệnh viện 650 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmJkZ3pnd05FWmtzMXM3aFJDMkZ3Wk4xSi1ySFZ6VnFxaUxLYlVUM1lXeEtkQlBNSjR2Z091aU1icHQ1OEpMdTM0MVFGMFRIYlZuODVicHRlSkpyaW5tYVFNMjhrOGhBQmNha2FKWVB4QWw3SC1FR09udktXeDI1ck5ITTJzMmFQVkxyUFprZw?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Bộ Y tế nghiên cứu xây dựng bệnh viện chuyên điều trị ung thư cho trẻ em",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjdEXzR3SkFCLWdjRVFoclJjM3gyRURHdnFnVmxWeUxIeGdXRTRCemxfVHJTSGlyYkJ3dG1GR1dqVGJ3X1I5ZWpjVW94SVBCb3ZXZUlYdExFd0hfS0JHUU9XaUdKQ2VfdV9tclZ1U01KU1B2SG43M1B0cGYzdkpZMElfMndoM0VrU21fR2hBdUxYeTN2akZFWnVDQTZrbm92ODZMZGdXQmNSQ0NvVlg3N3pXM1JVOFUtMlJDYTZCZTI0bXc?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Quảng Ngãi: Phê duyệt thông tin dự án đầu tư xây dựng Bệnh viện phía nam Tư Nghĩa",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbWZwZ2YxQTBKQUJJejRxc2tCaEJsZmkzM3ZCNnFZeUZvb2preVRDd0tOa2oxc2J0VzZsd1Y3RlZNamNLTVFZdTBneU5LVndUWENVNVZpMVNzWVp1WGVRZEgxTWFhOXpxc0hDUkdpWm5NbTE1YXB6RUE2WU8tTEotbUY2cXBSY0lGR1RpQUpaVF9CakI0SlE5ejhlQUlfVDNFOHEzTW9nRHZ3aHZRQm5kdnZrNGJOeHBJd2Y3cVBYOGR2bXptckE?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Thuonghieucongluan.com.vn",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://thuonghieucongluan.com.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Khởi công dự án nhà ở xã hội 1.820 căn hộ, thêm cơ hội an cư tại Hà Nội",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaGF2a3V5Uml2OTVHVWJaYnhKWXVOaEFSRWsyMW03S3IxTDB4OFEwYktaVEhIbmhyV0hlemM4UnJHVTdDaDdGN1BVWmFsT2ZtSG1oWGNSdmgwc3hMTlJWUGJDUWxva0QzcXdaR2xaakZLRWhiTm5aem5wMjdDYlotSEVoS3ctUExOeERMWDRsV0xVRlU0bTY4TDdtUHFBQXZLOGcyZ2xDbGFNR09PbkdLZW9rMA?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Điều chỉnh phương án điều phối nguồn vật liệu xây dựng phục vụ các dự án trọng điểm quốc gia",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWEJFM05FMjctaGpqalh1TzAtSEpxaWt3YldQY3R0czA2cF9kM1p2UGRGdVZOa2VYQ2ZEb2VJemxPZ3JMNU50dDRZNFp1ZzVtYzhFWWxMc25aOS1rdm9hXzRxOEJBdjktV3NRcTVjXzZJZzNkTmh0ZHVBbmJmX1hpY2dtdzQtRG1tclpnem9JXzh5VXNlLU4zdmdhNkZHOGF6UHBZdnhpbFlvUGhwT25CV0dvei16VlZpelZjNzRpNmNxbGhockQ2SXEyRHJWR3pBZzNn?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "baochinhphu.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baochinhphu.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Bắc Ninh tháo gỡ vướng mắc, tăng nguồn cung, minh bạch giá vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnBlRy0yVllNS0VNdG4yVkR3enpVMmdWV2pBb2Vsd2RGVFBkaUwzYWxtQ0FCVDJFa0hndjNjT3htc1hYZ1VmMlNjU2VrdTU4SGdZemxOSW9lMG1QM1JEX05YaGhPdzVqR0hUTF9JdE9NX09yNXluZl9yZU1xZWRwN0NPNWdiQlQzSUhEV2hHZlNWQ291bE5makxDSFlyZFZ3eFotVFNKMzFnVkYzTDVn?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Nhân Dân điện tử",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Xử phạt 3 triệu đồng tài xế ô tô tải làm rơi vãi vật liệu xây dựng ra đường",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnl0MTZhN0s4b2p6YXdnTFk1cVlPLWtOenJYdV9ZRjl1c01Gb3Z6bWxiYzdfaXAxLVNzaHlKdF9EOFJoWmZDcUVXWDdkX01xZ1B6STVEZ0xBTC1iZDlVUmh0S0EyQVIyM3RmanAzM1NXS0xSOHJTWEFlTDlMclYydTNfZmtOdW0zTmZCY1B2clZxYXY0Y1VaUmc4dllnN3VWVDA1VUcyX1FsTVBaZC1oc3BjVV8zYXhEVUE?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Các bộ, ngành họp về chủ trương xây dựng bệnh viện chuyên sâu chữa ung thư cho trẻ em",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1BuVnZWZmdocGJtU3NXWU5XNTZzbWQ1c0pKeXVIWmVVbWR1MlEwTWZsekk4Rm5kaEctdXFSTGNXLVFacDduRHpBU0p0d3pxYm56Vk11eFBpdWpOMjEyNU9sZDV4ZFhrMFJ0RXZ6TnJlRG1JVnlESWI1QWFDbldYbWRILTFXU1dUV05JSlViYVFFYVMtSVZnQk5GdUhZcHozYVJRTWJkb0dWNUZ6dHUwU3VLZDVEeXpHS1VXOQ?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Nhân Dân điện tử",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Hưng Yên tìm nhà đầu tư khu đô thị 15.000 tỷ đồng ở Phố Hiến",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXVmU1NpREV1VUd1S3pXcjM5eVpQWkNrOTV0bV9zLWJ6OElIRzRlWDFSb1hONThQN056WWxHcnF0ZXNOLXJyZDlheVlKSWtZMWF3a1dyYzBaZmJacFVZQUR2R1BQYzdINFhJQzN2V0NFazMycVpyVUIzXy1iVkt5X2VnZVNHdnBseHNYd3B2UFJJek9BV21OUGxKQllnZndLYVV4MndBOUNrVmM?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Thuonghieucongluan.com.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://thuonghieucongluan.com.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Chấp nhận cắt lỗ, nhà đầu tư căn hộ cao cấp vẫn khó thoát hàng",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNk9IaTlDV3htRHoyM1VEakUya2ZuMHF6dEtfdEVtX3VxbnZPQ2dVYXY3NEQ4ZGo5YThzVVcxa0hHRWpwSmlmNi1xTTJsMkUzdmlBX2ZLTWJwRzlxNkN4dGxfRTJFbDFqR0dhTGxtcVcwTURBOU9ZSjRrWV9sTnpmWTJTdE5VU0NqMFRWd09RVWkxSWRwQktITTE1MTdHQVJDQkVCNm00ajM?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Doanh nghiệp thuộc Sun Group là nhà đầu tư dự án khu đô thị hỗn hợp hơn 49.000 tỉ đồng ở Bắc Nha Trang",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUUZrOF8zMi1IaGN2dUM2cnNKbTYtV3djSGdhblJ3VjJNYlpRRDk4ZzBFNGREdHFjei1RZUpUd0U0eF9rdDRQQWhJbFhNbl8wLWxHR0ZydUJuU2M3Z3lDN0d1YkFDbzhCSGIzNkxJcWtqU3YtTkFKaGFlVzNfS3E2QWpqX3VTbHNuME0xMDk4Vm1YNUNwUGx3em1pLTNwZlQ1dWdEbmVocWpfVl9JZjFHamlDMjAtN3JKN3ZaX0FuaE5VZ0NheWZIcFBpOFZuTUJmSkJzQWhzUVN0elk?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Tuổi Trẻ",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://tuoitre.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Nha Trang có thêm khu đô thị hơn 1,8 tỷ USD do Sun Group đầu tư",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnpTOS1oU0FZLTVtMXJFNkdQeWtvUWJxdG9pTWtWSDVIX0pIMFpHZFNTTDdLWWpEaDlmWkhVZTh4dDB1YTRRXzg4S0ZVZWJQRTFNOHc0V092UHZuN1ZsN2Y1Ui03S3N1NDhSSGx4cmdhNmMybFFPZXRyVWpSSmJpT2RmR2JiTFNkeXpYY2NxYXFsUGlFNU1oUExZUHViM2c?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://vnexpress.net",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Thủ tướng yêu cầu kịp thời điều phối vật liệu xây dựng phục vụ các công trình trọng điểm quốc gia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT2lFMjduTy1LSW1TbmtsSlY1X2diMXJ0cUw4Ym03Zlktdkl6XzZsdTFqV1VOUEdnTXFqODlXbTF3V1M3Z2hpRGI4Z0ZyWWxpRWdBVG5jTHdOQVd3RXUxb0RyaElOTXhEc3ZSNFJkOVVvZkZHc1ZkUzhwV0ZMNmFKb0g1ODludlkyYndya21nMTFTdFBDanRfTF9qNmJIdTIyMEZGeTByeXl4SFowTDE3QTNqNmRJcGlVU1E3U3VVMEwtbFNnZG0yVHRySQ?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
+    {
+      "title": "Gia Lai: Đồng bộ các giải pháp đảm bảo nguồn cung vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOThvS0szTlJrMkw3UjY0UVdfejJuNkFqTU85WnpmZ2hkcnBUb2dpaEhmVDlsNENMaVBYMWphR256eENibXRpenhHelN4d0NBWXBaMmxZM2xEeEVDaXVvZlFhcXRNN0QxRDdnVVZ5V1JiN3pFQ0pWOERwUUs5eVpBY2tsQXowLXZZbHZoVDJrcEVBZ3U1WEVvQUROU1RZaFRmSkxUckhVTlBRMlJoanMzX1NDSlVJZmE1ZXpRWHV6SQ?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "dangcongsan.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dangcongsan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Đắk Lắk tăng cường quản lý vật liệu xây dựng thông thường",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeEpfM1c1OXRwX1M5aWhoTWpfUkxJdFJXQjNrdlRTekp2elJzQXNuNVRVZGNXb3ZldE9adEctbFY5Mmx2VTRBcllHTThRU2laR3pKMFRlZmFWOHhmVkc1TkNwcTFuQi1DTHQtc1N5UWRyaEhJUTJlZ0pVcjJKUzFTSHVpNVIwV1BGZGc2UGM0ZmxxLVhwaWc?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Công Thương",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://congthuong.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Ninh Bình quy hoạch khu đô thị 22,6 ha phía Đông Nam Cụm công nghiệp Kim Bình",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXYyNXpPejRKeHJ3MmtBODZwY2hrSnFhX01FYVpmUndCblFYMUVzZHhOSVJWV3ZUa19tQ0dURlNDbEVodHVhSC0tbWszZm5nd1dzX1RHdnlnNXkwT013R2lLM2Y1T0VyQjhiT0xtZFVTTDB5QTRSazV2UEMtTjJGYzc0Y1RwOUJfUk1sT25rMGlUN0xEb3g1NUN0TjJ4d1Y1RjBkZnE1cHZtdWs2dHc?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Polish Panel Producer Says Power Plants Burn EUDR-Exempt Waste Wood",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44ZnZsRkRFWVpxTHQ0cXlCNlE2cVFFTTlxZ21IaGxWZzNWR3ozYWRiV19nQW1ULVo2V21kODFEbnNGY1pfQWtpNVVvLS04ZVFPVk1CM2lvSWpoa2lSVWN0QjVKRDZMRmd3Zjlv?oc=5",
+      "publishedAt": "2026-12-09T01:18:23Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Đề xuất xây dựng bệnh viện ung thư trẻ em",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGVGVEtOTk1VR1lJUi1RNGVIZFYtb3BGVXZrTG5IZ0RJWXY4aUpBOC0xOGRkMEQ4eDdScVVOZmhPbDdoRkNodXAydXNEcnVtdVZCNjlTeU5EamRTLXc0MU10Z0YxRTNicm1SM0tXUVY4VVAzZ0xDVUxhTE9xRHA5ZU9sbFUySlRvNjVWZjh3?oc=5",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "category": "project",
+      "sourceName": "VTV.vn",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vtv.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Bảo đảm nguồn cung vật liệu xây dựng cho đầu tư công",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmZfbnAtTUcyZVlnd0tNR0w0OWlMRmVDemZ6QmJyTUhPd1RKNWJsSXpFWXFwM1doMUR5ZVhkbDJiX1dRYnhHMFFzRnJaaTh4Z1AxSVlCN1RqWHJWdWsxV2tBZHNzZDR1b0t1dktxcjF1Z3JTWTZOX2hyMlV3dDBmOTNzUTMwRUlIa0M2aGZJMmlwUQ?oc=5",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Nhân Dân điện tử",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "EUDR sắp áp dụng: Cà phê, gỗ Việt chuẩn bị gì để không bị \"làm khó\"?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRE5tNllxRm5CbC1GaW1BT0JrdTM4WDVLQkdOcjhnWkZNTzZEYUY0Xzc1NUdxaWliUjU1OEJrTkxlbW1WTnhSNzZMYlBDTi1sUFF6R2Q4WFExcmxkVWozY2dEVlA3MFZqeDZ3djhPQXFVZk9IWVlZQ1AxSWRndl9QUW54Zm1oZjJqY2Z1MExELU8wcUFWTmVhcGZTTl9yUmZEMTJ4Y0xxa1RkM3dkYjBwdV90MGp4SFJsOHc?oc=5",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "category": "export",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Khánh Hòa siết quản lý bến bãi vật liệu xây dựng, điểm tập kết chất thải",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXlWY1hXdHNVQllWQzRIQUxTc19EZ2dZVGloam9rOFpSbHlidFBNclEwZHJuTFFXSTlXS05iNG5abnV0d2FfbmNjSlRTRkVDbHVpcHVDZWpXRzdjaElCb09kRDJueElSTkF3MEJOOGpiQmhNQ0F4ZF9XNVl0QXRObDRzX19mTnozbklocDRTVGQtTDRCTFVKWVJpbGNlSXpqa0ZmX242N3NxUE43UFJWU2VYRmYzbWc?oc=5",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Xuất khẩu gỗ và lâm sản 18,5 tỷ USD và góc nhìn từ người trong cuộc",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDRncTZtM241b0pQR05UNVBBSjlaMDIyWnpqOEd2c3dkVVFoQnlQOEk2R3Z1d09TQ2t2NEdPRFBWZVRxc2w0X3Z0Qkt6MEVXdEZwT2R1Z2J4R3BhVWZyQUpvM0xMSVgxNjA5dGpsSWdCYVNTaUtRYUZaSWdmdjhrV0p5RW93M2hGTU9LU2RrWkhSajJPTUFIeXNiRGVkbXB0VDVpdTJWT2pyNXZGb2Fv?oc=5",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "category": "export",
+      "sourceName": "Báo Nông nghiệp và Môi trường",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://nongnghiepmoitruong.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTZyeU1YaUtRX1JfTVdVeHd5UUtCM2k5U0J2WV9VQkVqcklUTndNdmhJS0RvT3B0NGdSdl82V1lHdXhHeEVSeENQYlY5QXBVaDdPQ0cwa29QbF9ZUElTeGptX1N6WmE0ajlSaE1zeDJaMFdFbGIzRmtKZG5saF9QMGRfUkhsMU1EZjc4WUhDYXhjcldUVmU2M1hwT1R0bllQdlUtZGtBTzh0V2c?oc=5",
+      "publishedAt": "2026-12-06T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Tuổi Trẻ",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://tuoitre.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Phú Thọ phát hiện 16 xe chở vật liệu xây dựng vi phạm tốc độ trong một ngày",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHdRUGRWdmJjZ2ltbXFMUm1URUQ0enNJSVpZbGxpNkNnb1JYRkcxY1d3c1hMRUJmM0w3SXc0bGVnbW1UUUZHT3JJazM5ejk2elpnVllkNTVRTGw5UTg2cUtBUlRfdXYxeGRKQ3Q2ZEJuMTFDdXBGd2xDSjVNYUo2QlBRY3BTdUlkWEU4cHduVEtYTlBKNEFtTFpuUGdxMmU2VjFEVW9WZ2VZMEhNemptT3gxTHdiUUk?oc=5",
+      "publishedAt": "2026-12-06T08:00:00Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "FSC-Certified Timber Alone Won’t Get a Free Pass When the EUDR Rolls Out",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XVDJvcGFiQzhEUzVPV1lNNkZZcEVHYWtpb0ttQXU1U3Rqa1QzYXhEOXNweE9TUkgzNVNKLWNfYWFnREtWaURtblZUdDduamF1MEpLUHF5dmY4Z3U5Z3diWk5YT20?oc=5",
+      "publishedAt": "2026-12-05T08:00:00Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Giải “cơn khát” vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNGZPNUhNOTdteFFuYWZTLXpZMUNvbEJzSTJDakNBNjZYN0Z2Vzk3RFFoYklnVF9sTTJLSTBsamhnbWs5UHFFczlpdkZqenlMeGFkNkFyLVR5ZUF6Z0U3Slp2azVTTmNrTk5aT1RtZmZWRGJTTnc?oc=5",
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Nhân Dân điện tử",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Đồng Nai chủ động nguồn cung hơn 51 triệu m3 vật liệu xây dựng cho 184 dự án",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjNXYUFTMUl4QmQyOHMwMGMySDdqYjFBSTdmalZCcDlKYWFLbmhkTVpOVEdvellkRDlZb1dfeXZzZmhHOUxZZ0h5RUctcFhRUnYxYVEwR0dQWkZoQWY3b0RZN0hJOC1aN250Z2lHa1k5aFV3alp6bGJvRjVxa1M1eXZyTnI4R0s4N3Azczg5UThITl90bFVFcUZ5MmNwMEpjN1BSTHEwZkpDZE1qRkE?oc=5",
+      "publishedAt": "2026-12-04T01:46:00Z",
+      "category": "project",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTZVSU9LVEROVnBJbExIYWtIWFQwTEpXZm9tNXR2S2pObl9YQ2JUc2JBZEZiT0VFVEpidmI4RUo5WjBLS1M1ODFrR1pqOXVHU09KRXFCV1ZrQ0ZnQnI0REhaZG8tUmwyalowNUlGMlVFSE1ybE90VzBtbzNFUWM2ejIxSTNlaWJicUFYWkNLQ0E3SXBQZlhqV2tCU3BNNGMzNmtFVzF2MDAyRmliMWVCbzJnaFk1QQ?oc=5",
+      "publishedAt": "2026-12-03T10:21:01Z",
+      "category": "project",
+      "sourceName": "Báo Nghệ An",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://baonghean.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Đồng Nai chuẩn bị hơn 51 triệu m³ vật liệu xây dựng cho 184 công trình, dự án trọng điểm",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUJxd0F2MC15WDlaUGVQOEMxNlhsTFRBSzgxX0J4cGViZ1VrUU9xVWFLWVV4ZmRfSzVHUnIxdGp3eVNLdEdzeVFHQ2lpeXl5dUFZVXJBNWFieFY5Nk9PN1k0X3dpRUV1a0JETUhGYVlNU3RqbnprSjZfY3lWbGhZSzcwd0VlWXhZOWFQZUR4UzlvWTBySW1zTk12c3hfWm9xTHVTNGlxSmdRZTE4RnEweEhZMUVjUWlIVG9EQVFQNDN5NTkyZWpN?oc=5",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Tuổi Trẻ",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://tuoitre.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Xuất khẩu nông, lâm, thủy sản đạt 70,1 tỷ USD nhờ gỗ, rau quả",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1BkekNYMmxNazNsbzY5c1R3ZG16cmtySnNybEg0OXhCTHdJeDhmUE9Hek9lYlp2cVNaNkdBNFRUYnZQRVZYYXlGdXBVRHE3TVEtdFlfZXRkRWc2TktmenZJYVFoX2RZM0Q4NTd4aWxsZFJDWDg5VmJmc1lsVXh6OVRSbHVwbnF3b1E?oc=5",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "category": "export",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "EU widens CBAM to 417 downstream goods, retains safeguard clause",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHQzVkpFcktwWnd0Ymt4Sno4Mk1KNkVwcmZSQlBtcUdNbDdubTlaazhCckdOODMtc3VCeHprUGpLNnM4bWV0VDRpVDdGS3dTQ2hncVc3YXhhNnpMTHpacWtwMXNybEhxTW1GMXMtSURkZmgxblRZdzk5NHdHaWtyU2c5Qm5ZN09CZk9sdmVTZw?oc=5",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Brussels Rules Out EUDR ‘No-Risk’ Green Lane the US and Germany Craved",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fWGRROWZUbTdiZ1J1ZTI3d29RSkdDM2RQbGI0cU9oVHRLMnNvZUVtSUxYVElfSmVnb3Q0dFctU1J3VlAwZ1ctSXR5YWRKaE1UVnFWeGgySmhrX3NkTk5qdUVQREc5NmpmVzVYRWFB?oc=5",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "France’s Top Court Says Paperwork Won’t Save Timber Importers",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLZmtaNHpCOXEyOVRqRmhTQkhNblBiYjB0eXhCQTNDaG13b05PdkE2RWhOdUkzbS1SZXBuMmJKWUNqZDBxZDBCdzFiN1lyWDA1SXJIS1EtSjBzNldHeVJ6VkpYOUlQajQtMHFKSGp4cWY?oc=5",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1k3WWRydmhKSDNETGQxN09SVHBqejZQakVwMmZsX3BlTDVVN01VcDdXT1lZdlpHb2NKMEdQWjNOaFpkbTZlZmQ1NHlwRXZpaUJwdUZGVUJZbC14c1FSNHdVTW95bWVMbDNLbTlIMUdCZGU4Q2dHdGxIM2FLc0tGb3JHQUdJWTgtU2lOVXZraXdjSk5haWxVT2g0N1BUMUdBWVo4?oc=5",
+      "publishedAt": "2026-12-02T12:42:52Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Thị trường vật liệu xây dựng cuối năm: Giá tăng, sức tiêu thụ chậm",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON2NtYUJqaFZxTkc0VVdFQ050dGxjOXRoNUpoUDlMcEFtMzMweUY0cE5SN3ltUExlNEQ0akIxLTViSl91amY0VVpjWU1KcVQxLWE4NWVUVUxYcVpXZlVqRFhuZ2FDNFM3R29XVWFNWEJKVTJMVmp4ZlE5RmVNU2E1QUU5ZzRRMG5RTFAwZGxBZXZ4eGtVc0U4UUJ5bVgxUGc?oc=5",
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Thanh Hóa",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baothanhhoa.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "EU reaches long-awaited deal on CBAM extension to downstream goods",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZGp0ZVRISjVQZS1KdXRqOHVRdWhXQ1JhU2pCSXdJMW5kN1hROGFlUXpjeUpsdUZrVGlVeGl4WlA5blcwNU9YSmt2YnJBYVR6d0Jvb0dnMHZHSEYya2FvaldiNDdGXzdFVHI2cURXSjNZT0N5Q09uam8wU3NsZlRTODY1YWFuMnJ2Q3Z3NDg5a0dBTFk?oc=5",
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Swiss Sawmills Say the EUDR Hands Their Market Share to EU Rivals",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DSXlQNGhrekhxc2htYzJ5UkRZWEg4QW5FYnBVVWl3TzhQdDJ4X0NoRGtYNFQ2R0JiYURuanNfZXUycHo1QWk3UjZDai1XMlExUDlfRlpLcFJEVjhMT2ZXX29SRQ?oc=5",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Người dân khốn khổ vì bụi từ xe chở vật liệu xây dựng trên đường Hồ Chí Minh",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUE5d3hLSm1lQ0lqeDBmakdsdk1XSEg5cnE1Rkx6TlFXSU5wNmdDZ1VmTmFGRDRVSjBDWU5laWVqTzA2VjBhelNQaVV6LVFFTUhLVERXZXlVdllDUS1xV0ZlYUJVcm13MDg4SUtWdkhFTFhvMVNPWlpvWS1nTDhpVmxydHpNU3BuaWcyQWx3ZFZtREZJcUd6WlotY0prNW02aER0MnF2aU4wc0V6Q0M5eExteTU?oc=5",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "category": "project",
+      "sourceName": "VTV.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vtv.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Khởi tố 6 bị can trong vụ làm giả kết quả thí nghiệm vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORDVoVGt2M1FOZWNlZ3MzbG84bE9Xa0Fua01nRHdQR2tha291VGwwTTB4bE9CMjBIeWtTYmIzUEc4T0YzTUlYQkM5RjBOV2tlaTA4ZGhqUGYxdEpOLWhRZU9CYklTd3Uzc2UwRnIxTkp5M0hUVUNRSXNpME1pczhQWEdBTXVhNUl6YmptWlUyWWZMcXhmQkE4Ykk4UUpKcXVwU3F4NDRiT2otd2dRc3ZBVGhvcmVfeEZrY2VkeFN6aV9RQQ?oc=5",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "GCON mở rộng thị trường nội thất tại Hà Nội",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83ci1NQjZmQnBsRHFpODFJb3I2UWdaVWZSS0k0cER5UXpCNG9RSUtjT0tmSDZDZWh4TDFtVmhEcDkyRndwM3ZIUEdOb2dFSFhLcHZEY1o2MEE2bDdXYVhPYWdBX3gtWEszSVVNdDhFVDBDRW1CeWhZ?oc=5",
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Tháo gỡ rào cản giúp ngành hóa chất, vật liệu xây dựng chuyển đổi năng lượng sạch",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHluUDFUc3JVOVJWUGdRU3VXc0FsTGZhbl9SM3VnbEU0dmpLbHBtcDRFRHNtZ293Rko2bjJzQVBQbGp1RkNoQjlBcTZobWFhUjV1WUVVWVhQNnVKWUVBaW1yMHhSWm9FLTJ3dmtEaDRUbFhOeGFZbzgzUmVOMHphN0xSdmVHb2JqVWFVcF9FWFRCQ1JVWENuU0FldmVQaXVsVXpqXzcxSk0?oc=5",
+      "publishedAt": "2026-11-27T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "material_news"
+    }
+  ]
+}
