@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-27T01:31:46.625331Z",
-  "scanned": 327,
+  "updatedAt": "2026-12-27T10:14:54.588636Z",
+  "scanned": 326,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "VnExpress Bất động sản",
       "ok": true,
       "scanned": 60,
-      "matched": 0
+      "matched": 1
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -32,20 +32,20 @@
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 36,
-      "matched": 11
+      "scanned": 35,
+      "matched": 12
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 4,
-      "matched": 2
+      "scanned": 6,
+      "matched": 4
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 26,
-      "matched": 14
+      "scanned": 24,
+      "matched": 13
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,47 @@
     }
   ],
   "items": [
+    {
+      "title": "Bộ Xây dựng: Giá chung cư, nhà riêng lẻ giảm đến 20%",
+      "url": "https://vnexpress.net/bo-xay-dung-gia-chung-cu-nha-rieng-le-giam-den-20-5160709.html",
+      "publishedAt": "2026-12-27T07:59:17Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net/rss/bat-dong-san.rss",
+      "official": false,
+      "feed": "vn_property"
+    },
+    {
+      "title": "Trung tâm thương mại AEON nghìn tỷ tại Ninh Bình sau hơn 4 tháng khởi công",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWVvaHlyUGYycGZMOU1uR1BOUmI0SVVYcHAzbkNEajFRUE1jQW5iRmhXYVRLSHB0Y3lJdmItTlB2eDhHSmZmdEdFd3MySzJNd0J2X2QtZVVIa3lGNno2UmdLNkZ4X2cwcWhQcVkxTUFlc1pMeG1XOWxXcFBlMDNjSGM3R0FaazRnRkM5ZFNfZFZDUzFEMDZXRlZ5NHNPZ3l1eURJOEczVHNwb19XZGxj?oc=5",
+      "publishedAt": "2026-12-27T03:30:01Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Sơn La tìm nhà đầu tư Khu đô thị sinh thái và sân Golf Mộc Châu gần 42.860 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXlFcFVGZU8yeXBmY3RGYlpWU2h6cXdnczZ0MDVsaDVDeTY0YlliMVVHekl3el8wMi0wYkpyQnhodldDZFlheUdvaGt3TlpFRmNRM0YtcXJvbW9UcnBTb0kzZlVkblQ2a2tTcDdObFYwMWxpTVVCSmNNd2VNa204NUtQQ3JHX0N3Qk54TEJZZGs3X1c4bXZ4c0kyNFNzalhkNVA4UHB3SWtuU01YUHJFSkhZRFhQM2o2Q2d4RTVR?oc=5",
+      "publishedAt": "2026-12-27T01:32:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
     {
       "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
@@ -324,6 +365,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Ninh Bình động thổ khu chung cư cho thuê 416 căn hộ, vốn đầu tư 502 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXQ4bnUtZU56ZF8xdmhTdEo2RHJ1cm1jRW5NLWFQeEw0YnVWSjVOOG1HUzg5OU5LYm81ZEJNZlk3MkRXbEJ1ZWFFQ1pkcEVKYzJ6ODJOeGhHMmtCVEZiUVVWd2EzZFJsRzdKbC0yY2VOWlllRHJIV2dwTjVydUpwRXcxT0VIc29PV2hjeEVZU1hnUm1nRHNTeTJVOEYyeUdCZEY3N3dwNTl2dVMydkRqeVJKYw?oc=5",
+      "publishedAt": "2026-12-23T13:35:00Z",
+      "category": "project",
+      "sourceName": "VOV.VN",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vov.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Xuất khẩu gỗ năm 2027 hướng tới mốc vượt 20 tỷ USD",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaFZnXzRmbDc1TFZsbWVmTDU5b2VwUzkyc1p3cUNBSTh4bWRvcDZXWWwxRDcydDdwSU9KbXNNcml5eGY5RWl3cDZhUldrNFU0dWJ0NU1iWkxMSWV0c1NjdDBKYzgtV3RLWEo2RThwQVR1cENGSXp0NUtCUEZHWFhhODljOGpzOVdRcTNuUw?oc=5",
       "publishedAt": "2026-12-23T05:49:00Z",
@@ -528,6 +583,20 @@
       "feed": "export_vn"
     },
     {
+      "title": "Vietnam deal offers hope, but furniture importers still face a tariff maze | Ray Allegrezza",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOVhXNFVSNF9MV0ZGNGtaRjNnWnZhM2dNZ2J6MDBfRVdaVnJGM3RsWUJRVlpPNjBwbTBHcFRrZTBrV3pDOWk2VXQ3c0I0a0VrWnYwbDU4VjlzcXJoalpUbTRlVWVJTWZ6TlpyTC11b3ZiOERyejRYVTBYbnhZeGVXT2JVd3E4dXQ4UVV2Y0R3NHBnakxqUDNzNEZORHU4dHgtVWFGY3pLRHpSeFdkRW5KaGk0N09fNXVRUDRTcGhBWWVhUGViWXV3?oc=5",
+      "publishedAt": "2026-12-20T08:00:00Z",
+      "category": "export",
+      "sourceName": "Furniture Today",
+      "tags": [
+        "Thuế & phòng vệ thương mại",
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://www.furnituretoday.com",
+      "official": false,
+      "feed": "export_us"
+    },
+    {
       "title": "Bộ Xây dựng ban hành quy chuẩn mới về chất lượng vật liệu xây dựng",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ08wZjhyUTl6c1lZV0tFbldiaGMtTktadjBUc3A5anIzOW9fZFIyS1JkMVBnM0xkSFdfZ3ZBVkZvSjVyd2RUWkpyd1JhWTl5N1JGVzVZcUIwZWFUcXJEbGI4aGFRblhhSUJkR0NKSnFsQ1VpWTZjMkdnUC04blJWb193bk5qdHJhWmlCVmd0WEhwdkRwU3htTVpEaEJ3N3g2blFhb1NmbU1yRVd0bGh4dA?oc=5",
       "publishedAt": "2026-12-20T04:05:00Z",
@@ -583,6 +652,20 @@
       "feed": "export_eu"
     },
     {
+      "title": "Tổ hợp căn hộ biển cao cấp Hacom Tower chính thức cất nóc",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDRTa2ttNVVFU0JDeHh2czZXTk93OE95dEM2cVJGcjRvcnU3TDZyaHFpd0czMlJxVzQ5bjJSRkNHVDNaT0U2S2tINkhaam1rMHhVVkpMZXh1cUVadzZhOUtpQk1XMVdEazdsMDlES1lZVjJGRVg3U3kweDlhdjlCeGphT2tTUWNPZDVieDNlaGdEc1pJMmtwbTRGSVotUQ?oc=5",
+      "publishedAt": "2026-12-19T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Lập khống kết quả thí nghiệm vật liệu xây dựng, 6 người bị khởi tố",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlFsemduMXVZekV6UVhsMHpZeE1vcXQwYUxyV25iZncwRF9Qb2dNcE1rSGNXbXJQczVBWUJBbkZ6M3pTQ3p6Y2RRNEZOMHc1QTd5X0dmQV9tLUMwY1Uyclc0bDZHOWJ1cHgxNmdzQndrNWNNa2FISVViNGRxZGNiZXp2TlBMazZJY25uTFRGVU9WaF9TeTN5dkZMWXhoZURGNHB4cElyRi1oU1JyUVFrM1pJZTMyZ0x3VlE4?oc=5",
       "publishedAt": "2026-12-19T03:44:59Z",
@@ -625,20 +708,6 @@
       "feed": "project_news"
     },
     {
-      "title": "Tổ hợp căn hộ biển cao cấp Hacom Tower chính thức cất nóc",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDRTa2ttNVVFU0JDeHh2czZXTk93OE95dEM2cVJGcjRvcnU3TDZyaHFpd0czMlJxVzQ5bjJSRkNHVDNaT0U2S2tINkhaam1rMHhVVkpMZXh1cUVadzZhOUtpQk1XMVdEazdsMDlES1lZVjJGRVg3U3kweDlhdjlCeGphT2tTUWNPZDVieDNlaGdEc1pJMmtwbTRGSVotUQ?oc=5",
-      "publishedAt": "2026-12-19T01:00:00Z",
-      "category": "project",
-      "sourceName": "CafeF",
-      "tags": [
-        "Nhà ở & đô thị",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://cafef.vn",
-      "official": false,
-      "feed": "project_news"
-    },
-    {
       "title": "Hacom Tower cất nóc tòa căn hộ 23 tầng tại Nam Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1RTNzk2U09KQjZDUzBiOERCRDdpMnZwRUNDZHhyR3BxOUxzRmRxYnBkcUhrUU1XR2RubktvU0dGbVpsYmI4Yy1OWmxoWUVsRFY4THUxbE9ydVRvaWRDS1FjcV9JOTRKSm9CdzA5Z0k5eWowUkNNSFd3d21YcE84OW54NnM2M25abHdRVFJwdFZFbDRDTnc?oc=5",
       "publishedAt": "2026-12-18T08:00:00Z",
@@ -655,7 +724,7 @@
     {
       "title": "Khởi công xây dựng 1.331 căn hộ dành cho gia đình quân nhân tại Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbU5lYWxwWElJdWpGYkVIbC02VGlHdWFjSzJKQU9iVEZaOGtmdHNiRDZHYjhGWHVJeGxxeTdJay1DVVRucFdyTjNOSm9VMnM2NHBGNXJjWEg5bjU5dEdldGU0Y1VhYlRoZnY3TDgxbjF6TEMtV2hwQzE1aHpRaDg5R2JjVXhCUjhQa3JRSVVLOXNjeDdGYWNjZU9fUTVKSjVIa0p6dFNCbHlnNzdEMk1qUkVLNzR0aFU?oc=5",
-      "publishedAt": "2026-12-18T07:35:25Z",
+      "publishedAt": "2026-12-18T08:00:00Z",
       "category": "project",
       "sourceName": "Laodong.vn",
       "tags": [
@@ -1021,6 +1090,19 @@
       "sourceUrl": "https://nguoiquansat.vn",
       "official": false,
       "feed": "export_vn"
+    },
+    {
+      "title": "Vietnam–US Trade Talks Conclude: US Tariff Update",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjhVNm9tNkk1alJjQzVJd2tNbFNXbFcwc0xjQldTcjNLOUlhdE9hQksxMGh3QXYwdGlhX3AtUTBxLXp6T2RhQ3hQY3FZRE1xRGxZVGdtdEt5RkVLcWpWWHNadWU1Z1AyczYyM1h4YTFpUVQtY0hGREs5YjBMdGQzMVhYTGNMekU?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "category": "export",
+      "sourceName": "Vietnam Briefing",
+      "tags": [
+        "Thuế & phòng vệ thương mại"
+      ],
+      "sourceUrl": "https://www.vietnam-briefing.com",
+      "official": false,
+      "feed": "export_us"
     },
     {
       "title": "Quảng Ngãi tìm nhà đầu tư dự án bệnh viện 650 tỷ đồng",
@@ -1529,6 +1611,19 @@
       "feed": "export_eu"
     },
     {
+      "title": "VIFF 2027 thúc đẩy chuyển đổi số xúc tiến thương mại ngành gỗ Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY09XVEY2V1VIUEJTVVJ6dkNTcjRvRUtrRWU2cm14b1ladWFscWMwRFRVRS10YW1EV3RpWHZrT1R3OW02YWlTR0Z0MFdidzJCaEg0UEFkVVdKNTlpSVlfbDlRSVZuNGdLT01SRUpRRmJ2NHVycUl6czZLWnlTeC11Y0tUMHVpVUxUUTZFQ0QtVVJfLXpBZXZ1cGdjeE05RXlCY0RjR3M3NA?oc=5",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "category": "export",
+      "sourceName": "Báo Công Thương",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://congthuong.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
       "title": "Người dân khốn khổ vì bụi từ xe chở vật liệu xây dựng trên đường Hồ Chí Minh",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUE5d3hLSm1lQ0lqeDBmakdsdk1XSEg5cnE1Rkx6TlFXSU5wNmdDZ1VmTmFGRDRVSjBDWU5laWVqTzA2VjBhelNQaVV6LVFFTUhLVERXZXlVdllDUS1xV0ZlYUJVcm13MDg4SUtWdkhFTFhvMVNPWlpvWS1nTDhpVmxydHpNU3BuaWcyQWx3ZFZtREZJcUd6WlotY0prNW02aER0MnF2aU4wc0V6Q0M5eExteTU?oc=5",
       "publishedAt": "2026-11-30T08:00:00Z",
@@ -1577,20 +1672,6 @@
       "sourceName": "VnEconomy",
       "tags": [
         "Nội thất & phụ kiện"
-      ],
-      "sourceUrl": "https://vneconomy.vn",
-      "official": false,
-      "feed": "material_news"
-    },
-    {
-      "title": "Tháo gỡ rào cản giúp ngành hóa chất, vật liệu xây dựng chuyển đổi năng lượng sạch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHluUDFUc3JVOVJWUGdRU3VXc0FsTGZhbl9SM3VnbEU0dmpLbHBtcDRFRHNtZ293Rko2bjJzQVBQbGp1RkNoQjlBcTZobWFhUjV1WUVVWVhQNnVKWUVBaW1yMHhSWm9FLTJ3dmtEaDRUbFhOeGFZbzgzUmVOMHphN0xSdmVHb2JqVWFVcF9FWFRCQ1JVWENuU0FldmVQaXVsVXpqXzcxSk0?oc=5",
-      "publishedAt": "2026-11-27T08:00:00Z",
-      "category": "project",
-      "sourceName": "VnEconomy",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc",
-        "Vật liệu & kim khí"
       ],
       "sourceUrl": "https://vneconomy.vn",
       "official": false,
