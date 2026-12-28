@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-27T22:15:09.217198Z",
-  "scanned": 323,
+  "updatedAt": "2026-12-28T06:27:49.492975Z",
+  "scanned": 327,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -20,20 +20,20 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 71,
-      "matched": 44
+      "scanned": 72,
+      "matched": 45
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 37,
-      "matched": 34
+      "scanned": 39,
+      "matched": 37
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 34,
-      "matched": 12
+      "scanned": 35,
+      "matched": 13
     },
     {
       "name": "Thương mại Mỹ",
@@ -62,9 +62,37 @@
   ],
   "items": [
     {
+      "title": "Sôi động thị trường đồ gỗ nội thất cuối năm",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUm04dHVEd0JFZEtZRWdBeXlWS3N0TVAwX3g2bGxzS0hKc0dSZk9XRTc5LWE2QzZPLVJVMklSdkZBejFwczJYczFZT1BWbXJ0YWNjb0gycFVHRlptMkZhMzhpaGV5TDd5RFNCSTNhalh6dXdRdG54RDZpeGJCX2dFck5RZw?oc=5",
+      "publishedAt": "2026-12-28T05:50:00Z",
+      "category": "project",
+      "sourceName": "Báo Thanh Hóa",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://baothanhhoa.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Trực thăng chở vật liệu xây dựng đâm vào dây cáp, 4 người tử nạn ở Nepal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0U0UTFaeTZzZWxVTnNFbEttajNUR1hlUHFqcFc0bktpZ0s0aEZTSzAwanFjdjRONE8xTHg5Y0wwUHVHNjMyR1ZoTjdQdzNob2YzR0t5cVVfNElCMk5iZm9TNkFjTmJrelBkTUFybVo5TllpTmd5UmFfdG1jYW1oNWpnMkVaSUkxM3Z2SmxZemFpRHE3Y0xldVhneEtVX1ZxaXNPdk51N0FaYURpNVVjMF83aUE0NlZ4S2VCWHhn?oc=5",
+      "publishedAt": "2026-12-28T04:46:44Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
       "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
-      "publishedAt": "2026-12-27T13:35:43Z",
+      "publishedAt": "2026-12-28T03:41:44Z",
       "category": "project",
       "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
       "tags": [
@@ -379,6 +407,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Flamingo bắt tay 5 đối tác công nghệ, chuẩn bị khởi công khu đô thị 5.363 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWlU4cGg2Mk01OURQc3BGV1pGdmNqY1ZnOGVPVWVCaWNQa1FqSU5mVWFIU1VHcjBlSDZIWUtrbXgyNHpqZHl3N1lPSjVwRWJFU3RmSnFDaEhmbGNmZEtyUTN4b1lfTjg5OTZTTVFmSXZMdGpIZll1RjVfdkV0VFNhQ2V3ZmoxTmUzRUxBWGpBVnZNYzJyc0tySVE1M1BrMnJVengxbXU0aFk0UUtXVDdiZ0szMFdCdkM3REE?oc=5",
+      "publishedAt": "2026-12-23T14:23:19Z",
+      "category": "project",
+      "sourceName": "VietnamFinance",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://vietnamfinance.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Ninh Bình động thổ khu chung cư cho thuê 416 căn hộ, vốn đầu tư 502 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXQ4bnUtZU56ZF8xdmhTdEo2RHJ1cm1jRW5NLWFQeEw0YnVWSjVOOG1HUzg5OU5LYm81ZEJNZlk3MkRXbEJ1ZWFFQ1pkcEVKYzJ6ODJOeGhHMmtCVEZiUVVWd2EzZFJsRzdKbC0yY2VOWlllRHJIV2dwTjVydUpwRXcxT0VIc29PV2hjeEVZU1hnUm1nRHNTeTJVOEYyeUdCZEY3N3dwNTl2dVMydkRqeVJKYw?oc=5",
       "publishedAt": "2026-12-23T13:35:00Z",
@@ -570,6 +612,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Khởi công dự án nhà ở hơn 2.262 tỷ đồng tại Phú Thọ",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tlb29tNFZQUkFsejBQOUgwQkJqTUloejVOMlZXZUJfcWtKcklCaks3TGE0UnNhTG5JbG11ZF9ybXFmOTlpUndVd3N5d1RrdkVvc3JrRVNhaXRUUFl0eThuRk5JeTZnT041VThuUHVSb3FnODhLQ0wxVzZaQmc2VWxGUE5KSFJwWUJjVE5TTU5RR3pC?oc=5",
+      "publishedAt": "2026-12-21T07:26:44Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Thi công mở rộng QL6 đoạn Ba La - Xuân Mai: Thiếu nhân công, vật liệu xây dựng khan hiếm",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMENiSFdOdTk1ZmRJTFg1LWdNUWNhNGMtWjhhLXU3eU9Nc0hGV2JJcFFzMHh5eEFraXg2V094Q0ZHZmdHRDBab1ZHeEh3ZXA5Rjc1SGtTMWs1dTlheW1lUlZ0cGdRNU5Fcy10b1NLUEFMcGxUd3lnSkw5cjc2WjMyZXctVi1iRy0wWjNITnZhYXMxWVBNY0hVY3VrZURXeWRqMzc0THhXQjM4S3Ytb2NGRmNoTWE5ZTBTUE1hSDJjLWNzdlZKYWdkbg?oc=5",
       "publishedAt": "2026-12-21T07:23:00Z",
@@ -752,7 +808,7 @@
     {
       "title": "Tổng Thư ký VIFORES: Ngành gỗ đặt mục tiêu xuất khẩu vượt 20 tỷ USD năm 2027",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjZNU0lPaHNhR1ZGRG4tTnJ2R0htQldLMTlKcVhFMElpbUhBWkJUM1NKRHItTENEU0ZTTGMtZW9QOEg1bzdud0F3ZkxaVlRHcko0THUyWHYtMnc3OVdPa3RNSUtxem9vd3hyR19OU0FIX1NEb2o5cUNmamxwT0xvdURuSnc0VzdlcmotN2RrUE9HN1E2YUxSNzRabmFBUU9mbEhEY0FFTGtucHYxV0pxb0ZkU3JGZlhfdFZzeW9DRURUZXd0cHlieUR3?oc=5",
-      "publishedAt": "2026-12-17T23:00:00Z",
+      "publishedAt": "2026-12-18T08:00:00Z",
       "category": "export",
       "sourceName": "Báo Dân trí",
       "tags": [
@@ -828,7 +884,7 @@
         "Thuế & phòng vệ thương mại",
         "Vật liệu & kim khí"
       ],
-      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-27",
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-28",
       "official": true,
       "feed": "us_official"
     },
@@ -941,6 +997,20 @@
       "sourceUrl": "https://www.vietnamplus.vn",
       "official": false,
       "feed": "project_news"
+    },
+    {
+      "title": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTR0a3NsTkFwSW9LV1FiRC1fbmhuaFcxa1pnOXBtcG1yNjN6cUowWjJTZnQyaEd6a1NDaTctSmJiRkF5SmVTamVNWUE1OFpsSFZHRUMyYW9TUnBuOW5ZenFDYTBORFoyX2g2dXc3cEJITEc4a09RQUpfcjQxc0s0a0NQZkFuNDA?oc=5",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "category": "project",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "material_news"
     },
     {
       "title": "Cây thân gỗ chu kỳ khai thác 6-7 năm giúp Việt Nam đứng đầu xuất khẩu thế giới, vừa thu kỷ lục gần 304 triệu USD sau 11 tháng",
@@ -1624,6 +1694,19 @@
       "sourceUrl": "https://woodcentral.com.au",
       "official": false,
       "feed": "export_eu"
+    },
+    {
+      "title": "Nhận diện nhóm hàng xuất khẩu có nguy cơ bị điều tra tại các thị trường lớn",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUFETkROUzc0SkxqY19jQllGUHQyUlh5LUhDTnBqT0x5MnpYblhPalZEdjdRQklYZENRc00zX2s5VnZqVGFvY3QwWmw3STVRdmI4NFp2UXpJNVVvLU04TXpPdlk3RFB6eXVTcFlUYzltZ3kxVk8yZG1tVlFQRXVzdEJhd1R3Ukp6YkdWS0h1MzVpTzBSQndTd2I0VFZYVjFQUmRjNldkWXhqZlVZ?oc=5",
+      "publishedAt": "2026-12-03T01:12:00Z",
+      "category": "export",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "export_vn"
     },
     {
       "title": "UK Steel urges government to reverse early CBAM exemption for EU steel imports",
