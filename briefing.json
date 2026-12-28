@@ -1,6 +1,6 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-28T06:27:49.492975Z",
+  "updatedAt": "2026-12-28T20:00:09.938933Z",
   "scanned": 327,
   "sourcesOK": 9,
   "sourcesTotal": 9,
@@ -9,7 +9,7 @@
       "name": "VnExpress Bất động sản",
       "ok": true,
       "scanned": 60,
-      "matched": 1
+      "matched": 3
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -26,8 +26,8 @@
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 39,
-      "matched": 37
+      "scanned": 38,
+      "matched": 36
     },
     {
       "name": "Xuất khẩu Việt Nam",
@@ -44,8 +44,8 @@
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 24,
-      "matched": 13
+      "scanned": 25,
+      "matched": 14
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,74 @@
     }
   ],
   "items": [
+    {
+      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
+      "publishedAt": "2026-12-28T13:42:19Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "http://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
+    {
+      "title": "Sawmill Scraps Could Go to Waste as US Pulp Mills Brace for EUDR",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aU0NRLXJZUkQtWkZIX25yZTE1R0ZjSzBiSVhDcXN5MW9LaDE5Q1hrTTBVT2NWNWQwVG5tT2c1dVFqTjZBTHhyWDRwdF9OZFh1TXhIYjZHczZYUQ?oc=5",
+      "publishedAt": "2026-12-28T13:31:34Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "TP.HCM khởi công hai dự án nhà ở cho lực lượng công an, quy mô hơn 1.300 căn hộ",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMDhBWjB1X3FkRjNRRjh1TUZMOGNnS0d4MEtWZGY5TWxOSXF5NHF2dGk1eE5fUFNmTGpPMnl1c2VlcDVfdElpUU9Xd2NDcVFXemFLX251YXZ4VkFZeFlNMGZjMldiNk56WXBiOUl6TzhGOFlteWsxYTFJY0lFUDMtRXBHN1VxblNIdmNLUzc1b245YkpaT0pvTm9CeFJRN1ZUcGJJeEtGS29oUXE0dk1tajdrZThSSEk?oc=5",
+      "publishedAt": "2026-12-28T12:30:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Phú Mỹ Hưng bàn giao những biệt thự đầu tiên tại Hồng Hạc City",
+      "url": "https://vnexpress.net/phu-my-hung-ban-giao-nhung-biet-thu-dau-tien-tai-hong-hac-city-5160277.html",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Dự án & vật liệu"
+      ],
+      "sourceUrl": "https://vnexpress.net/rss/bat-dong-san.rss",
+      "official": false,
+      "feed": "vn_property"
+    },
+    {
+      "title": "TP HCM giao gần 1,7 ha đất làm hai dự án nhà ở cho công an",
+      "url": "https://vnexpress.net/tp-hcm-giao-gan-1-7-ha-dat-lam-hai-du-an-nha-o-cho-cong-an-5161034.html",
+      "publishedAt": "2026-12-28T09:02:03Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net/rss/bat-dong-san.rss",
+      "official": false,
+      "feed": "vn_property"
+    },
     {
       "title": "Sôi động thị trường đồ gỗ nội thất cuối năm",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUm04dHVEd0JFZEtZRWdBeXlWS3N0TVAwX3g2bGxzS0hKc0dSZk9XRTc5LWE2QzZPLVJVMklSdkZBejFwczJYczFZT1BWbXJ0YWNjb0gycFVHRlptMkZhMzhpaGV5TDd5RFNCSTNhalh6dXdRdG54RDZpeGJCX2dFck5RZw?oc=5",
@@ -87,20 +155,6 @@
       ],
       "sourceUrl": "https://dantri.com.vn",
       "official": false,
-      "feed": "material_news"
-    },
-    {
-      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
-      "publishedAt": "2026-12-28T03:41:44Z",
-      "category": "project",
-      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "http://hatinh.gov.vn",
-      "official": true,
       "feed": "material_news"
     },
     {
@@ -221,6 +275,20 @@
         "Cơ hội dự án"
       ],
       "sourceUrl": "https://nhandan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Thứ trưởng Nguyễn Văn Sinh: Viện Vật liệu xây dựng cần tăng đề tài nghiên cứu ứng dụng",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWExbFVod00yMExtQi1RTTdwclY5ZzZ6T3RRY0tGLXE4bVZ6YUJkQjJUOVFCanUzQkhtRmJrbTkycm9mOXlBMHdyTlhqaGhqcmRvVU43OUY2ck0ybFZDNlRaVGRFU1pVcnZoblBuTC02RnpJbWxab1VhdU9hSXpkSjFZOG5wbVkybmJNRlBNaUVITHBRcHZvZUhqWXJFampFX3d1bHY3YmZXQ0lzd0x0RnFJZ3hmek1sbzlsQnBrOVNjRkJzSTNfUQ?oc=5",
+      "publishedAt": "2026-12-25T13:53:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
       "official": false,
       "feed": "material_news"
     },
@@ -541,6 +609,20 @@
       "sourceUrl": "https://thuonghieucongluan.com.vn",
       "official": false,
       "feed": "export_vn"
+    },
+    {
+      "title": "Tỉnh vừa được Sun Group khởi công khu đô thị gần 6.700 tỷ đồng, sắp có thêm khu đô thị sinh thái, du lịch nghỉ dưỡng rộng hơn 1.700ha, quy mô dân số khoảng 20.000 người",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdnJNeGlpODI2TUJad3RHU3NGeGtUeUgyc1NTZEdRVDg0RnpqLS1VdkpYQkhHTEFYLXE0dlNwbW0yMjVQRnZaNmRtd3NuZUhHOVA2blh0SlgxWkt3ZjQzMUdJN1kwYjhIdkxFWXkzc0tsbzlTWHUzZzd6Nmdnb3pYUzVHeXRTWEZxdzl5SnFIc2YyUUlYT2RnRE9QelBmUXVnd2J5Y1NzZE42TVJtd0k4VTJxaFkxajVmcTJ3T2l3S2NIOWJzX2NJWDczX2hPNmZqbk1yUW9xS1JXSmdHTllxXzVxXzJnekduUEU5dVNYb1VfdUhiT0hrbm1QX000OUNSUkh2ZW15WHVqdUZvWDdsLUVxTll2a0pmcXh6V0ZXX3NwcTNkOGlLUw?oc=5",
+      "publishedAt": "2026-12-21T17:02:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Khách sạn & nghỉ dưỡng",
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Hết thời lướt sóng, nhà đầu tư bất động sản rời đất nền, chuộng căn hộ",
@@ -1015,7 +1097,7 @@
     {
       "title": "Cây thân gỗ chu kỳ khai thác 6-7 năm giúp Việt Nam đứng đầu xuất khẩu thế giới, vừa thu kỷ lục gần 304 triệu USD sau 11 tháng",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORTFNang2eVQ3bVJFRmszaThrc05lSFo0UkNwWUpja0stZU14dU9LUGNfTEx6Q2tOeU12RVVmSDRPVHN5cFowcEFGblR0ZTloU2c3QlQyeGZJRWN3dllVZTViZGxpRFllaXVKZHhfcmYzN3dDTlMweVkwX0hKWGMyY0NMaW1kREhtT21oSTdJWEVoM2JNZHBST3MtUHo1VGhrNHEzOUkwOTcxUE5EakMwei0telhWT1BjSnJOYmh1Wko0S2hYSEExWnBqSi1HOXo2NVl2eTNDVUMzQzJ2aGc5NGd3YU9xN0ozQVRtR1Qxd01SZw?oc=5",
-      "publishedAt": "2026-12-15T07:00:01Z",
+      "publishedAt": "2026-12-15T08:00:00Z",
       "category": "export",
       "sourceName": "Người Quan Sát",
       "tags": [
@@ -1813,19 +1895,6 @@
         "Cơ hội dự án"
       ],
       "sourceUrl": "https://dantri.com.vn",
-      "official": false,
-      "feed": "material_news"
-    },
-    {
-      "title": "GCON mở rộng thị trường nội thất tại Hà Nội",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83ci1NQjZmQnBsRHFpODFJb3I2UWdaVWZSS0k0cER5UXpCNG9RSUtjT0tmSDZDZWh4TDFtVmhEcDkyRndwM3ZIUEdOb2dFSFhLcHZEY1o2MEE2bDdXYVhPYWdBX3gtWEszSVVNdDhFVDBDRW1CeWhZ?oc=5",
-      "publishedAt": "2026-11-28T08:00:00Z",
-      "category": "project",
-      "sourceName": "VnEconomy",
-      "tags": [
-        "Nội thất & phụ kiện"
-      ],
-      "sourceUrl": "https://vneconomy.vn",
       "official": false,
       "feed": "material_news"
     }
