@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-29T03:42:10.225162Z",
-  "scanned": 327,
+  "updatedAt": "2026-12-29T14:59:04.877803Z",
+  "scanned": 331,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -20,32 +20,32 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 72,
-      "matched": 46
+      "scanned": 73,
+      "matched": 43
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 38,
-      "matched": 36
+      "scanned": 39,
+      "matched": 37
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 36,
-      "matched": 11
+      "scanned": 34,
+      "matched": 10
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 4,
+      "scanned": 6,
       "matched": 2
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 25,
-      "matched": 13
+      "scanned": 27,
+      "matched": 14
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,76 @@
     }
   ],
   "items": [
+    {
+      "title": "Khởi công hơn 1.500 căn hộ dành cho lực lượng công an tại Quảng Ninh",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0Z3OEF5YWZHOGd3OW9yQjI5aHIyRkV5UUFMSkg0V2JUY0lsVlR0YzV2dFJaZDNrWFVKRE5EdVVQMmUzenI3QTQ5cUFGajBvXzVvcGNuaG9XN2k4aHEzbEVDRlhiQjF0RTFZNzBmUW83RkVxN0xsQlM2WHlKRDdPYkVvdUNpTWJQcXBwZ0QycG5zb3dpRVNtR3k5Z3A2elA3Z3BvUjNoRFlfbmM?oc=5",
+      "publishedAt": "2026-12-29T13:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
+      "publishedAt": "2026-12-29T12:42:49Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "http://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
+    {
+      "title": "Khởi công dự án quy mô 1.570 căn hộ cho lực lượng vũ trang công an nhân dân ở Quảng Ninh",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2RheVMtd1ZRTGVqUDRBY3ZsMS1GZWJfaTRVT3RZTkpaNXdWSVZON3VlSzNMelhSVUVCUHVMQjJObkw3TmZaRlU4UUxVd2Y2c3NkeDhCWTgybDdKSThrVmhsaW5rNzhIa1d3VW8zaG5Hd2p2SEwxeEd3TEIyNThSNVZDNV9EQUlxNXB5MDZUVFVmNFFCSkR3aml1RGNKZG5uYkt3QzEyQWsxblllSWxLNk0zOXZ3ekppOEtMRkluRnJqaU9PTlJLazJQdw?oc=5",
+      "publishedAt": "2026-12-29T11:59:33Z",
+      "category": "project",
+      "sourceName": "Laodong.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://laodong.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Tự doanh bán ròng hơn trăm tỷ một mã vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc1poQ2huTWdYVnBtdmdyZUt3TkI4eE90NDdPTGdaYWtwbjN3cDhpLXpveUY5WUFRMmpzc21Db054QXhsV1hMT3JXaXk5ZmlVN3NFMjRvamFVVmEzNDlOaTJGMlFlN1h1V2hxU0dBa1ctRUVQTTRrN28ybDBvRDMxQjRfcEt1SDJmcURQTHRWSGpnMjBycXBnQ3FYVUcxSlE?oc=5",
+      "publishedAt": "2026-12-29T10:55:00Z",
+      "category": "project",
+      "sourceName": "VietnamBiz",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vietnambiz.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "VPBank đồng hành cùng Bệnh viện Nhi Trung ương chuyển đổi số, hướng tới xây dựng mô hình bệnh viện thông minh",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQTFLdXhJTHl1R0ozN0xaR19jSkJfSnhreElBT3hPTmRlR0d6Uzc1QkFzeDE2TE1RbENxcEFIZFIxeDlFaGY0LVB1OHRvNnpMVHdUUUItdmRxTHU0V05NU1lkVkt5SGM2Ulp0MG1YWmZUbHprd0lKTlRkRXU0YXhoczFDY3g1Z3VSX2lHNThmZ0RSS0x5bEtTbXM2ZmZSaE9aWmtGVUJmWVBNTHFHRkQ5UFpYNkhRam1OM1hfNW1YajJBYVlla2U1akdsX1lWdGFuWU1zaGRERFQ?oc=5",
+      "publishedAt": "2026-12-29T03:37:00Z",
+      "category": "project",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "project_news"
+    },
     {
       "title": "Khởi công khu đô thị rộng hơn 9ha ở miền Tây Nghệ An",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYl9XYXFKZVo0THU5OVphdkpyT1JnTjhxYlNUSjkxeUgyWDNpWHFpZzFEX0tPV3VrRXo5NVA5NE92eDlaU0Z1M1BTN0tnaVlTS2lRRk1iN2N4ZU03ZlZiN21nVW9qY0RYb2ZsRENUTXdUWFlpQUYzWW90MXlvYS1JaVJ3MXh5Q2luYlE4bE9RWEVJNjNZUjBEWE9MdlR1c2ROR3FKZzY5dnBlZk9D?oc=5",
@@ -88,20 +158,6 @@
       "sourceUrl": "https://cafeland.vn",
       "official": false,
       "feed": "project_news"
-    },
-    {
-      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
-      "publishedAt": "2026-12-28T13:42:19Z",
-      "category": "project",
-      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "http://hatinh.gov.vn",
-      "official": true,
-      "feed": "material_news"
     },
     {
       "title": "Sawmill Scraps Could Go to Waste as US Pulp Mills Brace for EUDR",
@@ -197,6 +253,20 @@
       ],
       "sourceUrl": "https://vnexpress.net",
       "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Hà Tĩnh công bố giá vật liệu xây dựng quý I/2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYWNsLWw5XzNHVWt6V1cxaGcxOFlYUGVfaVN2S1hPOHZtRnpTQXpkeEp3R20tQWs2VHVkRUpqV2JhdmNvMEt0dmoxdW5vU1VmeTNxMDdxclY1RmZuX3M5TmhscU9YY3FXNXliejU5allYV3llSUNmNUM1RVFTQnJNcmR1MkgtMlU?oc=5",
+      "publishedAt": "2026-12-27T08:00:00Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "http://hatinh.gov.vn",
+      "official": true,
       "feed": "material_news"
     },
     {
@@ -653,20 +723,6 @@
       "feed": "project_news"
     },
     {
-      "title": "Hết thời lướt sóng, nhà đầu tư bất động sản rời đất nền, chuộng căn hộ",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjF6OVpJckVQaVJUVVFZNVkwMjJZem01TlZucDlhUXB2MnAxNEMxU0h0SHY0Qmo2ZUlTUzFqZGhZWkh0UHQxa2Z4N3hqb09OM0gxNGsyQmRzZl84Tkxha1lSV1VBZFlrTDJJakNEczlsdGtHamVtUGtmQVVvZWc1U0hYa2F3THZaMFpwUy1xcEdab1l4T3R4MG81NnFUb1FJOVU3cjVHR3hzNmluV2piUGNIeDI0eWVMTTJTZFJpNGkxS1k?oc=5",
-      "publishedAt": "2026-12-21T14:35:31Z",
-      "category": "project",
-      "sourceName": "Báo Dân trí",
-      "tags": [
-        "Nhà ở & đô thị",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://dantri.com.vn",
-      "official": false,
-      "feed": "project_news"
-    },
-    {
       "title": "Phú Thọ tìm nhà đầu tư 2 dự án nhà ở hơn 1.000 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWhTWngxaHpoUHo1Y0QzSXJfN2dUVlRyLWpZR0RneEgzRzdUN1JQX2x5RWlOYnVlS2Y0VzdqLVlWYlAxc1UzUmRpTTRSb3ZDMzM2SzFrRmpHeDlHaWFzWUhYYXJJdmUxaXdqQ3AxbnVYLVlkakFldFd1ZmJnS3dKTDFLX3JyXzF1alVsVjdjRHNFd3dPdmRodw?oc=5",
       "publishedAt": "2026-12-21T13:25:00Z",
@@ -718,6 +774,20 @@
         "Cơ hội dự án"
       ],
       "sourceUrl": "https://www.qdnd.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Hết thời lướt sóng, nhà đầu tư bất động sản rời đất nền, chuộng căn hộ",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjF6OVpJckVQaVJUVVFZNVkwMjJZem01TlZucDlhUXB2MnAxNEMxU0h0SHY0Qmo2ZUlTUzFqZGhZWkh0UHQxa2Z4N3hqb09OM0gxNGsyQmRzZl84Tkxha1lSV1VBZFlrTDJJakNEczlsdGtHamVtUGtmQVVvZWc1U0hYa2F3THZaMFpwUy1xcEdab1l4T3R4MG81NnFUb1FJOVU3cjVHR3hzNmluV2piUGNIeDI0eWVMTTJTZFJpNGkxS1k?oc=5",
+      "publishedAt": "2026-12-21T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Dân trí",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://dantri.com.vn",
       "official": false,
       "feed": "project_news"
     },
@@ -1220,7 +1290,7 @@
     {
       "title": "No Single Test or Paper Trail Can Prove Timber Meets the EUDR",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcG9DYkZqTW1HdmE4Y1JhVWRlclhCeFZubDc0NktnT3R0OVdWV3BpQlY1SDVhUks2NzhCMUtsSWJpWjRmam1wYlJQWUUtWW1nQ0JZbXQtRVp2dDl6WDdURmNvVGR4QlJuUGo4?oc=5",
-      "publishedAt": "2026-12-12T13:01:30Z",
+      "publishedAt": "2026-12-12T08:00:00Z",
       "category": "export",
       "sourceName": "Wood Central",
       "tags": [
@@ -1657,6 +1727,19 @@
       "feed": "export_vn"
     },
     {
+      "title": "EU Deforestation Regulation (EUDR): A Guide for Businesses",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2RiUURKbmRpSFJpa2ZhRzdDdEE2bFhVSDc2cjJERlRvNXFpNGxiMTNjYm1vRWlIVjhfdDdXSzdJaEtVeDZWb1hGM1FzbGVTOVpfdzlKQnJsSlVxYXJURWN5MTdKV2toQ1VuNHRlOU94UzJWd0lCU1c3LUxPWF9CY29feGtranlTblR4enIwSzZSMDBvcnpZTV93VUFvaXM?oc=5",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "category": "export",
+      "sourceName": "DHL",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://www.dhl.com",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
       "title": "Vật liệu xây dựng: Cát, xi măng ổn ổn; thép phi 10 liên tục tăng giá",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTZyeU1YaUtRX1JfTVdVeHd5UUtCM2k5U0J2WV9VQkVqcklUTndNdmhJS0RvT3B0NGdSdl82V1lHdXhHeEVSeENQYlY5QXBVaDdPQ0cwa29QbF9ZUElTeGptX1N6WmE0ajlSaE1zeDJaMFdFbGIzRmtKZG5saF9QMGRfUkhsMU1EZjc4WUhDYXhjcldUVmU2M1hwT1R0bllQdlUtZGtBTzh0V2c?oc=5",
       "publishedAt": "2026-12-06T08:00:00Z",
@@ -1911,20 +1994,6 @@
       "sourceUrl": "https://en.vietnamplus.vn",
       "official": false,
       "feed": "export_eu"
-    },
-    {
-      "title": "Khởi tố 6 bị can trong vụ làm giả kết quả thí nghiệm vật liệu xây dựng",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORDVoVGt2M1FOZWNlZ3MzbG84bE9Xa0Fua01nRHdQR2tha291VGwwTTB4bE9CMjBIeWtTYmIzUEc4T0YzTUlYQkM5RjBOV2tlaTA4ZGhqUGYxdEpOLWhRZU9CYklTd3Uzc2UwRnIxTkp5M0hUVUNRSXNpME1pczhQWEdBTXVhNUl6YmptWlUyWWZMcXhmQkE4Ykk4UUpKcXVwU3F4NDRiT2otd2dRc3ZBVGhvcmVfeEZrY2VkeFN6aV9RQQ?oc=5",
-      "publishedAt": "2026-11-29T08:00:00Z",
-      "category": "project",
-      "sourceName": "Báo Dân trí",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://dantri.com.vn",
-      "official": false,
-      "feed": "material_news"
     }
   ]
 }
