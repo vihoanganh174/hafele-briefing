@@ -1,6 +1,6 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-28T20:00:09.938933Z",
+  "updatedAt": "2026-12-29T03:42:10.225162Z",
   "scanned": 327,
   "sourcesOK": 9,
   "sourcesTotal": 9,
@@ -21,7 +21,7 @@
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
       "scanned": 72,
-      "matched": 45
+      "matched": 46
     },
     {
       "name": "VLXD & nội thất",
@@ -32,20 +32,20 @@
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 35,
-      "matched": 13
+      "scanned": 36,
+      "matched": 11
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 5,
-      "matched": 3
+      "scanned": 4,
+      "matched": 2
     },
     {
       "name": "Thương mại EU",
       "ok": true,
       "scanned": 25,
-      "matched": 14
+      "matched": 13
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Khởi công khu đô thị rộng hơn 9ha ở miền Tây Nghệ An",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYl9XYXFKZVo0THU5OVphdkpyT1JnTjhxYlNUSjkxeUgyWDNpWHFpZzFEX0tPV3VrRXo5NVA5NE92eDlaU0Z1M1BTN0tnaVlTS2lRRk1iN2N4ZU03ZlZiN21nVW9qY0RYb2ZsRENUTXdUWFlpQUYzWW90MXlvYS1JaVJ3MXh5Q2luYlE4bE9RWEVJNjNZUjBEWE9MdlR1c2ROR3FKZzY5dnBlZk9D?oc=5",
+      "publishedAt": "2026-12-29T01:28:00Z",
+      "category": "project",
+      "sourceName": "batdongsan.baoxaydung.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://batdongsan.baoxaydung.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Quảng Ninh khởi công dự án nhà ở hơn 1.130 tỷ đồng, cung cấp 764 căn hộ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGtOaWZwa2FQb0VrY3I0dnJYdlFPZFlHMldNN0ZMLThJanVmZFJXTjg2aTk3WGVYanpRNzA3ZW1JYTc0MmVtZkxJNE9lS09PSnlubHd6dzByYTh6RUZyNm8weUhPYVJXcV93U3hjcHRacklLeERJVklvQms5emxoTVBqSko4MmMzNnEwUkI4SUZvVTNob19fUEREdl9JTEp5SFVxc3NSeU0zblp1S2c?oc=5",
+      "publishedAt": "2026-12-29T00:01:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
     {
       "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
@@ -966,7 +994,7 @@
         "Thuế & phòng vệ thương mại",
         "Vật liệu & kim khí"
       ],
-      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-28",
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-29",
       "official": true,
       "feed": "us_official"
     },
@@ -1165,7 +1193,7 @@
     {
       "title": "Bệnh viện Bạch Mai đồng hành cùng Bắc Ninh xây dựng mô hình điểm liên thông dữ liệu y tế",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeFN5alpvMUI5SFcwcHBoTDcyNXA1dkNNYmtaNlZzZThqejRmZkt4d2lYX3pNeHc1MWpZLUtHbTktV0dPakdvZzVvMHZydkp4QzBoOXNka01ZbkkyZUtpUWVmZGFVVkdELWNEQmd2NVlrZEU5T195NWQ0NE1EOURCZVlVMi1oWkZIQXFXaWdwSUJ5M0xTYUxKM1pXYmJBMzhORkFqZks2WE9UZzB0ZHNmN09PSmlkOTlvdmxGQXhKN3dqNVdLM1ZUX3IxM3RkQ1NfWlVuZVJvZGpTZlFlT0JGYUdGaXk1RS1iLVE3aFlfaFlOZw?oc=5",
-      "publishedAt": "2026-12-13T08:58:33Z",
+      "publishedAt": "2026-12-13T08:00:00Z",
       "category": "project",
       "sourceName": "Bệnh viện Bạch Mai",
       "tags": [
