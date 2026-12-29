@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-29T14:59:04.877803Z",
-  "scanned": 331,
+  "updatedAt": "2026-12-29T21:49:45.486978Z",
+  "scanned": 330,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -21,25 +21,25 @@
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
       "scanned": 73,
-      "matched": 43
+      "matched": 46
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 39,
-      "matched": 37
+      "scanned": 40,
+      "matched": 36
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 34,
+      "scanned": 32,
       "matched": 10
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
       "scanned": 6,
-      "matched": 2
+      "matched": 1
     },
     {
       "name": "Thương mại EU",
@@ -61,6 +61,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Việt Nam dự kiến lấn biển xây dựng khu đô thị rộng 700ha, tọa lạc tại hòn đảo nổi tiếng thế giới",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWFpd29oeXV6cGdDMVBfZUdkS094SjdWME5XcXhHQ1Y5am15U3FQZ3lhRzFfajNEd3d2OGhxQjNKT1VyWTVqMnVZOWY3TGtSd0JRMVV5b1RJRXFlVk1nNGV4UGVvZTNwUU9vV0VqSU43aW1tQ2IxY1B5NjdBLUdBUWNhT215bjZvMXBPVEZEX3VwZlVKeXMteFhiTmVtdmpPYnpyNFUyNFk2OEpkVTlNVEFWdVNCdm1xZGw3ZkltcnRITVpOVzJoWFpscw?oc=5",
+      "publishedAt": "2026-12-29T17:09:01Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Khánh Hòa cho phép tái khởi động Dự án Khu đô thị Hoàng Long",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDhEMG05VmJ5UVBaREN3TThTcVJtZFBIYnZrVVBBX29tMUE2UGwyRTJtb0E5Yzh6RDc0WUdfQ01ESWMyUHoyR2ZHeFV3emZJam12SjRYNEp1NzNaLXZWTV9VZVNSSkgzWVdaTzVKVU9qN1hfODBaNzJwOGpjVktoY3A4M2xqQjRzeEc3WTZxcndVcDRLa0VMYg?oc=5",
+      "publishedAt": "2026-12-29T15:50:00Z",
+      "category": "project",
+      "sourceName": "Baodautu.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baodautu.vn",
+      "official": false,
+      "feed": "project_news"
+    },
     {
       "title": "Khởi công hơn 1.500 căn hộ dành cho lực lượng công an tại Quảng Ninh",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0Z3OEF5YWZHOGd3OW9yQjI5aHIyRkV5UUFMSkg0V2JUY0lsVlR0YzV2dFJaZDNrWFVKRE5EdVVQMmUzenI3QTQ5cUFGajBvXzVvcGNuaG9XN2k4aHEzbEVDRlhiQjF0RTFZNzBmUW83RkVxN0xsQlM2WHlKRDdPYkVvdUNpTWJQcXBwZ0QycG5zb3dpRVNtR3k5Z3A2elA3Z3BvUjNoRFlfbmM?oc=5",
@@ -766,7 +794,7 @@
     {
       "title": "Bệnh viện Quân y 211 chung sức xây dựng nền quốc phòng toàn dân vững mạnh, hiện đại",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0hER2l1eTNYemhyYTZScG1pYlptNDdjSDk5aHFwMUczQVBCUlVDYTZsODg5MHVtRGFoYlowZkRGQUp4ZlU0X2xtVzJreFphZVdZRHVwMVI1ZWt0Sld3VWJCNGRMWWRKUTlTZXFET2RDd0NDZ1ZUbDhwaTZLS0MyWU95eGE2LXNnMDljUnBVa2lTQnpLQm9GSXFkOHJ3SDRhbWplWWVYdE54LWdaaEc0dWxDZ19YVFR6NHJPVnBha0pTUm8?oc=5",
-      "publishedAt": "2026-12-21T10:16:08Z",
+      "publishedAt": "2026-12-21T08:00:00Z",
       "category": "project",
       "sourceName": "Báo Quân đội nhân dân",
       "tags": [
@@ -918,7 +946,7 @@
     {
       "title": "Lập khống kết quả thí nghiệm vật liệu xây dựng, 6 người bị khởi tố",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlFsemduMXVZekV6UVhsMHpZeE1vcXQwYUxyV25iZncwRF9Qb2dNcE1rSGNXbXJQczVBWUJBbkZ6M3pTQ3p6Y2RRNEZOMHc1QTd5X0dmQV9tLUMwY1Uyclc0bDZHOWJ1cHgxNmdzQndrNWNNa2FISVViNGRxZGNiZXp2TlBMazZJY25uTFRGVU9WaF9TeTN5dkZMWXhoZURGNHB4cElyRi1oU1JyUVFrM1pJZTMyZ0x3VlE4?oc=5",
-      "publishedAt": "2026-12-19T03:44:59Z",
+      "publishedAt": "2026-12-19T08:00:00Z",
       "category": "project",
       "sourceName": "Báo Dân trí",
       "tags": [
@@ -1206,6 +1234,20 @@
       "feed": "export_vn"
     },
     {
+      "title": "Phú Thọ tìm nhà đầu tư khu đô thị gần 952 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVlNONHA4a3JxTWdjMkVfRjRyOHlBRldTQmhSMVowcjJxOGlKdFpxUDc2SFRQRlkwWFJtS1dzXzRXYzB1UzlJVmZEdzJxdlBsdmpveUZNa0t3eDc5WVN0bEUycHVUZllMZWgzRS1WTktSd3JrT19oeWJLN1cyR3VBYlZURWNMdmY3YjQyTUVnQWY4TkE?oc=5",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Quảng Ngãi tìm nhà đầu tư bệnh viện đa khoa 650 tỷ",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3lDMFhHM3FxY0ZXeHUwVFp3enJkS0d2QzlodUx5NXBvSlp3NTJGUXhLdlBWSTFTYlNTYndtVDBBQjZRNHdKWkQwQ1ZHY0ZIeEJYLWxMWktYYzBfV1FjUjZJa1JOR2NyNWJpY2N3TFVpSnM1c213Y2l6QlliSWk4VDZlYm9pMFoxMGVHUVBB?oc=5",
       "publishedAt": "2026-12-14T08:00:00Z",
@@ -1290,7 +1332,7 @@
     {
       "title": "No Single Test or Paper Trail Can Prove Timber Meets the EUDR",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcG9DYkZqTW1HdmE4Y1JhVWRlclhCeFZubDc0NktnT3R0OVdWV3BpQlY1SDVhUks2NzhCMUtsSWJpWjRmam1wYlJQWUUtWW1nQ0JZbXQtRVp2dDl6WDdURmNvVGR4QlJuUGo4?oc=5",
-      "publishedAt": "2026-12-12T08:00:00Z",
+      "publishedAt": "2026-12-12T13:01:30Z",
       "category": "export",
       "sourceName": "Wood Central",
       "tags": [
