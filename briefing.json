@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-29T21:49:45.486978Z",
-  "scanned": 330,
+  "updatedAt": "2026-12-30T06:22:20.398668Z",
+  "scanned": 331,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -20,32 +20,32 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 73,
+      "scanned": 74,
       "matched": 46
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 40,
-      "matched": 36
+      "scanned": 38,
+      "matched": 34
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 32,
+      "scanned": 31,
       "matched": 10
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 6,
-      "matched": 1
+      "scanned": 7,
+      "matched": 2
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 27,
-      "matched": 14
+      "scanned": 29,
+      "matched": 15
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,74 @@
     }
   ],
   "items": [
+    {
+      "title": "Softer palettes, higher standards: What US furniture trends for 2027 mean for Vietnam’s exporters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0Z2ampvWEczMkQyajlPSHNGZGJIRzFFVU1GNHotc2xiaVNuSXRYMVBUU2MxM3E1QW5TSktGVl81eVo4Z1pQeUNJLWQyTUNfcUE0ZmRxMEV1RldRdUdsc2phSkdkbFVYcXRyUmF3ZUg5OEVJTjBaRTE2ZC1sVVJDc2J1X1FaWW9uaGwwQVA5ckpMM1ZzYUk1b0RRNHdTQ2t1MEZabjlSM0ZsVlRpUVRHM1dqdl9McURjRVdEdVFLRjVYdzQ?oc=5",
+      "publishedAt": "2026-12-30T03:31:12Z",
+      "category": "export",
+      "sourceName": "Vietnam Investment Review - VIR",
+      "tags": [
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://vir.com.vn",
+      "official": false,
+      "feed": "export_us"
+    },
+    {
+      "title": "Nghệ An: Khởi công Khu đô thị Cây Chanh gần 400 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjh2QnQtWEJqTUZIajNfb2FlVzQ3YVZyaUkxbjlEYU8zMG5oaWxablJIclM0SVI0bWNmb3YzX1RnbkMwU2hjVWdyNzhWMmFRMnFXYm9oYnBZNXVidlV0SkYyYTU3SkozdU1samV0YnZRS294TnV6Qm9hR0phenRNbEluQ3BkbWlPQnhiaUZUTHpFbGU3cnhEQg?oc=5",
+      "publishedAt": "2026-12-29T23:30:00Z",
+      "category": "project",
+      "sourceName": "VietnamFinance",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vietnamfinance.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "The EU updates CBAM default emission values for Egyptian-origin steel products",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1hFZXJsSUYyZHBZZjRwRW1sWnlTWGNwRHFhOENGRGI3VHRzbEw1SUsxbHFHVHZKT3lMRy11cEQtYXJNVEFTaC1EVEp6QWFyMUM5dzdXdzRiM3R3eTJUdXhKNHF6dTh0ZHU5UGZNS2VKWW5SSzhQel9wSEJPem5fR2lpeGMycEx0c1h1NXdSRTNKTjl1LVRWZTNUSFdCV3ZId3Bn?oc=5",
+      "publishedAt": "2026-12-29T23:27:03Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Ngành gỗ Việt Nam hướng tới mốc xuất khẩu 20 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkUwWHlWWE90MGRDdjBuMFBvaTVyazRSLU5uRWVkVDBCYUtHNjNxclRJWFFiZGNZaUhsNzN6bEtSajE4QkxHQTcwdEw4elVDdzFiZDBxQVN0MGF3a2pCNTlucHpHczhoZ2h4Tm90U3F4QV9aVC0zRTVOMm9yWVQzU3ZB?oc=5",
+      "publishedAt": "2026-12-29T23:08:00Z",
+      "category": "export",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
+      "publishedAt": "2026-12-29T20:49:25Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "http://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
     {
       "title": "Việt Nam dự kiến lấn biển xây dựng khu đô thị rộng 700ha, tọa lạc tại hòn đảo nổi tiếng thế giới",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWFpd29oeXV6cGdDMVBfZUdkS094SjdWME5XcXhHQ1Y5am15U3FQZ3lhRzFfajNEd3d2OGhxQjNKT1VyWTVqMnVZOWY3TGtSd0JRMVV5b1RJRXFlVk1nNGV4UGVvZTNwUU9vV0VqSU43aW1tQ2IxY1B5NjdBLUdBUWNhT215bjZvMXBPVEZEX3VwZlVKeXMteFhiTmVtdmpPYnpyNFUyNFk2OEpkVTlNVEFWdVNCdm1xZGw3ZkltcnRITVpOVzJoWFpscw?oc=5",
@@ -102,20 +170,6 @@
       "sourceUrl": "https://cafeland.vn",
       "official": false,
       "feed": "project_news"
-    },
-    {
-      "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
-      "publishedAt": "2026-12-29T12:42:49Z",
-      "category": "project",
-      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "http://hatinh.gov.vn",
-      "official": true,
-      "feed": "material_news"
     },
     {
       "title": "Khởi công dự án quy mô 1.570 căn hộ cho lực lượng vũ trang công an nhân dân ở Quảng Ninh",
@@ -875,6 +929,20 @@
       "feed": "export_us"
     },
     {
+      "title": "Huy động hàng nghìn người ‘cõng’ 35.000 tấn vật liệu xây dựng, sau 800 ngày đêm, Việt Nam hoàn thành công trình lập 2 kỷ lục thế giới",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWE4RldkU1NOUEpCb3JyVWw2QU5tN3VhUFozYl9hb183UFBZcnRXb3A3T0FLeFFHOHdTa1JuZk1BeVRNZGpsdFBSTVZhZERNY0x5dk5wM2h5Sk4wZzF4MnRhX2N2NDd1akE2QXp6NU5rZ3BZNkN6SGhQZWt4SlJ2RWVZTmdIX3pzVzk2Mzcwb2wzNTM4UVpNWUVsRHhmR3V4TDdSM080RFBDdjV4OU55Y1l1S01iNE9Tb1dTaFZyTmdvTmpjWjNKSFU2OXllc3RCYUEwU3JvUzBPZUhHSEZaMk1oQ3JJdlQ3S3BZSWNjSl9BSnNva0NtTQ?oc=5",
+      "publishedAt": "2026-12-20T08:00:00Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
       "title": "Bộ Xây dựng ban hành quy chuẩn mới về chất lượng vật liệu xây dựng",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ08wZjhyUTl6c1lZV0tFbldiaGMtTktadjBUc3A5anIzOW9fZFIyS1JkMVBnM0xkSFdfZ3ZBVkZvSjVyd2RUWkpyd1JhWTl5N1JGVzVZcUIwZWFUcXJEbGI4aGFRblhhSUJkR0NKSnFsQ1VpWTZjMkdnUC04blJWb193bk5qdHJhWmlCVmd0WEhwdkRwU3htTVpEaEJ3N3g2blFhb1NmbU1yRVd0bGh4dA?oc=5",
       "publishedAt": "2026-12-20T04:05:00Z",
@@ -899,20 +967,6 @@
         "Cơ hội dự án"
       ],
       "sourceUrl": "https://dangcongsan.vn",
-      "official": false,
-      "feed": "material_news"
-    },
-    {
-      "title": "Huy động hàng nghìn người ‘cõng’ 35.000 tấn vật liệu xây dựng, sau 800 ngày đêm, Việt Nam hoàn thành công trình lập 2 kỷ lục thế giới",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWE4RldkU1NOUEpCb3JyVWw2QU5tN3VhUFozYl9hb183UFBZcnRXb3A3T0FLeFFHOHdTa1JuZk1BeVRNZGpsdFBSTVZhZERNY0x5dk5wM2h5Sk4wZzF4MnRhX2N2NDd1akE2QXp6NU5rZ3BZNkN6SGhQZWt4SlJ2RWVZTmdIX3pzVzk2Mzcwb2wzNTM4UVpNWUVsRHhmR3V4TDdSM080RFBDdjV4OU55Y1l1S01iNE9Tb1dTaFZyTmdvTmpjWjNKSFU2OXllc3RCYUEwU3JvUzBPZUhHSEZaMk1oQ3JJdlQ3S3BZSWNjSl9BSnNva0NtTQ?oc=5",
-      "publishedAt": "2026-12-19T18:09:01Z",
-      "category": "project",
-      "sourceName": "Người Quan Sát",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://nguoiquansat.vn",
       "official": false,
       "feed": "material_news"
     },
@@ -1092,7 +1146,7 @@
         "Thuế & phòng vệ thương mại",
         "Vật liệu & kim khí"
       ],
-      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-29",
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-30",
       "official": true,
       "feed": "us_official"
     },
@@ -1332,7 +1386,7 @@
     {
       "title": "No Single Test or Paper Trail Can Prove Timber Meets the EUDR",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcG9DYkZqTW1HdmE4Y1JhVWRlclhCeFZubDc0NktnT3R0OVdWV3BpQlY1SDVhUks2NzhCMUtsSWJpWjRmam1wYlJQWUUtWW1nQ0JZbXQtRVp2dDl6WDdURmNvVGR4QlJuUGo4?oc=5",
-      "publishedAt": "2026-12-12T13:01:30Z",
+      "publishedAt": "2026-12-12T08:00:00Z",
       "category": "export",
       "sourceName": "Wood Central",
       "tags": [
@@ -1674,6 +1728,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Gia Lai: Đồng bộ các giải pháp đảm bảo nguồn cung vật liệu xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2tRcXhjb240S1h0LXB0U084UldwUFllc3QyNHhhaV9UNDlLUXZ1WFo3akpZSGI4Mzdvbnh0UnVwS3F4UUNrRkcwOEJVNGVrYXFoM2J6YzQxdk5vQkduZ24tdWp6Z29GRGp1UXpkN3Y5N3FjUFBQOGZ3SEhKSjhHODdzR3d6enlwSmQ3dS1JY1VrWk1JRVBuRzFZUUlNbE4tRGRteC1IeEVjeFJZM1BSQg?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
       "title": "Polish Panel Producer Says Power Plants Burn EUDR-Exempt Waste Wood",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44ZnZsRkRFWVpxTHQ0cXlCNlE2cVFFTTlxZ21IaGxWZzNWR3ozYWRiV19nQW1ULVo2V21kODFEbnNGY1pfQWtpNVVvLS04ZVFPVk1CM2lvSWpoa2lSVWN0QjVKRDZMRmd3Zjlv?oc=5",
       "publishedAt": "2026-12-09T01:18:23Z",
@@ -1786,7 +1854,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTZyeU1YaUtRX1JfTVdVeHd5UUtCM2k5U0J2WV9VQkVqcklUTndNdmhJS0RvT3B0NGdSdl82V1lHdXhHeEVSeENQYlY5QXBVaDdPQ0cwa29QbF9ZUElTeGptX1N6WmE0ajlSaE1zeDJaMFdFbGIzRmtKZG5saF9QMGRfUkhsMU1EZjc4WUhDYXhjcldUVmU2M1hwT1R0bllQdlUtZGtBTzh0V2c?oc=5",
       "publishedAt": "2026-12-06T08:00:00Z",
       "category": "project",
-      "sourceName": "Báo Tuổi Trẻ",
+      "sourceName": "Tuổi Trẻ",
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
