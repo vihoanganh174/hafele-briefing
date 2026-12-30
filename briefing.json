@@ -1,15 +1,16 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-30T19:42:42.627914Z",
-  "scanned": 335,
-  "sourcesOK": 9,
+  "updatedAt": "2026-12-30T23:37:36.451002Z",
+  "scanned": 271,
+  "sourcesOK": 8,
   "sourcesTotal": 9,
   "sources": [
     {
       "name": "VnExpress Bất động sản",
-      "ok": true,
-      "scanned": 60,
-      "matched": 3
+      "ok": false,
+      "scanned": 0,
+      "matched": 0,
+      "error": "TimeoutError"
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -20,26 +21,26 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 74,
+      "scanned": 73,
       "matched": 45
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 40,
-      "matched": 36
+      "scanned": 38,
+      "matched": 35
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 30,
-      "matched": 11
+      "scanned": 28,
+      "matched": 12
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 10,
-      "matched": 3
+      "scanned": 11,
+      "matched": 4
     },
     {
       "name": "Thương mại EU",
@@ -569,20 +570,6 @@
       "feed": "project_news"
     },
     {
-      "title": "Steel Trading: EU has double standards in correcting CBAM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
-      "publishedAt": "2026-12-24T18:47:22Z",
-      "category": "export",
-      "sourceName": "EUROMETAL",
-      "tags": [
-        "CBAM & carbon",
-        "Vật liệu & kim khí"
-      ],
-      "sourceUrl": "https://eurometal.net",
-      "official": false,
-      "feed": "export_eu"
-    },
-    {
       "title": "Phú Thọ mời thầu dự án khu đô thị sinh thái hơn 112.000 tỉ đồng",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpGUHZnUjh2c3JjUGYxYkJjX0lhei1yUGNMX21OS3JOWGRtbWZvaC1oS0dHVGRubXFndXozWTB5WHJoSE8yaUNGdXNsRnMyOENkaXZEZjdCbEhSQ0ZhQnBOSklLNjl6WC1jY1Z1T250VWlzZ0xwWkpORjdtZ2hLVXpsNWlrN1lSRG56R05URWZsZTR1d21sa0pjMFdXdUpsMzNnOGR0cWdFUQ?oc=5",
       "publishedAt": "2026-12-24T13:51:01Z",
@@ -846,6 +833,20 @@
       "feed": "export_eu"
     },
     {
+      "title": "Steel Trading: EU has double standards in correcting CBAM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "publishedAt": "2026-12-22T18:47:34Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
       "title": "Tỉnh vừa được Sun Group khởi công khu đô thị gần 6.700 tỷ đồng, sắp có thêm khu đô thị sinh thái, du lịch nghỉ dưỡng rộng hơn 1.700ha, quy mô dân số khoảng 20.000 người",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdnJNeGlpODI2TUJad3RHU3NGeGtUeUgyc1NTZEdRVDg0RnpqLS1VdkpYQkhHTEFYLXE0dlNwbW0yMjVQRnZaNmRtd3NuZUhHOVA2blh0SlgxWkt3ZjQzMUdJN1kwYjhIdkxFWXkzc0tsbzlTWHUzZzd6Nmdnb3pYUzVHeXRTWEZxdzl5SnFIc2YyUUlYT2RnRE9QelBmUXVnd2J5Y1NzZE42TVJtd0k4VTJxaFkxajVmcTJ3T2l3S2NIOWJzX2NJWDczX2hPNmZqbk1yUW9xS1JXSmdHTllxXzVxXzJnekduUEU5dVNYb1VfdUhiT0hrbm1QX000OUNSUkh2ZW15WHVqdUZvWDdsLUVxTll2a0pmcXh6V0ZXX3NwcTNkOGlLUw?oc=5",
       "publishedAt": "2026-12-22T08:00:00Z",
@@ -856,6 +857,20 @@
         "Nhà ở & đô thị"
       ],
       "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
+      "title": "Một dự án nhà ở xã hội tại Hà Nội có giá dự kiến hơn 36,6 triệu đồng/m²",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2FXNDltZjJHVXZZdy1aTmZyYjJyVnV3R2sydVA1NUJxMHpxa0x3aWxZcjBZUWFnVWV3UXZRSVh1S1dwcllrQ2plb1ZSbXh6UXFadVJBalpNRkNqVzM4VzR2NXhQMUtxYUxhNVRLRTR4dUhlYjB5eVVOUWNlbDhFWEMwUVRieTROVjhSV3RzOEN4WGluaVotNHgyaXJEMjZUa3ViOWotMlhqelBhU3c?oc=5",
+      "publishedAt": "2026-12-22T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
       "official": false,
       "feed": "project_news"
     },
@@ -1283,6 +1298,19 @@
         "Gỗ & truy xuất nguồn gốc"
       ],
       "sourceUrl": "https://thuonghieucongluan.com.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Ông Ngô Sỹ Hoài: 'Ngành gỗ hướng tới mục tiêu xuất khẩu 21 tỷ USD năm 2027'",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVY5SmZRNTU2dm03STFzWVZNcGd5NlNSLUI5bXEtR3JMX0JhWFp0LTZEckYyeTBEQlFyYTNhTF9yZ1NOYnJ3Y3dnQXhQUTFhbkNsckVObFhqU2p5R0ZOeC04V3RDbzVYVVc0VFpIMFdnQ1hkcEVlQ1BaUmE1bEx1a2wtNzViazNTTEhJNTdTNGtENzV4aEFCbEdCSHVWLTlvVnc?oc=5",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "category": "export",
+      "sourceName": "Báo Nông nghiệp và Môi trường",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://nongnghiepmoitruong.vn",
       "official": false,
       "feed": "export_vn"
     },
@@ -1845,6 +1873,19 @@
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://baoxaydung.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
+      "title": "Nội thất An Mộc: Phát huy nghề mộc truyền thống kiến tạo không gian sống hiện đại",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaG4yTnBSUndXQWlISnhSMGtOS2ZsakVNbjVmVDZQY25OZDRtandrY1R6SmkwcFlubU12WW1mRDRoNHJETmZOUkNVbG9EalRPZzVHTXdRai1qa1ZOQWh2c0otYjV4VzJuMjlwOXdIYlp0V0NoSG9KYVFMLUdBVGQ5SWtFZUhiU1paOVE3U3lMRGMxWUdXNS00ZE11ajNNbTJiajdYQjQ0N25rREhyc2w2VG9OTGVRN1RKWG9iVk1VYlA1eUE?oc=5",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "category": "project",
+      "sourceName": "Báo Xây dựng",
+      "tags": [
+        "Nội thất & phụ kiện"
       ],
       "sourceUrl": "https://baoxaydung.vn",
       "official": false,
