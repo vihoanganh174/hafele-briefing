@@ -1,16 +1,15 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-30T23:37:36.451002Z",
-  "scanned": 271,
-  "sourcesOK": 8,
+  "updatedAt": "2026-12-31T06:18:07.882219Z",
+  "scanned": 335,
+  "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
     {
       "name": "VnExpress Bất động sản",
-      "ok": false,
-      "scanned": 0,
-      "matched": 0,
-      "error": "TimeoutError"
+      "ok": true,
+      "scanned": 60,
+      "matched": 3
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -21,14 +20,14 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 73,
+      "scanned": 74,
       "matched": 45
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 38,
-      "matched": 35
+      "scanned": 40,
+      "matched": 36
     },
     {
       "name": "Xuất khẩu Việt Nam",
@@ -39,8 +38,8 @@
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 11,
-      "matched": 4
+      "scanned": 12,
+      "matched": 5
     },
     {
       "name": "Thương mại EU",
@@ -62,6 +61,33 @@
     }
   ],
   "items": [
+    {
+      "title": "Vietnamese furniture exporters adapt to US color trends for 2027 - VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSktlbVhrSWdUN0ZnUVF6VmJpLUpCRkYxeUVlTkRZSzMxWkF1Y1FoemZWOEVuU21QdHVGa3RreC1uSUFraXhRWklRX0p5bVZtRWhBQWg3Sy1WRGpqX2oxU01wcXlBN1EzXzg5cmNQZ0hNY1VXYzM0VDg4cG9oWU9BeWpQN1Y2dUxjTUNjcU5QdTNCM2VtZ1M4VmZzRlRhUHpOX293cEpwdVlMQ1cwazhkamVtU2t4Zw?oc=5",
+      "publishedAt": "2026-12-31T04:00:00Z",
+      "category": "export",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://e.vnexpress.net",
+      "official": false,
+      "feed": "export_us"
+    },
+    {
+      "title": "DAPro khánh thành nhà máy sản xuất vật liệu nội thất công suất 36.000 tấn tại Ninh Bình",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXy1WS1p1VEtWdG9oblpLNUN3WTMxYVNidXQwaElkQkUyNF9ybmhWc3BkNDR2cjZCUXBxWTM4b0kwcFF4a3M4M20xbnRCWVpDVElnRW82TUZBOUdkcmg2T3RGSExHY1FOY3ZVQ2VCSU9YVktPYnU2emNRX0hjcUVTdzJiNE8wTTdUR002Vy1YZWRVUGs4TTRjbndyRHJWZUVjOGVEWGR3d19ibUpNbUVDa0YxeFdJSVI1OE5DYzFfejMzOU43NG1UdkxWOUhycGxPbUY4V1dKWllnQkE?oc=5",
+      "publishedAt": "2026-12-31T02:32:13Z",
+      "category": "project",
+      "sourceName": "dangcongsan.vn",
+      "tags": [
+        "Nội thất & phụ kiện",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://dangcongsan.vn",
+      "official": false,
+      "feed": "material_news"
+    },
     {
       "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU3U0ZEdiWE1qcFBNX0I2ZDNhVzB1M2VnZHg0UHc0UElMZm9CY0FzSVF0Uk5lb09xQjh5VS1STzdsek9qRHUwVkJxNzJzOVd5VndCMGFKTlhYRlpfTVB0NkxVSDgtUzBKd2dSN2p5alRKczQwTW9NVDRyOTg5TnJKQ1haQ2wtTk8tcUIzaHNscTMyRHFjSkw4WUllRlMyeEdSM1Q0QS1fR0xhWHJDMkhUOWJnTWM4TW1UZVd5aUJERGRNdmRjWFE?oc=5",
@@ -253,6 +279,20 @@
       "sourceUrl": "https://eurometal.net",
       "official": false,
       "feed": "export_eu"
+    },
+    {
+      "title": "Quảng Ninh: Khởi công dự án nhà ở 1.570 căn hộ cho lực lượng Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUtTeFo3WHExMlB0R1hEZlZ3QWotc2FtcGEzNG1ta2lXMXN4bW5ZbGhXZ3dUZmp5RDFaY2ZrcWREMXRmeFJoQWRJRVl1eG5mQnpVenF6QW5rR2g5V3dva1hlT0MxRnY5dG9ITElBaGxha2JmTU9sSURMVWRhRUt6RUZ3SGZQSWhSS1pSdXF4UjIxYVlDUUxidXdIVzNrLTM1ektZNDN4dExLUS1hTDRqZWppeWJmQ3pkcEZNZFBLdW1BYjFUX3FqbDFB?oc=5",
+      "publishedAt": "2026-12-29T05:07:00Z",
+      "category": "project",
+      "sourceName": "batdongsan.baoxaydung.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://batdongsan.baoxaydung.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "VPBank đồng hành cùng Bệnh viện Nhi Trung ương chuyển đổi số, hướng tới xây dựng mô hình bệnh viện thông minh",
@@ -1111,7 +1151,7 @@
     {
       "title": "Chuyển động mới tại dự án Khu đô thị Đại Dương Xanh, Đà Nẵng",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVluRm8yXzhZLVZyZlEtejlheC1IcmY5UWZpZFVZUFdyVndtV25HYjMzTXI2VWlXR1JwUUVPQlNtUWcxTVVSbDNMMzBYbHVTbTRQS1daVjdpbEFFOE1JVmQxZzhKc1NlX0ZFSFk1T0hvRDBZVUJVWWFjbFlKMXM2aXMwc1dybVlZYWpQQkRfeWhYRk9CM2JXU1hPUXJFUFRQ?oc=5",
-      "publishedAt": "2026-12-19T01:03:00Z",
+      "publishedAt": "2026-12-19T08:00:00Z",
       "category": "project",
       "sourceName": "CafeF",
       "tags": [
@@ -1229,7 +1269,7 @@
         "Thuế & phòng vệ thương mại",
         "Vật liệu & kim khí"
       ],
-      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-30",
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-01",
       "official": true,
       "feed": "us_official"
     },
@@ -1333,7 +1373,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHROelpQVjV5WVVCcGVNY3RPcE1McmFOVmkyRU9xajFJSWZ4bTU4Z2tEUW54NnUySS1UcEJxNDA1eF95OUVxUERna0hUbUhSVEQ1UHV4bXBZXzMyck1GaWJYMThnaExQZGpER1VFNU42ZzhwUjZqcG1vZzM5Rzh1blhHRVpZRjMyVHVtNnZ2VzNOWmoyLW4weWJGM1FVRVZpM3VWZlRNa3hMSHdXSTJSeUk1QQ?oc=5",
       "publishedAt": "2026-12-15T08:00:00Z",
       "category": "project",
-      "sourceName": "Tuổi Trẻ",
+      "sourceName": "Báo Tuổi Trẻ",
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
