@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-31T06:18:07.882219Z",
-  "scanned": 335,
+  "updatedAt": "2026-12-31T17:10:59.553066Z",
+  "scanned": 329,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "VnExpress Bất động sản",
       "ok": true,
       "scanned": 60,
-      "matched": 3
+      "matched": 5
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -20,8 +20,8 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 74,
-      "matched": 45
+      "scanned": 73,
+      "matched": 44
     },
     {
       "name": "VLXD & nội thất",
@@ -32,19 +32,19 @@
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 28,
+      "scanned": 26,
       "matched": 12
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 12,
-      "matched": 5
+      "scanned": 13,
+      "matched": 6
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 29,
+      "scanned": 25,
       "matched": 15
     },
     {
@@ -61,6 +61,47 @@
     }
   ],
   "items": [
+    {
+      "title": "Nhìn lại xu hướng nội thất nổi bật năm 2026",
+      "url": "https://vnexpress.net/nhin-lai-xu-huong-noi-that-noi-bat-nam-2026-5160208.html",
+      "publishedAt": "2026-12-31T17:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nội thất & phụ kiện"
+      ],
+      "sourceUrl": "https://vnexpress.net/rss/bat-dong-san.rss",
+      "official": false,
+      "feed": "vn_property"
+    },
+    {
+      "title": "EU sets substantially lower CBAM default values for Egyptian steel from 2027",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdFVHSEdBaFlnSlhsQ3lvMHZpU2Zaa042cV9rbHFCM2RXc0lxQldBeDZpSDdlRG1YLU42TGNhWUxPcG1xQmNGQTlPcEVFV04tMnhETDdzUWYyMFZvMEdZQXpZdEM4OGJZOGpzX2Z1ZGxickVWLVhEM3ZHQjdIak5fdDdaOExVV3FpVXBvVUtzVkRqejVpZm1ISy1xRTVydE5V?oc=5",
+      "publishedAt": "2026-12-31T11:46:32Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "Hà Nội đề xuất thêm 4 dự án nhà ở cho thuê",
+      "url": "https://vnexpress.net/ha-noi-de-xuat-them-4-du-an-nha-o-cho-thue-5162332.html",
+      "publishedAt": "2026-12-31T09:12:12Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net/rss/bat-dong-san.rss",
+      "official": false,
+      "feed": "vn_property"
+    },
     {
       "title": "Vietnamese furniture exporters adapt to US color trends for 2027 - VnExpress International",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSktlbVhrSWdUN0ZnUVF6VmJpLUpCRkYxeUVlTkRZSzMxWkF1Y1FoemZWOEVuU21QdHVGa3RreC1uSUFraXhRWklRX0p5bVZtRWhBQWg3Sy1WRGpqX2oxU01wcXlBN1EzXzg5cmNQZ0hNY1VXYzM0VDg4cG9oWU9BeWpQN1Y2dUxjTUNjcU5QdTNCM2VtZ1M4VmZzRlRhUHpOX293cEpwdVlMQ1cwazhkamVtU2t4Zw?oc=5",
@@ -610,6 +651,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Steel Trading: EU has double standards in correcting CBAM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "publishedAt": "2026-12-24T18:47:22Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
       "title": "Phú Thọ mời thầu dự án khu đô thị sinh thái hơn 112.000 tỉ đồng",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpGUHZnUjh2c3JjUGYxYkJjX0lhei1yUGNMX21OS3JOWGRtbWZvaC1oS0dHVGRubXFndXozWTB5WHJoSE8yaUNGdXNsRnMyOENkaXZEZjdCbEhSQ0ZhQnBOSklLNjl6WC1jY1Z1T250VWlzZ0xwWkpORjdtZ2hLVXpsNWlrN1lSRG56R05URWZsZTR1d21sa0pjMFdXdUpsMzNnOGR0cWdFUQ?oc=5",
       "publishedAt": "2026-12-24T13:51:01Z",
@@ -792,6 +847,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Diễn biến mới tại Khu đô thị Vân Hà do Phú Tài tham gia liên danh nhà đầu tư",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNazVpRVZKRTN0V0dGYmcyeWZoOFphbXZXTXROQXlhMDlFNXZNUk5pc1JMN05LU05oUmRKbm8yaEhuRU54UEg2bUlhUWFSM2RPQ2tfaGxTYmkzSm9fUTRJalFveFgxMWVmWm5sRDdMeDF4SUREVnhBZVdvQi1YRE1nWUI0MUcwZnNnd3VlVWo2VmJpblpOdHFwNzQtNU04dDBrUVNoekxpWHVqQl9GQmtjOEJBU3NEcTQ?oc=5",
+      "publishedAt": "2026-12-23T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Xuất khẩu gỗ năm 2027 hướng tới mốc vượt 20 tỷ USD",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaFZnXzRmbDc1TFZsbWVmTDU5b2VwUzkyc1p3cUNBSTh4bWRvcDZXWWwxRDcydDdwSU9KbXNNcml5eGY5RWl3cDZhUldrNFU0dWJ0NU1iWkxMSWV0c1NjdDBKYzgtV3RLWEo2RThwQVR1cENGSXp0NUtCUEZHWFhhODljOGpzOVdRcTNuUw?oc=5",
       "publishedAt": "2026-12-23T05:49:00Z",
@@ -832,20 +901,6 @@
       "feed": "export_vn"
     },
     {
-      "title": "Diễn biến mới tại Khu đô thị Vân Hà do Phú Tài tham gia liên danh nhà đầu tư",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNazVpRVZKRTN0V0dGYmcyeWZoOFphbXZXTXROQXlhMDlFNXZNUk5pc1JMN05LU05oUmRKbm8yaEhuRU54UEg2bUlhUWFSM2RPQ2tfaGxTYmkzSm9fUTRJalFveFgxMWVmWm5sRDdMeDF4SUREVnhBZVdvQi1YRE1nWUI0MUcwZnNnd3VlVWo2VmJpblpOdHFwNzQtNU04dDBrUVNoekxpWHVqQl9GQmtjOEJBU3NEcTQ?oc=5",
-      "publishedAt": "2026-12-23T01:57:00Z",
-      "category": "project",
-      "sourceName": "CafeF",
-      "tags": [
-        "Nhà ở & đô thị",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://cafef.vn",
-      "official": false,
-      "feed": "project_news"
-    },
-    {
       "title": "Liên danh Tập đoàn Flamingo sắp khởi công khu đô thị 40ha tại Hà Nội, vốn đầu tư hơn 5.300 tỷ",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWg1Q0pDS2xIQTVLZ1ZIOHo3NXlydm1hRDJHa1hMcnB3ZEw4Zmo1cEtsVjhIQS1pUWJDZXk4Z0V1WWl1ZHlEb1Q1WFRrb28zTFhsTDUyaEtvNHFzQkhpTF9aa0dKR3NBX1VQLWVJcXpFYkFXOURMR2duSkh6ZWdhV2Nqd2F4MFdvZUVIT0dublNCYnplUWxHRU9Fdk02VlFTZUJoZGhnS0s3c2VVeFZkVlVOTlpkYmlmM3lEM0U5NWhEOWNEendF?oc=5",
       "publishedAt": "2026-12-23T00:00:01Z",
@@ -869,20 +924,6 @@
         "Gỗ & truy xuất nguồn gốc"
       ],
       "sourceUrl": "https://woodcentral.com.au",
-      "official": false,
-      "feed": "export_eu"
-    },
-    {
-      "title": "Steel Trading: EU has double standards in correcting CBAM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
-      "publishedAt": "2026-12-22T18:47:34Z",
-      "category": "export",
-      "sourceName": "EUROMETAL",
-      "tags": [
-        "CBAM & carbon",
-        "Vật liệu & kim khí"
-      ],
-      "sourceUrl": "https://eurometal.net",
       "official": false,
       "feed": "export_eu"
     },
@@ -1204,6 +1245,20 @@
       "feed": "export_vn"
     },
     {
+      "title": "Nghiên cứu sử dụng tro đáy lò đốt rác thải sinh hoạt làm vật liệu xây dựng công trình",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU0prd3BQcVFabnJuQ2VDWXF5VUhQXzhzQWFtVllCWFlFOWxjekZLaEpPMEJ3N0hUMHpLSzVWQWhwMEEwUDh6Q0lVNUhtSHU2RDNXN1pMNzF3VlZlc1RUaE92UGJfbE55RmZjQlRQZXA4V0ZnTHgyY0pMU0xKdW1sc0FMYWpQTjlJUm9QTFVyQmRLdWQtQmU2VmlwSTFIR0JfZ1FzRTZHaDRCUk81RDN0X3BnNVQwRWl2Y3M4NUF0UWVCWFlqYi1lQzZ2T2U?oc=5",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "category": "project",
+      "sourceName": "Thuonghieucongluan.com.vn",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://thuonghieucongluan.com.vn",
+      "official": false,
+      "feed": "material_news"
+    },
+    {
       "title": "Commission updates EU steel tariff quota distribution",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
       "publishedAt": "2026-12-17T23:00:00Z",
@@ -1258,6 +1313,20 @@
       "sourceUrl": "https://cafef.vn",
       "official": false,
       "feed": "material_news"
+    },
+    {
+      "title": "Phú Thọ: Khởi công khu nhà ở xã hội Terra Vân Phú 1.040 căn hộ",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYTVXNkZMaUdCNVV3SFJBX0RPVkQ2QmpjUlhyYlk4SnFGODI1Y0U1UTlpa2FVcHZGTTAxRVoxMS1CaDRZenY5Vmc3Rkw5OFczcHM3OXV1SUt6U283YWNSZWFlZ3VJQVJiWWlGcnh3SUs1aVJoMk1iajljODNKY3lOSm5xUXZDREhxWlZ6eWpyZGpRZHdyT29HM0oyR1pwSDY3RVUxOFFiOU92REFiTjNRNHNua1kwU1k?oc=5",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "category": "project",
+      "sourceName": "batdongsan.baoxaydung.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://batdongsan.baoxaydung.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
@@ -1640,6 +1709,20 @@
       "sourceUrl": "https://www.vietnam-briefing.com",
       "official": false,
       "feed": "export_us"
+    },
+    {
+      "title": "Huế sẽ xây dựng thêm hơn 5.000 phòng khách sạn cao cấp để hút khách du lịch",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdE5KMWlWakxFZ20wTjhzX1hWc1Yyc0R6Q2hoVVB0Y2hsWUM2VXJPSnNhZkJBUGU5RHhOczV3cDFMdzVHQ0RzRGs5M3drMVEyZVVnWEJoOE9nbWZ3MWw2c3lLVVVtUjQwY3FtVjQtMlQxQ3VqeC1GUW9JVC1zS1plMWppcW04RTRKUjJFdkE3cjJiZl9YWlFBMDV4cVhLSmFGUTZ4NzJUWk5EY243MnRKa3E4SFF1MnAxMTFB?oc=5",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "category": "project",
+      "sourceName": "bvhttdl.gov.vn",
+      "tags": [
+        "Khách sạn & nghỉ dưỡng",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://bvhttdl.gov.vn",
+      "official": true,
+      "feed": "project_news"
     },
     {
       "title": "Quảng Ngãi tìm nhà đầu tư dự án bệnh viện 650 tỷ đồng",
@@ -2044,7 +2127,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTZyeU1YaUtRX1JfTVdVeHd5UUtCM2k5U0J2WV9VQkVqcklUTndNdmhJS0RvT3B0NGdSdl82V1lHdXhHeEVSeENQYlY5QXBVaDdPQ0cwa29QbF9ZUElTeGptX1N6WmE0ajlSaE1zeDJaMFdFbGIzRmtKZG5saF9QMGRfUkhsMU1EZjc4WUhDYXhjcldUVmU2M1hwT1R0bllQdlUtZGtBTzh0V2c?oc=5",
       "publishedAt": "2026-12-06T08:00:00Z",
       "category": "project",
-      "sourceName": "Báo Tuổi Trẻ",
+      "sourceName": "Tuổi Trẻ",
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
@@ -2241,46 +2324,6 @@
       "sourceUrl": "https://eurometal.net",
       "official": false,
       "feed": "export_eu"
-    },
-    {
-      "title": "Swiss Sawmills Say the EUDR Hands Their Market Share to EU Rivals",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DSXlQNGhrekhxc2htYzJ5UkRZWEg4QW5FYnBVVWl3TzhQdDJ4X0NoRGtYNFQ2R0JiYURuanNfZXUycHo1QWk3UjZDai1XMlExUDlfRlpLcFJEVjhMT2ZXX29SRQ?oc=5",
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "category": "export",
-      "sourceName": "Wood Central",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc"
-      ],
-      "sourceUrl": "https://woodcentral.com.au",
-      "official": false,
-      "feed": "export_eu"
-    },
-    {
-      "title": "VIFF 2027 thúc đẩy chuyển đổi số xúc tiến thương mại ngành gỗ Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY09XVEY2V1VIUEJTVVJ6dkNTcjRvRUtrRWU2cm14b1ladWFscWMwRFRVRS10YW1EV3RpWHZrT1R3OW02YWlTR0Z0MFdidzJCaEg0UEFkVVdKNTlpSVlfbDlRSVZuNGdLT01SRUpRRmJ2NHVycUl6czZLWnlTeC11Y0tUMHVpVUxUUTZFQ0QtVVJfLXpBZXZ1cGdjeE05RXlCY0RjR3M3NA?oc=5",
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "category": "export",
-      "sourceName": "Báo Công Thương",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc"
-      ],
-      "sourceUrl": "https://congthuong.vn",
-      "official": false,
-      "feed": "export_vn"
-    },
-    {
-      "title": "Công bố thông tin giá vật liệu xây dựng chủ yếu trên địa bàn Hà Tĩnh tháng 6/2026",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUhJc0JEVTQ1aGtvMVRCam92NlNjaWt5clQ0XzBfYzluem1va3Jnck9HNnU0ei1Rc25XaTFZZy16Y2tVUy1PblNiWW5vZDFpR25EZVVwX05VWEQ2LWExcW13a2tfcU1hWUpVUTA2RzgyV0xDd19vZjNGUWFKdWtHWl9tZ2x4cFllRXNtTnViX0tuUHZpVzB2SGJiUUdKRXVlT3VMVzRpZEV5NGcwVGNTbDYzbnRYb3l1ZUsyMXI3ZWNoVkRsREE?oc=5",
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "category": "project",
-      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://hatinh.gov.vn",
-      "official": true,
-      "feed": "material_news"
     }
   ]
 }
