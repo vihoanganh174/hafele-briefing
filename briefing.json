@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-31T17:10:59.553066Z",
-  "scanned": 329,
+  "updatedAt": "2026-12-31T23:35:55.573223Z",
+  "scanned": 332,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -20,32 +20,32 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 73,
-      "matched": 44
+      "scanned": 74,
+      "matched": 45
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
       "scanned": 40,
-      "matched": 36
+      "matched": 35
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 26,
+      "scanned": 27,
       "matched": 12
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
       "scanned": 13,
-      "matched": 6
+      "matched": 7
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 25,
-      "matched": 15
+      "scanned": 26,
+      "matched": 17
     },
     {
       "name": "European Commission – Trade",
@@ -128,6 +128,19 @@
       "sourceUrl": "https://dangcongsan.vn",
       "official": false,
       "feed": "material_news"
+    },
+    {
+      "title": "Vietnam’s wood chip and pellet exports surge to nearly $4 billion",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTzdYeTdRVkdZY3NGYjdtdDZwM2cwWnQtU29Ta05aRU5TVDZDakhVdE9zNFdscWg0UEk5T1hya0tUbnU3dVp0ZkdqWWdSYTZ5M0JSMlY5Y3lqT1NobExoWThjTHRRWE1RTXhlZ3lFcS1MTlNYaUdmc0lUaW5KZDJMWFhWVEdyWHJuSEhZMUViNmhPLTUwSWZnazQ2aWtDelVlQko4Mw?oc=5",
+      "publishedAt": "2026-12-31T01:34:00Z",
+      "category": "export",
+      "sourceName": "Báo VietNamNet",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://vietnamnet.vn",
+      "official": false,
+      "feed": "export_us"
     },
     {
       "title": "Hà Tĩnh chấp thuận chủ trương đầu tư Dự án Nhà máy vật liệu xây dựng công nghệ cao 116 tỷ đồng",
@@ -1864,6 +1877,20 @@
       "feed": "material_news"
     },
     {
+      "title": "Hà Nội khởi công khu nhà ở xã hội gần 14ha, cung cấp 1.820 căn hộ, vốn đầu tư hơn 6.257 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTGpQYnFIcEtWMDU5NDRBck0wbW5vWUZDWTBMX1NReVJ5M3hoS1VTR1FXSW5sZkJodEdidzVVRXdzZm01aFFLYkZPTkhJV3NPdW9XOVduTk1NSjNEWkxrYkZTQm5BRTgwWHd0dXEtdmc3bWw4SmJaOW4tU2gycVZxdzNmWU5zWDVBY1ZkS3d5RUwzMzZnbW1yNnBYci1nNVRaenVTVWJyT1ZId3hpOEdqNV9zd1dwTi0zdjhDTlFzNVhnS1NKZ1YtUTZ6Rlc0TGd4UHVzcGh6R3I1azJtLWRDUlZtcFZhN0xpZmFVUV9Cak54aWwwNHlOaHZ1ME9YMDZJeDhGLVBBMzg1eGtrNjJpeFBoYms1TFJmZ1Z0UHQyYUVjRmlyRk1sQVdlZGJQU2R5Uk9RTU5GYWV0NU0?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "category": "project",
+      "sourceName": "pbgdpl.hanoi.gov.vn",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://pbgdpl.hanoi.gov.vn",
+      "official": true,
+      "feed": "project_news"
+    },
+    {
       "title": "Các bộ, ngành họp về chủ trương xây dựng bệnh viện chuyên sâu chữa ung thư cho trẻ em",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb1BuVnZWZmdocGJtU3NXWU5XNTZzbWQ1c0pKeXVIWmVVbWR1MlEwTWZsekk4Rm5kaEctdXFSTGNXLVFacDduRHpBU0p0d3pxYm56Vk11eFBpdWpOMjEyNU9sZDV4ZFhrMFJ0RXZ6TnJlRG1JVnlESWI1QWFDbldYbWRILTFXU1dUV05JSlViYVFFYVMtSVZnQk5GdUhZcHozYVJRTWJkb0dWNUZ6dHUwU3VLZDVEeXpHS1VXOQ?oc=5",
       "publishedAt": "2026-12-09T08:00:00Z",
@@ -2127,7 +2154,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTZyeU1YaUtRX1JfTVdVeHd5UUtCM2k5U0J2WV9VQkVqcklUTndNdmhJS0RvT3B0NGdSdl82V1lHdXhHeEVSeENQYlY5QXBVaDdPQ0cwa29QbF9ZUElTeGptX1N6WmE0ajlSaE1zeDJaMFdFbGIzRmtKZG5saF9QMGRfUkhsMU1EZjc4WUhDYXhjcldUVmU2M1hwT1R0bllQdlUtZGtBTzh0V2c?oc=5",
       "publishedAt": "2026-12-06T08:00:00Z",
       "category": "project",
-      "sourceName": "Tuổi Trẻ",
+      "sourceName": "Báo Tuổi Trẻ",
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
@@ -2180,7 +2207,7 @@
     {
       "title": "Đồng Nai chủ động nguồn cung hơn 51 triệu m3 vật liệu xây dựng cho 184 dự án",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjNXYUFTMUl4QmQyOHMwMGMySDdqYjFBSTdmalZCcDlKYWFLbmhkTVpOVEdvellkRDlZb1dfeXZzZmhHOUxZZ0h5RUctcFhRUnYxYVEwR0dQWkZoQWY3b0RZN0hJOC1aN250Z2lHa1k5aFV3alp6bGJvRjVxa1M1eXZyTnI4R0s4N3Azczg5UThITl90bFVFcUZ5MmNwMEpjN1BSTHEwZkpDZE1qRkE?oc=5",
-      "publishedAt": "2026-12-04T01:46:00Z",
+      "publishedAt": "2026-12-04T08:00:00Z",
       "category": "project",
       "sourceName": "Baodautu.vn",
       "tags": [
@@ -2315,6 +2342,19 @@
     {
       "title": "EU reaches long-awaited deal on CBAM extension to downstream goods",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZGp0ZVRISjVQZS1KdXRqOHVRdWhXQ1JhU2pCSXdJMW5kN1hROGFlUXpjeUpsdUZrVGlVeGl4WlA5blcwNU9YSmt2YnJBYVR6d0Jvb0dnMHZHSEYya2FvaldiNDdGXzdFVHI2cURXSjNZT0N5Q09uam8wU3NsZlRTODY1YWFuMnJ2Q3Z3NDg5a0dBTFk?oc=5",
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
+      "title": "European Council, Parliament provisionally agree CBAM downstream extension",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFkwLTlLbzkxamRqdnRKbjFFRkZ6eWJyclBIa1RBSndGUGJsaEc0cWlQRWRiQmVkUFVUdS1HMXdQSXZIdmRjZmIwYlJoczJCWEphclJKdUJjbjZhVjNKR1d3Nm1wNnNJckl0T3BQRkFIMWVJelJKSXgxU1JuU1ozVWJydTIxREtKbHcyRnZpUEdmMkdQVmpYWkxMQ1g?oc=5",
       "publishedAt": "2026-12-02T08:00:00Z",
       "category": "export",
       "sourceName": "EUROMETAL",
