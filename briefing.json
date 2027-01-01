@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2026-12-31T23:35:55.573223Z",
-  "scanned": 332,
+  "updatedAt": "2027-01-01T06:51:55.379347Z",
+  "scanned": 337,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "VnExpress Bất động sản",
       "ok": true,
       "scanned": 60,
-      "matched": 5
+      "matched": 6
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -20,32 +20,32 @@
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 74,
+      "scanned": 76,
       "matched": 45
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 40,
-      "matched": 35
+      "scanned": 41,
+      "matched": 36
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 27,
-      "matched": 12
+      "scanned": 28,
+      "matched": 13
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 13,
-      "matched": 7
+      "scanned": 15,
+      "matched": 6
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 26,
-      "matched": 17
+      "scanned": 25,
+      "matched": 16
     },
     {
       "name": "European Commission – Trade",
@@ -61,6 +61,20 @@
     }
   ],
   "items": [
+    {
+      "title": "CNT Group giới thiệu dự án căn hộ ven sông Cyra Estero Quy Nhon",
+      "url": "https://vnexpress.net/cnt-group-gioi-thieu-du-an-can-ho-ven-song-cyra-estero-quy-nhon-5162422.html",
+      "publishedAt": "2027-01-01T01:00:00Z",
+      "category": "project",
+      "sourceName": "VnExpress",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vnexpress.net/rss/bat-dong-san.rss",
+      "official": false,
+      "feed": "vn_property"
+    },
     {
       "title": "Nhìn lại xu hướng nội thất nổi bật năm 2026",
       "url": "https://vnexpress.net/nhin-lai-xu-huong-noi-that-noi-bat-nam-2026-5160208.html",
@@ -971,7 +985,7 @@
     {
       "title": "Ngành gỗ hướng tới kim ngạch xuất khẩu trên 20 tỷ USD",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnN0M29GZlg2LTUyUWRqd2JXWXZ0LXcxZmRYMG9WMThydGhLb21DVHZFNjZQS1FDS29SOFBjcms0RHZKM2t6a0g5ZDZzVFB4ZTNuZ21JQlQ2ZmJPOFhFREh3TUVFNnp3bHJySXpSQV9Fd21hZXNDMlhVWkNVbHE0dXRidElkUE10ZExfb3U2azhXbUlwWWhtQXBHUlljX0w1Z3c?oc=5",
-      "publishedAt": "2026-12-22T03:40:00Z",
+      "publishedAt": "2026-12-22T08:00:00Z",
       "category": "export",
       "sourceName": "Thuonghieucongluan.com.vn",
       "tags": [
@@ -1049,6 +1063,19 @@
       "sourceUrl": "https://dantri.com.vn",
       "official": false,
       "feed": "project_news"
+    },
+    {
+      "title": "Vietnamese exporters sharpen competitiveness as US tariff clarity awaits",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3B4dWhiU25ZcmtHSElNQWk0MXRqMEt5UG5fLWVFdEhZYzE4OUhVWV9nWTM4bmh6MERmUVVzTFNObWNSRnM3dVREUnZQOGJieklWb011Z0RyeDU2TG1tQWEwSnJmcFNpQ2U0Y3pwTVRSZ1ZqR0J0YmNkRnN4Z0dYZmJyMFVUWnVRdWVMWW0wUEN2RER0TkJGQy1JZmZYUjZJaHhOOUp0Sk5yTVk5eUdn?oc=5",
+      "publishedAt": "2026-12-21T08:00:00Z",
+      "category": "export",
+      "sourceName": "Báo VietNamNet",
+      "tags": [
+        "Thuế & phòng vệ thương mại"
+      ],
+      "sourceUrl": "https://vietnamnet.vn",
+      "official": false,
+      "feed": "export_us"
     },
     {
       "title": "Khởi công dự án nhà ở hơn 2.262 tỷ đồng tại Phú Thọ",
@@ -1351,7 +1378,7 @@
         "Thuế & phòng vệ thương mại",
         "Vật liệu & kim khí"
       ],
-      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-01",
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-02",
       "official": true,
       "feed": "us_official"
     },
