@@ -1,7 +1,7 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2027-01-01T17:23:18.133531Z",
-  "scanned": 335,
+  "updatedAt": "2027-01-01T23:36:04.423213Z",
+  "scanned": 336,
   "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
@@ -21,13 +21,13 @@
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
       "scanned": 74,
-      "matched": 44
+      "matched": 45
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 43,
-      "matched": 37
+      "scanned": 45,
+      "matched": 39
     },
     {
       "name": "Xuất khẩu Việt Nam",
@@ -44,8 +44,8 @@
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 22,
-      "matched": 14
+      "scanned": 21,
+      "matched": 13
     },
     {
       "name": "European Commission – Trade",
@@ -62,9 +62,23 @@
   ],
   "items": [
     {
+      "title": "Hà Tĩnh công bố giá vật liệu xây dựng chủ yếu tháng 5/2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWERCcElEUGgzbExnSzFGUndUX2xMb1RFYVRYUU1FdkJUNDVOUXFHdExxa0NaMEZyaVlvbXVDemtCbEEwd3FERXhIVE5aNFZDT3IwcnJfYnNNSWpaX1FVbUZ5NzctWjB3eGxzMzVsMGNOTHVOMHU4TmFVTmJXdWx2VTRzM3R5UG9GUDBDNkk2Q0ItUQ?oc=5",
+      "publishedAt": "2027-01-01T19:17:40Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
+    {
       "title": "Just 10 of 27 EU Member States Can Penalise Breaches of the EUDR",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rYTh6YnYwOWNGVjBPNjFpQnoydk9HQURPMkZGM1N5VnhJRkpUTGNOS19lenZyM0E4c0VCT0FWcWtpSUJlZkRKemplZi1wLTRxQUthdDlZYXBZOXNPLUd1NUpCSQ?oc=5",
-      "publishedAt": "2027-01-01T17:18:27Z",
+      "publishedAt": "2027-01-01T19:12:39Z",
       "category": "export",
       "sourceName": "Wood Central",
       "tags": [
@@ -388,6 +402,20 @@
       "sourceUrl": "https://eurometal.net",
       "official": false,
       "feed": "export_eu"
+    },
+    {
+      "title": "VPBank hỗ trợ Bệnh viện Nhi Trung ương xây dựng mô hình bệnh viện thông minh",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTU8wX3VuWHlFQzljZjZVZTJaZWE5SmpkNDF2cmtCcDdvazVvOFN2dGx6YlRqTkJYMHJYSk5NblZNc2syc2pyRzB2amRlWDQwMEtYZWVVcDRIdktJVnZFa2pzbFV1TndGNzBYcFpfUDNmRkZ6QXZKRlVycDVGNktlWWVMZHNFbGdWMHFVU1pMcWxIMGhj?oc=5",
+      "publishedAt": "2026-12-29T07:20:00Z",
+      "category": "project",
+      "sourceName": "Báo VietNamNet",
+      "tags": [
+        "Y tế",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://vietnamnet.vn",
+      "official": false,
+      "feed": "project_news"
     },
     {
       "title": "Quảng Ninh: Khởi công dự án nhà ở 1.570 căn hộ cho lực lượng Công an nhân dân",
@@ -717,6 +745,20 @@
       "sourceUrl": "https://cafef.vn",
       "official": false,
       "feed": "project_news"
+    },
+    {
+      "title": "Một phát minh mới làm rung chuyển ngành vật liệu xây dựng: Biến rác thải nhựa thành vật liệu xây dựng, độ bền kéo cao gấp 5 lần bê tông, chuẩn bị sản xuất hàng loạt",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOY1VnN1RJT3RUQ2xNMWNkT3NYQ0taVnN3TXhwdzdyRGIxVUlMNG9UOVhKaVN2bUYySmthbUZ5WlZqb25HcjlodDVvaUd4VzRBUWN1R3J0c0lsRHd5TWx5dFhDb3lycTJ1d29KVi1zdjl6MVlxbHJHeXpsODByRXk2bHhObWdrR0R0TUhDTlRCYmVCZzZyWVVBVFFRSEIyaHBiRFhYTk45djFXRjlkOGFFUENfV0hGemExRVU5RlVqZXhQSDkzdGJNSjBmdEZBNjVMOEE2ZGpWQXhMb3BQWWE2aEpBU2ZLb3Bpd1pGWkZnQW5Gazdyemw1aWdjYlBFWTBmMTU1aFViQ3BrZUhPLWNFS292QmlvdHhxWEI5WWw4eVNpaEUxREhCWA?oc=5",
+      "publishedAt": "2026-12-25T00:30:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "material_news"
     },
     {
       "title": "Steel Trading: EU has double standards in correcting CBAM",
@@ -1508,6 +1550,19 @@
     {
       "title": "Ông Ngô Sỹ Hoài: 'Ngành gỗ hướng tới mục tiêu xuất khẩu 21 tỷ USD năm 2027'",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVY5SmZRNTU2dm03STFzWVZNcGd5NlNSLUI5bXEtR3JMX0JhWFp0LTZEckYyeTBEQlFyYTNhTF9yZ1NOYnJ3Y3dnQXhQUTFhbkNsckVObFhqU2p5R0ZOeC04V3RDbzVYVVc0VFpIMFdnQ1hkcEVlQ1BaUmE1bEx1a2wtNzViazNTTEhJNTdTNGtENzV4aEFCbEdCSHVWLTlvVnc?oc=5",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "category": "export",
+      "sourceName": "Báo Nông nghiệp và Môi trường",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://nongnghiepmoitruong.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "VIFOREST kiến nghị giải pháp đưa xuất khẩu gỗ đạt 25 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2V0Qzk4Q0ZVM1J3SzItR09HQVpiZUF6UTZRNzZ4aTBfMndNNnhobUJUcE5uZTdxR2hzYXpKenBkdWZBWWQ5VElGZTNBTTRxQUt4VUhRQm45Y2x3UHRwVkFnNGhWNG9xRUdkdHpSM3pMcTZCcXJLelJlSGxDdGVKS3dnNHdZVGNRaWRZSm4zX1JIckpDNmJwa0huYVdfaWZtNEtpUkln?oc=5",
       "publishedAt": "2026-12-16T08:00:00Z",
       "category": "export",
       "sourceName": "Báo Nông nghiệp và Môi trường",
