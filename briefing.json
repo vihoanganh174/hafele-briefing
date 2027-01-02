@@ -1,10 +1,10 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2027-01-02T11:16:19.035112Z",
-  "checkedAt": "2027-01-02T11:16:19.035112Z",
+  "updatedAt": "2027-01-02T13:41:15.406061Z",
+  "checkedAt": "2027-01-02T13:41:15.406061Z",
   "lastCompleteAt": "2027-01-02T11:16:19.035112Z",
-  "scanned": 324,
-  "sourcesOK": 9,
+  "scanned": 301,
+  "sourcesOK": 8,
   "sourcesTotal": 9,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "scanned": 60,
       "matched": 6,
       "id": "vn_property",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -22,8 +22,8 @@
       "scanned": 60,
       "matched": 0,
       "id": "vn_business",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "Dự án xây dựng Việt Nam",
@@ -31,25 +31,26 @@
       "scanned": 72,
       "matched": 46,
       "id": "project_news",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 40,
-      "matched": 35,
+      "scanned": 42,
+      "matched": 36,
       "id": "material_news",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "Xuất khẩu Việt Nam",
-      "ok": true,
-      "scanned": 25,
-      "matched": 13,
+      "ok": false,
+      "scanned": 0,
+      "matched": 0,
+      "error": "HTTPError",
       "id": "export_vn",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
       "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
@@ -58,8 +59,8 @@
       "scanned": 17,
       "matched": 8,
       "id": "export_us",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "Thương mại EU",
@@ -67,8 +68,8 @@
       "scanned": 18,
       "matched": 11,
       "id": "export_eu",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "European Commission – Trade",
@@ -76,8 +77,8 @@
       "scanned": 30,
       "matched": 1,
       "id": "eu_official",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     },
     {
       "name": "US Federal Register",
@@ -85,8 +86,8 @@
       "scanned": 2,
       "matched": 1,
       "id": "us_official",
-      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
+      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
     }
   ],
   "items": [
@@ -804,20 +805,6 @@
       "feed": "material_news"
     },
     {
-      "title": "Steel Trading: EU has double standards in correcting CBAM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
-      "publishedAt": "2026-12-24T18:47:22Z",
-      "category": "export",
-      "sourceName": "EUROMETAL",
-      "tags": [
-        "CBAM & carbon",
-        "Vật liệu & kim khí"
-      ],
-      "sourceUrl": "https://eurometal.net",
-      "official": false,
-      "feed": "export_eu"
-    },
-    {
       "title": "Xây dựng Bệnh viện Hữu nghị Đa khoa Nghệ An trở thành bệnh viện hạng đặc biệt",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHJMY1hCZzZGdTFfczNhdFAzRDVsVmZFR2ZGZ0wtbWJ4Y280cXV4WjJUSlJCaE8yd2llYUhaaWh2N19XYkgtN0kyMU5aX3NlbHJpZUpxV21jV1A1Tnc1MHJHMllNMXlfUUZJN0VrYnVyNjZIMEtIME0tLUZmblZyaWNPZmw5bXY0VFJJdTBJMmc4RjFJbzQ4SkdRU1AxRHVaNHQxeEF6QzByQ3Raemp3QTd3?oc=5",
       "publishedAt": "2026-12-24T13:24:01Z",
@@ -914,6 +901,20 @@
       "sourceUrl": "https://vietnamfinance.vn",
       "official": false,
       "feed": "project_news"
+    },
+    {
+      "title": "Steel Trading: EU has double standards in correcting CBAM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZTk3MHZzTHc3blp2XzNjWXNqRmJpWi1TVE4wb0gzSnB1bGdqcGd3S2IzRHB2WXFwVEJjTUhtMUg5RnNFNWV2RHJZcjRKWXF6WGJwSElLYWFWUUtkeFgxQTlLazhMdWNkdkp5UUJwSUZlMHdvaEpOYlc2SmV2amZnRGV1aF9OZw?oc=5",
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "category": "export",
+      "sourceName": "EUROMETAL",
+      "tags": [
+        "CBAM & carbon",
+        "Vật liệu & kim khí"
+      ],
+      "sourceUrl": "https://eurometal.net",
+      "official": false,
+      "feed": "export_eu"
     },
     {
       "title": "Sơn La tìm nhà đầu tư khu đô thị 686 ha, vốn gần 42.860 tỷ đồng tại Mộc Châu",
