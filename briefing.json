@@ -1,8 +1,8 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2027-01-01T23:36:04.423213Z",
-  "scanned": 336,
-  "sourcesOK": 9,
+  "updatedAt": "2027-01-02T06:08:35.251263Z",
+  "scanned": 270,
+  "sourcesOK": 8,
   "sourcesTotal": 9,
   "sources": [
     {
@@ -13,27 +13,28 @@
     },
     {
       "name": "VnExpress Kinh doanh",
-      "ok": true,
-      "scanned": 60,
-      "matched": 0
+      "ok": false,
+      "scanned": 0,
+      "matched": 0,
+      "error": "TimeoutError"
     },
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 74,
-      "matched": 45
+      "scanned": 72,
+      "matched": 46
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 45,
-      "matched": 39
+      "scanned": 43,
+      "matched": 37
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 29,
-      "matched": 13
+      "scanned": 27,
+      "matched": 12
     },
     {
       "name": "Thương mại Mỹ",
@@ -61,6 +62,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Nghệ An khởi công khu đô thị, du lịch nghỉ dưỡng và thể thao hơn 7.200 tỷ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNkJxVVFhUjFpdGt5ZXVuZEgybFc3dlBxM0NETS1EOVhyVkdlQ1BTaEhIVXA1cG56MDNoSlRHOVplVklSYzhJTjZGQXljZ2luTVZEZXJIblptUkZQUldLZEFFUEJtRHRPQTMxZVdFNGNfbnZpVzBkam5XMUlvdkJYYWFKVlBZSjNzVXJnOGx5RjdHRlpKQTdFcldmcHVaaVdGQUxIOFJWOGM5NW1W?oc=5",
+      "publishedAt": "2027-01-02T02:00:01Z",
+      "category": "project",
+      "sourceName": "Người Quan Sát",
+      "tags": [
+        "Khách sạn & nghỉ dưỡng",
+        "Nhà ở & đô thị"
+      ],
+      "sourceUrl": "https://nguoiquansat.vn",
+      "official": false,
+      "feed": "project_news"
+    },
     {
       "title": "Hà Tĩnh công bố giá vật liệu xây dựng chủ yếu tháng 5/2026",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWERCcElEUGgzbExnSzFGUndUX2xMb1RFYVRYUU1FdkJUNDVOUXFHdExxa0NaMEZyaVlvbXVDemtCbEEwd3FERXhIVE5aNFZDT3IwcnJfYnNNSWpaX1FVbUZ5NzctWjB3eGxzMzVsMGNOTHVOMHU4TmFVTmJXdWx2VTRzM3R5UG9GUDBDNkk2Q0ItUQ?oc=5",
@@ -817,20 +832,6 @@
       "feed": "material_news"
     },
     {
-      "title": "Sơn La tìm nhà đầu tư khu đô thị 686 ha, vốn gần 42.860 tỷ đồng tại Mộc Châu",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamJjX29odDlRcnBBNmN1cEE2Z2lSd1Y1MmxHZFlseWdtRi13TG9zSWF6bWE2SE04dTNMQ2VPTXNHNDFVTHFySThxRWxTVTlUSEJORTNGbWF5RUlXaFBlVURrTjhWZEhkQ3llOWZJX0dxeHV4dGR1ajZNR05CSkhJeVRDT1NiYnZYWFlaQnhUd1NXSFZHZEFYMHBsMS02Znhyb0lZUk96YUVTcUJweXM1MXJCSzM?oc=5",
-      "publishedAt": "2026-12-24T09:30:00Z",
-      "category": "project",
-      "sourceName": "cafeland.vn",
-      "tags": [
-        "Nhà ở & đô thị",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://cafeland.vn",
-      "official": false,
-      "feed": "project_news"
-    },
-    {
       "title": "Ninh Bình: Động thổ xây dựng 416 căn hộ chung cư cho thuê tại phường Nam Định",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHRPRUZid2pxcE15OWNCT3MzUTVyNWtIWWI4a3NYWVBtbDF3VlVSbjdVbXhFQnlVdmVFZjRiYlZILXFDVXF5V0ZMTENhRWx0UDdSUDlwM2s2NmE2V3Z3N1ktMXBCaVM4MEpvOGd4THhuc0N1VU5NX2ZwOVlLTVVLRFVqci1HVjhPX1hFekhpVjRhbTlsTkJWWTFRb1NnM0NNcnh4TjF3?oc=5",
       "publishedAt": "2026-12-24T08:40:27Z",
@@ -887,6 +888,20 @@
       "feed": "project_news"
     },
     {
+      "title": "Sơn La tìm nhà đầu tư khu đô thị 686 ha, vốn gần 42.860 tỷ đồng tại Mộc Châu",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamJjX29odDlRcnBBNmN1cEE2Z2lSd1Y1MmxHZFlseWdtRi13TG9zSWF6bWE2SE04dTNMQ2VPTXNHNDFVTHFySThxRWxTVTlUSEJORTNGbWF5RUlXaFBlVURrTjhWZEhkQ3llOWZJX0dxeHV4dGR1ajZNR05CSkhJeVRDT1NiYnZYWFlaQnhUd1NXSFZHZEFYMHBsMS02Znhyb0lZUk96YUVTcUJweXM1MXJCSzM?oc=5",
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeLand",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafeland.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Phú Thọ mời thầu dự án khu đô thị sinh thái hơn 112.000 tỉ đồng",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpGUHZnUjh2c3JjUGYxYkJjX0lhei1yUGNMX21OS3JOWGRtbWZvaC1oS0dHVGRubXFndXozWTB5WHJoSE8yaUNGdXNsRnMyOENkaXZEZjdCbEhSQ0ZhQnBOSklLNjl6WC1jY1Z1T250VWlzZ0xwWkpORjdtZ2hLVXpsNWlrN1lSRG56R05URWZsZTR1d21sa0pjMFdXdUpsMzNnOGR0cWdFUQ?oc=5",
       "publishedAt": "2026-12-24T08:00:00Z",
@@ -903,7 +918,7 @@
     {
       "title": "Thêm 5.115 căn hộ nhà ở xã hội được xây dựng tại Quảng Ninh",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmg0R3JPZnVGSWJpTEIwNWJmb1NRSXJtc05Uc1JPOWMyaFdrYWtZTXZJQW5fSENBS3NQaDdCcGM3WFFmY1VvTFBleDNYenR0MFNBOEM0cUZmYTV4ME1DU3lhUWxzdjJTdHlIM0hsckFtRzlER0x4TTQxTnZRTDZVeG5DbHF1bmlJNWpNaVk5aUFrUmJXSVhZZWhJT0xGOHA3M19mZEFrMA?oc=5",
-      "publishedAt": "2026-12-24T07:55:00Z",
+      "publishedAt": "2026-12-24T08:00:00Z",
       "category": "project",
       "sourceName": "baochinhphu.vn",
       "tags": [
@@ -1475,7 +1490,7 @@
         "Thuế & phòng vệ thương mại",
         "Vật liệu & kim khí"
       ],
-      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-02",
+      "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest&conditions%5Bterm%5D=Vietnam+wood+furniture+steel+nails+tariff+OR+antidumping&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-03",
       "official": true,
       "feed": "us_official"
     },
@@ -2447,19 +2462,6 @@
       "sourceUrl": "https://woodcentral.com.au",
       "official": false,
       "feed": "export_eu"
-    },
-    {
-      "title": "Nhận diện nhóm hàng xuất khẩu có nguy cơ bị điều tra tại các thị trường lớn",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUFETkROUzc0SkxqY19jQllGUHQyUlh5LUhDTnBqT0x5MnpYblhPalZEdjdRQklYZENRc00zX2s5VnZqVGFvY3QwWmw3STVRdmI4NFp2UXpJNVVvLU04TXpPdlk3RFB6eXVTcFlUYzltZ3kxVk8yZG1tVlFQRXVzdEJhd1R3Ukp6YkdWS0h1MzVpTzBSQndTd2I0VFZYVjFQUmRjNldkWXhqZlVZ?oc=5",
-      "publishedAt": "2026-12-03T01:12:00Z",
-      "category": "export",
-      "sourceName": "Baodautu.vn",
-      "tags": [
-        "Vật liệu & kim khí"
-      ],
-      "sourceUrl": "https://baodautu.vn",
-      "official": false,
-      "feed": "export_vn"
     }
   ]
 }
