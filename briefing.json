@@ -9,56 +9,83 @@
       "name": "VnExpress Bất động sản",
       "ok": true,
       "scanned": 60,
-      "matched": 6
+      "matched": 6,
+      "id": "vn_property",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "VnExpress Kinh doanh",
       "ok": false,
       "scanned": 0,
       "matched": 0,
-      "error": "TimeoutError"
+      "error": "TimeoutError",
+      "id": "vn_business",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-01T23:36:04.423213Z"
     },
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
       "scanned": 72,
-      "matched": 46
+      "matched": 46,
+      "id": "project_news",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
       "scanned": 43,
-      "matched": 37
+      "matched": 37,
+      "id": "material_news",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
       "scanned": 27,
-      "matched": 12
+      "matched": 12,
+      "id": "export_vn",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
       "scanned": 15,
-      "matched": 6
+      "matched": 6,
+      "id": "export_us",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "Thương mại EU",
       "ok": true,
       "scanned": 21,
-      "matched": 13
+      "matched": 13,
+      "id": "export_eu",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "European Commission – Trade",
       "ok": true,
       "scanned": 30,
-      "matched": 1
+      "matched": 1,
+      "id": "eu_official",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     },
     {
       "name": "US Federal Register",
       "ok": true,
       "scanned": 2,
-      "matched": 1
+      "matched": 1,
+      "id": "us_official",
+      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
+      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
     }
   ],
   "items": [
@@ -2463,5 +2490,7 @@
       "official": false,
       "feed": "export_eu"
     }
-  ]
+  ],
+  "checkedAt": "2027-01-02T06:08:35.251263Z",
+  "lastCompleteAt": "2027-01-01T23:36:04.423213Z"
 }

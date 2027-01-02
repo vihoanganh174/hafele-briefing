@@ -94,6 +94,49 @@ def fetch_source(key,spec):
     except Exception as e:return key,{"name":name,"ok":False,"scanned":0,"matched":0,"error":type(e).__name__,"rows":[]}
 def unique_key(r):
     p=up.urlsplit(r["url"]);return (p.netloc.lower(),p.path.rstrip("/"),p.query if p.netloc=="news.google.com" else "")
+def valid_stamp(value):
+    try:
+        d=dt.datetime.fromisoformat(str(value).replace("Z","+00:00"))
+        if d.tzinfo is None or d.astimezone(UTC)>NOW+dt.timedelta(hours=2):return None
+        return d.astimezone(UTC).isoformat().replace("+00:00","Z")
+    except (TypeError,ValueError):return None
+
+def build_payload(prev,results):
+    checked=NOW.isoformat().replace("+00:00","Z")
+    good=[k for k,v in results.items() if v["ok"]]
+    previous=valid_stamp(prev.get("updatedAt"))
+    prior={r.get("id") or r.get("name"):r for r in prev.get("sources",[]) if isinstance(r,dict)}
+    if not good and (not previous or not isinstance(prev.get("items"),list)):
+        return None
+    sources=[]
+    for key,value in results.items():
+        prior_row=prior.get(key,prior.get(value["name"],{}))
+        last=valid_stamp(prior_row.get("lastSuccessAt"))
+        if not last and prior_row.get("ok") is True:last=previous
+        out={k:v for k,v in value.items() if k!="rows"}
+        out.update(id=key,lastCheckAt=checked,lastSuccessAt=checked if value["ok"] else last)
+        sources.append(out)
+    complete=valid_stamp(prev.get("lastCompleteAt"))
+    if not complete and previous and prev.get("sourcesOK")==len(SOURCES) and prev.get("sourcesTotal")==len(SOURCES):complete=previous
+    if len(good)==len(results)==len(SOURCES):complete=checked
+    if not good:
+        # The attempt is observable, but the last successful data and headlines remain intact.
+        items=prev["items"]
+    else:
+        # Keep recent old items even if they rotate out of RSS, and retain last successful data for a failed feed.
+        rows={}
+        for r in prev.get("items",[]):
+            if r.get("feed") in SOURCES and valid_date(r.get("publishedAt")) and safe_url(r.get("url","")) and (project(r.get("title","")) if r.get("category")=="project" else export(r.get("title",""))):rows[unique_key(r)]=r
+        for result in results.values():
+            for r in result["rows"]:rows[unique_key(r)]=r
+        dedup={}
+        for r in rows.values():
+            key=(folded(r["title"]),folded(r["sourceName"]).replace("bao ","",1))
+            existing=dedup.get(key)
+            if existing is None or ("news.google.com" in existing["url"] and "news.google.com" not in r["url"]):dedup[key]=r
+        items=sorted(dedup.values(),key=lambda r:r["publishedAt"],reverse=True)[:500]
+    return {"schema":"hafele-briefing.v1","updatedAt":checked if good else previous,"checkedAt":checked,"lastCompleteAt":complete,"scanned":sum(x["scanned"] for x in results.values()),"sourcesOK":len(good),"sourcesTotal":len(results),"sources":sources,"items":items}
+
 def main():
     prev={}
     if OUT.exists():
@@ -101,23 +144,12 @@ def main():
         except Exception:pass
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         results=dict(pool.map(lambda pair:fetch_source(*pair),SOURCES.items()))
-    good=[k for k,v in results.items() if v["ok"]]
-    if not good:print("No feed succeeded; previous snapshot left unchanged.",file=sys.stderr);return 1
-    # Keep recent old items even if they rotate out of RSS, and retain last successful data for a failed feed.
-    rows={}
-    for r in prev.get("items",[]):
-        if r.get("feed") in SOURCES and valid_date(r.get("publishedAt")) and safe_url(r.get("url","")) and (project(r.get("title","")) if r.get("category")=="project" else export(r.get("title",""))):rows[unique_key(r)]=r
-    for result in results.values():
-        for r in result["rows"]:rows[unique_key(r)]=r
-    dedup={}
-    for r in rows.values():
-        key=(folded(r["title"]),folded(r["sourceName"]).replace("bao ","",1))
-        existing=dedup.get(key)
-        if existing is None or ("news.google.com" in existing["url"] and "news.google.com" not in r["url"]):dedup[key]=r
-    items=sorted(dedup.values(),key=lambda r:r["publishedAt"],reverse=True)[:500]
-    payload={"schema":"hafele-briefing.v1","updatedAt":NOW.isoformat().replace("+00:00","Z"),"scanned":sum(x["scanned"] for x in results.values()),"sourcesOK":len(good),"sourcesTotal":len(results),"sources":[{k:v for k,v in value.items() if k!="rows"} for value in results.values()],"items":items}
+    payload=build_payload(prev,results)
+    if payload is None:
+        print("No feed succeeded and no valid previous snapshot; no data created.",file=sys.stderr);return 1
     tmp=OUT.with_suffix(".tmp");tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(OUT)
-    print(f"{len(good)}/{len(results)} sources, {len(items)} headlines")
+    print(f"{payload['sourcesOK']}/{payload['sourcesTotal']} sources, {len(payload['items'])} headlines")
     for x in payload["sources"]:print(x)
+    if not payload["sourcesOK"]:print("No feed succeeded; preserved previous data and recorded the failed attempt.",file=sys.stderr)
     return 0
 if __name__=="__main__":sys.exit(main())
