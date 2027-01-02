@@ -211,7 +211,15 @@ function svg(cat,i){const a=cat==='project';const c=i%3;const accent=['#ab293c',
   async function load(url){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch(url,{method:'GET',credentials:'omit',cache:'no-store',signal:controller.signal});if(!response.ok)throw Error('HTTP '+response.status);return normalize(await response.json());}finally{clearTimeout(timeout);}}
   async function refresh(url,save=false){if(state.busy)return false;state.busy=true;$('refreshBtn').disabled=true;$('refreshIcon').classList.add('spin-active');try{
     let payload;
-    if(url===DEFAULT){try{payload=await load(DEFAULT+'?v='+Math.floor(Date.now()/300000));}catch{payload=await load(new URL('briefing.json',location.href).href+'?v='+Math.floor(Date.now()/300000));}if(!payload.updatedAt||!payload.coverage)throw Error('Invalid public snapshot');}
+    if(url===DEFAULT){
+      // Pages and raw CDN can have different publication/cache delays. Use the newest
+      // valid observation, not whichever server happens to answer first.
+      const v='?v='+Math.floor(Date.now()/300000);
+      const settled=await Promise.allSettled([load(new URL('briefing.json',location.href).href+v),load(DEFAULT+v)]);
+      const valid=settled.filter(x=>x.status==='fulfilled'&&x.value.updatedAt&&x.value.coverage).map(x=>x.value);
+      valid.sort((a,b)=>Date.parse(b.checkedAt||b.updatedAt)-Date.parse(a.checkedAt||a.updatedAt)||Date.parse(b.updatedAt)-Date.parse(a.updatedAt));
+      payload=valid[0];if(!payload)throw Error('Invalid public snapshot');
+    }
     else payload=await load(url);
     if(url===DEFAULT&&!state.api&&state.updated&&payload.updatedAt&&Date.parse(payload.updatedAt)<Date.parse(state.updated))throw Error('Older public snapshot');
     if(url===DEFAULT&&!state.api&&state.checked&&payload.checkedAt&&Date.parse(payload.checkedAt)<Date.parse(state.checked))throw Error('Older public source check');
