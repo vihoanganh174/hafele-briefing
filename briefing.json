@@ -1,10 +1,10 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2027-01-02T13:41:15.406061Z",
-  "checkedAt": "2027-01-02T13:41:15.406061Z",
-  "lastCompleteAt": "2027-01-02T11:16:19.035112Z",
-  "scanned": 301,
-  "sourcesOK": 8,
+  "updatedAt": "2027-01-02T19:59:04.373660Z",
+  "checkedAt": "2027-01-02T19:59:04.373660Z",
+  "lastCompleteAt": "2027-01-02T19:59:04.373660Z",
+  "scanned": 326,
+  "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "scanned": 60,
       "matched": 6,
       "id": "vn_property",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "VnExpress Kinh doanh",
@@ -22,54 +22,53 @@
       "scanned": 60,
       "matched": 0,
       "id": "vn_business",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "Dự án xây dựng Việt Nam",
       "ok": true,
-      "scanned": 72,
-      "matched": 46,
+      "scanned": 73,
+      "matched": 44,
       "id": "project_news",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 42,
-      "matched": 36,
+      "scanned": 41,
+      "matched": 35,
       "id": "material_news",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "Xuất khẩu Việt Nam",
-      "ok": false,
-      "scanned": 0,
-      "matched": 0,
-      "error": "HTTPError",
+      "ok": true,
+      "scanned": 26,
+      "matched": 13,
       "id": "export_vn",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 17,
-      "matched": 8,
+      "scanned": 15,
+      "matched": 7,
       "id": "export_us",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 18,
-      "matched": 11,
+      "scanned": 19,
+      "matched": 12,
       "id": "export_eu",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "European Commission – Trade",
@@ -77,8 +76,8 @@
       "scanned": 30,
       "matched": 1,
       "id": "eu_official",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     },
     {
       "name": "US Federal Register",
@@ -86,11 +85,25 @@
       "scanned": 2,
       "matched": 1,
       "id": "us_official",
-      "lastCheckAt": "2027-01-02T13:41:15.406061Z",
-      "lastSuccessAt": "2027-01-02T13:41:15.406061Z"
+      "lastCheckAt": "2027-01-02T19:59:04.373660Z",
+      "lastSuccessAt": "2027-01-02T19:59:04.373660Z"
     }
   ],
   "items": [
+    {
+      "title": "Hà Tĩnh công bố giá vật liệu xây dựng chủ yếu tháng 5/2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWERCcElEUGgzbExnSzFGUndUX2xMb1RFYVRYUU1FdkJUNDVOUXFHdExxa0NaMEZyaVlvbXVDemtCbEEwd3FERXhIVE5aNFZDT3IwcnJfYnNNSWpaX1FVbUZ5NzctWjB3eGxzMzVsMGNOTHVOMHU4TmFVTmJXdWx2VTRzM3R5UG9GUDBDNkk2Q0ItUQ?oc=5",
+      "publishedAt": "2027-01-02T14:30:34Z",
+      "category": "project",
+      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "tags": [
+        "Vật liệu & kim khí",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://hatinh.gov.vn",
+      "official": true,
+      "feed": "material_news"
+    },
     {
       "title": "Nghệ An khởi công khu đô thị, du lịch nghỉ dưỡng và thể thao hơn 7.200 tỷ",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNkJxVVFhUjFpdGt5ZXVuZEgybFc3dlBxM0NETS1EOVhyVkdlQ1BTaEhIVXA1cG56MDNoSlRHOVplVklSYzhJTjZGQXljZ2luTVZEZXJIblptUkZQUldLZEFFUEJtRHRPQTMxZVdFNGNfbnZpVzBkam5XMUlvdkJYYWFKVlBZSjNzVXJnOGx5RjdHRlpKQTdFcldmcHVaaVdGQUxIOFJWOGM5NW1W?oc=5",
@@ -104,20 +117,6 @@
       "sourceUrl": "https://nguoiquansat.vn",
       "official": false,
       "feed": "project_news"
-    },
-    {
-      "title": "Hà Tĩnh công bố giá vật liệu xây dựng chủ yếu tháng 5/2026",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWERCcElEUGgzbExnSzFGUndUX2xMb1RFYVRYUU1FdkJUNDVOUXFHdExxa0NaMEZyaVlvbXVDemtCbEEwd3FERXhIVE5aNFZDT3IwcnJfYnNNSWpaX1FVbUZ5NzctWjB3eGxzMzVsMGNOTHVOMHU4TmFVTmJXdWx2VTRzM3R5UG9GUDBDNkk2Q0ItUQ?oc=5",
-      "publishedAt": "2027-01-01T19:17:40Z",
-      "category": "project",
-      "sourceName": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://hatinh.gov.vn",
-      "official": true,
-      "feed": "material_news"
     },
     {
       "title": "Just 10 of 27 EU Member States Can Penalise Breaches of the EUDR",
@@ -1371,6 +1370,19 @@
       "feed": "project_news"
     },
     {
+      "title": "Trump Administration Warns EUDR Puts $3.4 Billion of US Wood Products at Risk",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhajBId2p2TmZTcE1SZ3VVUGxFckpvOVgxa1dyT054TUt0Q0NkQjY5NUp4NFljcjFGVW5IdHNKZmtJaU5YUkNuUklwbHhscWMwb09oTWZnWFUxcFE1UlNMMC14Qks2dw?oc=5",
+      "publishedAt": "2026-12-18T14:32:46Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_eu"
+    },
+    {
       "title": "Hacom Tower cất nóc tòa căn hộ 23 tầng tại Nam Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1RTNzk2U09KQjZDUzBiOERCRDdpMnZwRUNDZHhyR3BxOUxzRmRxYnBkcUhrUU1XR2RubktvU0dGbVpsYmI4Yy1OWmxoWUVsRFY4THUxbE9ydVRvaWRDS1FjcV9JOTRKSm9CdzA5Z0k5eWowUkNNSFd3d21YcE84OW54NnM2M25abHdRVFJwdFZFbDRDTnc?oc=5",
       "publishedAt": "2026-12-18T08:00:00Z",
@@ -2278,7 +2290,7 @@
     {
       "title": "Polish Panel Producer Says Power Plants Burn EUDR-Exempt Waste Wood",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44ZnZsRkRFWVpxTHQ0cXlCNlE2cVFFTTlxZ21IaGxWZzNWR3ozYWRiV19nQW1ULVo2V21kODFEbnNGY1pfQWtpNVVvLS04ZVFPVk1CM2lvSWpoa2lSVWN0QjVKRDZMRmd3Zjlv?oc=5",
-      "publishedAt": "2026-12-09T01:18:23Z",
+      "publishedAt": "2026-12-08T08:00:00Z",
       "category": "export",
       "sourceName": "Wood Central",
       "tags": [
