@@ -1,8 +1,10 @@
 {
   "schema": "hafele-briefing.v1",
-  "updatedAt": "2027-01-02T06:08:35.251263Z",
-  "scanned": 270,
-  "sourcesOK": 8,
+  "updatedAt": "2027-01-02T11:16:19.035112Z",
+  "checkedAt": "2027-01-02T11:16:19.035112Z",
+  "lastCompleteAt": "2027-01-02T11:16:19.035112Z",
+  "scanned": 324,
+  "sourcesOK": 9,
   "sourcesTotal": 9,
   "sources": [
     {
@@ -11,18 +13,17 @@
       "scanned": 60,
       "matched": 6,
       "id": "vn_property",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "VnExpress Kinh doanh",
-      "ok": false,
-      "scanned": 0,
+      "ok": true,
+      "scanned": 60,
       "matched": 0,
-      "error": "TimeoutError",
       "id": "vn_business",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-01T23:36:04.423213Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "Dự án xây dựng Việt Nam",
@@ -30,44 +31,44 @@
       "scanned": 72,
       "matched": 46,
       "id": "project_news",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "VLXD & nội thất",
       "ok": true,
-      "scanned": 43,
-      "matched": 37,
+      "scanned": 40,
+      "matched": 35,
       "id": "material_news",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "Xuất khẩu Việt Nam",
       "ok": true,
-      "scanned": 27,
-      "matched": 12,
+      "scanned": 25,
+      "matched": 13,
       "id": "export_vn",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "Thương mại Mỹ",
       "ok": true,
-      "scanned": 15,
-      "matched": 6,
+      "scanned": 17,
+      "matched": 8,
       "id": "export_us",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "Thương mại EU",
       "ok": true,
-      "scanned": 21,
-      "matched": 13,
+      "scanned": 18,
+      "matched": 11,
       "id": "export_eu",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "European Commission – Trade",
@@ -75,8 +76,8 @@
       "scanned": 30,
       "matched": 1,
       "id": "eu_official",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     },
     {
       "name": "US Federal Register",
@@ -84,8 +85,8 @@
       "scanned": 2,
       "matched": 1,
       "id": "us_official",
-      "lastCheckAt": "2027-01-02T06:08:35.251263Z",
-      "lastSuccessAt": "2027-01-02T06:08:35.251263Z"
+      "lastCheckAt": "2027-01-02T11:16:19.035112Z",
+      "lastSuccessAt": "2027-01-02T11:16:19.035112Z"
     }
   ],
   "items": [
@@ -747,6 +748,20 @@
       "feed": "material_news"
     },
     {
+      "title": "Theo chân nhà đầu tư tham quan hai khu đô thị của Nam Long",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1dUMl9SOEttVXJzZnNYSGN2Y01VZFdaaEdLVFZHV1JqeUczbjNLR1AxZEdta1hEbWdOOFExVy0zZERGT1B2eGkyUnlzM21Da29KaElWbkpxb3BLVlU0WVJKNTFVMG5BZkVLdUhPeURzNTlxRVpjYW10X2x0M1d0LWtDVUp0TmU3dkc0OHlHczhudU5XcUlaUVg4d0VRU1k?oc=5",
+      "publishedAt": "2026-12-25T08:00:00Z",
+      "category": "project",
+      "sourceName": "CafeF",
+      "tags": [
+        "Nhà ở & đô thị",
+        "Cơ hội dự án"
+      ],
+      "sourceUrl": "https://cafef.vn",
+      "official": false,
+      "feed": "project_news"
+    },
+    {
       "title": "Phú Thọ tìm nhà đầu tư cho khu đô thị phức hợp 4,3 tỷ USD, quy mô hơn 38.000 căn nhà",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHN0c3MxX2JUVHJINFcxbW9pVGxHUFo0amxKTkwxSG1ZOV9PZFA5Q3M5ajczcHVBVngyR1VfaUh3czgzLUFVc3lIVkd0aG5kRURJY2RsNVlpU1VDM2tQcTRMeVpobHVOc05xYTA2cmIzSUo5ZDJzZkFuaDIxZ0tPblhOTXQxaXhvcXZzT2NlZGFCVElTNGtIRmFCNWlndmdEX0VSM1prQkRxQzJubGFFYnladEZvNjhkcHpz?oc=5",
       "publishedAt": "2026-12-25T06:30:01Z",
@@ -757,20 +772,6 @@
         "Cơ hội dự án"
       ],
       "sourceUrl": "https://nguoiquansat.vn",
-      "official": false,
-      "feed": "project_news"
-    },
-    {
-      "title": "Theo chân nhà đầu tư tham quan hai khu đô thị của Nam Long",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1dUMl9SOEttVXJzZnNYSGN2Y01VZFdaaEdLVFZHV1JqeUczbjNLR1AxZEdta1hEbWdOOFExVy0zZERGT1B2eGkyUnlzM21Da29KaElWbkpxb3BLVlU0WVJKNTFVMG5BZkVLdUhPeURzNTlxRVpjYW10X2x0M1d0LWtDVUp0TmU3dkc0OHlHczhudU5XcUlaUVg4d0VRU1k?oc=5",
-      "publishedAt": "2026-12-25T04:30:00Z",
-      "category": "project",
-      "sourceName": "CafeF",
-      "tags": [
-        "Nhà ở & đô thị",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://cafef.vn",
       "official": false,
       "feed": "project_news"
     },
@@ -1452,6 +1453,20 @@
       "feed": "eu_official"
     },
     {
+      "title": "Vietnam’s Wood Exports Could Top US$20 Billion Despite US Tariffs",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3dTRPdDZSS3NzV2REZjU4aFRmc1JHdmFacXpjN1RBYS1DMnFtU3ppTXJSak1OZGtYMExCa2dIeEctbEx6YmRxdnJOTlNXV1FCZHNtcS0wcEo3TjN1ZjVXcFhZUQ?oc=5",
+      "publishedAt": "2026-12-17T10:31:25Z",
+      "category": "export",
+      "sourceName": "Wood Central",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc",
+        "Thuế & phòng vệ thương mại"
+      ],
+      "sourceUrl": "https://woodcentral.com.au",
+      "official": false,
+      "feed": "export_us"
+    },
+    {
       "title": "Khởi công nhà ở xã hội hơn 1.300 căn hộ ở Đồng Nai",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDlON1BsY2RMcjRPOGJ5YmtJaXhVcTEwUkJMUFJ4b2IzX2s0cEVlanNYN1dXbjY4NXh3YjFWYk5NSWRIMTNUSGZNSk9LT0RoSloxWDRPbWM3dTNGLUV5aE51Z2QyendBTktmcGJYaUdaNWUwZndGM3dxUlJSTmNtTE96cXYzY3Q3cGd4Sk9qRG5RVXBQMEsyQ2JKVVhPX2pVZVVDdGJFVU9KUQ?oc=5",
       "publishedAt": "2026-12-17T08:00:00Z",
@@ -1506,6 +1521,32 @@
       "sourceUrl": "https://batdongsan.baoxaydung.vn",
       "official": false,
       "feed": "project_news"
+    },
+    {
+      "title": "Tháo gỡ nút thắt, tạo động lực cho xuất khẩu thủy sản, rau quả và gỗ bứt phá",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFg0VUxkQUdZTFRueWYxbEU4V25GTlB6M0J0cUdwN2dsSkdJWWpJRGd3TWRQSml2THpGS1Joa1pnTnlIX3RpaGdyLU1JR1BiYTQ2dEJINUFlTDNTbUQxYnFlX09rTk5ZelRzV3lHSUNEVGsyUy1URE05WnNObl9mX0lkOHBjdXJDR0h2S254YjExUUpFTWM3TEhFWS01YU5u?oc=5",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "category": "export",
+      "sourceName": "VnEconomy",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://vneconomy.vn",
+      "official": false,
+      "feed": "export_vn"
+    },
+    {
+      "title": "Ngành gỗ hướng tới xuất khẩu 25 tỷ USD",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tQ09LOFZjWEFWN2lvY2JlNk95a3hDVEJpakF2MGgwUkxVaXM4NnI0ak9fNzhqYngtUTYzVW1ZbDJsYjlWWjBxVzhFaVhyeXFfZXkwSG9tb0Q1OXMzODZpdlBSXzVNQ1F3YUxKTGJmZWE4TGM?oc=5",
+      "publishedAt": "2026-12-17T06:56:45Z",
+      "category": "export",
+      "sourceName": "Báo Đại Đoàn Kết",
+      "tags": [
+        "Gỗ & truy xuất nguồn gốc"
+      ],
+      "sourceUrl": "https://daidoanket.vn",
+      "official": false,
+      "feed": "export_vn"
     },
     {
       "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
@@ -1634,7 +1675,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHROelpQVjV5WVVCcGVNY3RPcE1McmFOVmkyRU9xajFJSWZ4bTU4Z2tEUW54NnUySS1UcEJxNDA1eF95OUVxUERna0hUbUhSVEQ1UHV4bXBZXzMyck1GaWJYMThnaExQZGpER1VFNU42ZzhwUjZqcG1vZzM5Rzh1blhHRVpZRjMyVHVtNnZ2VzNOWmoyLW4weWJGM1FVRVZpM3VWZlRNa3hMSHdXSTJSeUk1QQ?oc=5",
       "publishedAt": "2026-12-15T08:00:00Z",
       "category": "project",
-      "sourceName": "Báo Tuổi Trẻ",
+      "sourceName": "Tuổi Trẻ",
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
@@ -2346,7 +2387,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTZyeU1YaUtRX1JfTVdVeHd5UUtCM2k5U0J2WV9VQkVqcklUTndNdmhJS0RvT3B0NGdSdl82V1lHdXhHeEVSeENQYlY5QXBVaDdPQ0cwa29QbF9ZUElTeGptX1N6WmE0ajlSaE1zeDJaMFdFbGIzRmtKZG5saF9QMGRfUkhsMU1EZjc4WUhDYXhjcldUVmU2M1hwT1R0bllQdlUtZGtBTzh0V2c?oc=5",
       "publishedAt": "2026-12-06T08:00:00Z",
       "category": "project",
-      "sourceName": "Báo Tuổi Trẻ",
+      "sourceName": "Tuổi Trẻ",
       "tags": [
         "Vật liệu & kim khí",
         "Cơ hội dự án"
@@ -2409,88 +2450,6 @@
       "sourceUrl": "https://baodautu.vn",
       "official": false,
       "feed": "material_news"
-    },
-    {
-      "title": "Nghệ An: Gỡ “nút thắt” vật liệu xây dựng, giữ nhịp tiến độ các công trình trọng điểm",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTZVSU9LVEROVnBJbExIYWtIWFQwTEpXZm9tNXR2S2pObl9YQ2JUc2JBZEZiT0VFVEpidmI4RUo5WjBLS1M1ODFrR1pqOXVHU09KRXFCV1ZrQ0ZnQnI0REhaZG8tUmwyalowNUlGMlVFSE1ybE90VzBtbzNFUWM2ejIxSTNlaWJicUFYWkNLQ0E3SXBQZlhqV2tCU3BNNGMzNmtFVzF2MDAyRmliMWVCbzJnaFk1QQ?oc=5",
-      "publishedAt": "2026-12-03T10:21:01Z",
-      "category": "project",
-      "sourceName": "Báo Nghệ An",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc",
-        "Vật liệu & kim khí"
-      ],
-      "sourceUrl": "https://baonghean.vn",
-      "official": false,
-      "feed": "material_news"
-    },
-    {
-      "title": "Đồng Nai chuẩn bị hơn 51 triệu m³ vật liệu xây dựng cho 184 công trình, dự án trọng điểm",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUJxd0F2MC15WDlaUGVQOEMxNlhsTFRBSzgxX0J4cGViZ1VrUU9xVWFLWVV4ZmRfSzVHUnIxdGp3eVNLdEdzeVFHQ2lpeXl5dUFZVXJBNWFieFY5Nk9PN1k0X3dpRUV1a0JETUhGYVlNU3RqbnprSjZfY3lWbGhZSzcwd0VlWXhZOWFQZUR4UzlvWTBySW1zTk12c3hfWm9xTHVTNGlxSmdRZTE4RnEweEhZMUVjUWlIVG9EQVFQNDN5NTkyZWpN?oc=5",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "category": "project",
-      "sourceName": "Báo Tuổi Trẻ",
-      "tags": [
-        "Vật liệu & kim khí",
-        "Cơ hội dự án"
-      ],
-      "sourceUrl": "https://tuoitre.vn",
-      "official": false,
-      "feed": "material_news"
-    },
-    {
-      "title": "Xuất khẩu nông, lâm, thủy sản đạt 70,1 tỷ USD nhờ gỗ, rau quả",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1BkekNYMmxNazNsbzY5c1R3ZG16cmtySnNybEg0OXhCTHdJeDhmUE9Hek9lYlp2cVNaNkdBNFRUYnZQRVZYYXlGdXBVRHE3TVEtdFlfZXRkRWc2TktmenZJYVFoX2RZM0Q4NTd4aWxsZFJDWDg5VmJmc1lsVXh6OVRSbHVwbnF3b1E?oc=5",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "category": "export",
-      "sourceName": "VnEconomy",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc"
-      ],
-      "sourceUrl": "https://vneconomy.vn",
-      "official": false,
-      "feed": "export_vn"
-    },
-    {
-      "title": "EU widens CBAM to 417 downstream goods, retains safeguard clause",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHQzVkpFcktwWnd0Ymt4Sno4Mk1KNkVwcmZSQlBtcUdNbDdubTlaazhCckdOODMtc3VCeHprUGpLNnM4bWV0VDRpVDdGS3dTQ2hncVc3YXhhNnpMTHpacWtwMXNybEhxTW1GMXMtSURkZmgxblRZdzk5NHdHaWtyU2c5Qm5ZN09CZk9sdmVTZw?oc=5",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "category": "export",
-      "sourceName": "EUROMETAL",
-      "tags": [
-        "CBAM & carbon"
-      ],
-      "sourceUrl": "https://eurometal.net",
-      "official": false,
-      "feed": "export_eu"
-    },
-    {
-      "title": "Brussels Rules Out EUDR ‘No-Risk’ Green Lane the US and Germany Craved",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fWGRROWZUbTdiZ1J1ZTI3d29RSkdDM2RQbGI0cU9oVHRLMnNvZUVtSUxYVElfSmVnb3Q0dFctU1J3VlAwZ1ctSXR5YWRKaE1UVnFWeGgySmhrX3NkTk5qdUVQREc5NmpmVzVYRWFB?oc=5",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "category": "export",
-      "sourceName": "Wood Central",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc"
-      ],
-      "sourceUrl": "https://woodcentral.com.au",
-      "official": false,
-      "feed": "export_eu"
-    },
-    {
-      "title": "France’s Top Court Says Paperwork Won’t Save Timber Importers",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLZmtaNHpCOXEyOVRqRmhTQkhNblBiYjB0eXhCQTNDaG13b05PdkE2RWhOdUkzbS1SZXBuMmJKWUNqZDBxZDBCdzFiN1lyWDA1SXJIS1EtSjBzNldHeVJ6VkpYOUlQajQtMHFKSGp4cWY?oc=5",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "category": "export",
-      "sourceName": "Wood Central",
-      "tags": [
-        "Gỗ & truy xuất nguồn gốc"
-      ],
-      "sourceUrl": "https://woodcentral.com.au",
-      "official": false,
-      "feed": "export_eu"
     }
-  ],
-  "checkedAt": "2027-01-02T06:08:35.251263Z",
-  "lastCompleteAt": "2027-01-01T23:36:04.423213Z"
+  ]
 }
